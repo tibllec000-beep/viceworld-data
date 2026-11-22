@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tsuru em 3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: uma bancada — o modelo 3D sobre a base de corte ocupa a área principal; o caderno de passos fica na lateral (embaixo no celular). */
+:root {
+  --bg: #e9edf1;
+  --surface: #f8fafb;
+  --ink: #17202c;
+  --muted: #5a6574;
+  --line: #d2d9e1;
+  --accent: #2c4a86;
+  --accent-ink: #ffffff;
+  --stage-a: #dde3ea;
+  --stage-b: #c5ced8;
+  --hl: #f6d58a;
+  --font-display: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #10141a; --surface: #171c24; --ink: #e6eaf0; --muted: #98a2b1; --line: #2a323e;
+    --accent: #93aee6; --accent-ink: #0f1622; --stage-a: #1c232d; --stage-b: #0c1015; --hl: #e2bd62;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #10141a; --surface: #171c24; --ink: #e6eaf0; --muted: #98a2b1; --line: #2a323e;
+  --accent: #93aee6; --accent-ink: #0f1622; --stage-a: #1c232d; --stage-b: #0c1015; --hl: #e2bd62;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.55 var(--font-body);
+  display: flex; flex-direction: column;
+}
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  padding-block: 12px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.kanji {
+  font-family: var(--font-display); font-weight: 700; font-size: 28px; line-height: 1;
+  width: 44px; height: 44px; display: grid; place-items: center;
+  border: 1.5px solid var(--ink); border-radius: 2px;
+}
+.brand h1 { font-family: var(--font-display); font-size: 20px; margin: 0; letter-spacing: .01em; }
+.brand p { margin: 0; color: var(--muted); font-size: 13px; }
+.colors { display: flex; align-items: center; gap: 8px; }
+.colors span { font-size: 12px; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+.chip {
+  width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--surface);
+  box-shadow: 0 0 0 1px var(--line); cursor: pointer; padding: 0;
+}
+.chip[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--ink); }
+.chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.app { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 390px; }
+.stage {
+  position: relative; min-height: 0; overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 30%, var(--stage-a), var(--stage-b));
+}
+.stage canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.badge {
+  position: absolute; left: 16px; top: 14px; pointer-events: none;
+  font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 7vw, 84px); line-height: .9;
+  color: var(--ink); opacity: .14; font-variant-numeric: tabular-nums;
+}
+.hint {
+  position: absolute; right: 14px; bottom: 12px; font-size: 12px; color: var(--muted);
+  background: color-mix(in srgb, var(--surface) 75%, transparent); padding: 4px 10px; border-radius: 99px;
+  pointer-events: none;
+}
+.panel {
+  min-height: 0; overflow-y: auto; background: var(--surface); border-left: 1px solid var(--line);
+  padding-block: 20px; padding-left: 22px; padding-right: max(22px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 18px;
+}
+.step-num { font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
+.panel h2 { font-family: var(--font-display); font-size: 26px; line-height: 1.2; margin: 4px 0 0; text-wrap: balance; }
+.desc { margin: 0; max-width: 62ch; }
+.tip { margin: 0; font-size: 13.5px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 12px; }
+.tip:empty { display: none; }
+
+.controls { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; }
+.btn {
+  font: 500 14px var(--font-body); color: var(--ink); background: transparent;
+  border: 1px solid var(--line); border-radius: 8px; height: 40px; padding: 0 14px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+}
+.btn:hover { border-color: var(--muted); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn:disabled { opacity: .4; cursor: default; }
+.btn svg { width: 16px; height: 16px; fill: currentColor; }
+.scrub { display: flex; flex-direction: column; gap: 6px; }
+.scrub input { width: 100%; accent-color: var(--accent); }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.row label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.row select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { font: 500 12px var(--font-mono); background: transparent; color: var(--muted); border: 0; padding: 5px 10px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+
+.legend { display: grid; gap: 8px; font-size: 13px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; }
+.legend h3, .list-h { margin: 0 0 2px; font: 600 11px var(--font-body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.legend div { display: flex; align-items: center; gap: 10px; }
+.legend svg { width: 56px; height: 10px; flex: none; }
+.swatch { width: 56px; height: 12px; border-radius: 2px; background: var(--hl); flex: none; }
+
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; counter-reset: s; }
+.steps button {
+  width: 100%; text-align: left; display: grid; grid-template-columns: 28px 1fr; gap: 8px; align-items: baseline;
+  font: 14px var(--font-body); color: var(--ink); background: transparent; border: 0; border-radius: 6px;
+  padding: 7px 8px; cursor: pointer;
+}
+.steps button:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.steps button:focus-visible { outline: 2px solid var(--accent); }
+.steps .n { font: 500 12px var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.steps .done .n { color: var(--accent); }
+.steps .active { background: color-mix(in srgb, var(--accent) 14%, transparent); font-weight: 600; }
+.steps .active .n { color: var(--accent); }
+.err { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; color: var(--muted); }
+
+@media (max-width: 860px) {
+  html, body { height: auto; }
+  .app { grid-template-columns: 1fr; }
+  .stage { height: 62svh; min-height: 340px; }
+  .panel { border-left: 0; border-top: 1px solid var(--line); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="kanji" aria-hidden="true">鶴</div>
+    <div>
+      <h1>Tsuru em 3D</h1>
+      <p>O grou de origami em 12 passos, com cada dobra calculada por código</p>
+    </div>
+  </div>
+  <div class="colors" role="group" aria-label="Cor do papel">
+    <span>Papel</span>
+    <button class="chip" id="c-shu" data-color="shu" title="Vermelho (shu)" aria-label="Vermelho" style="background:#c43a2f"></button>
+    <button class="chip" id="c-ai" data-color="ai" title="Índigo (ai)" aria-label="Índigo" style="background:#2f4f8f"></button>
+    <button class="chip" id="c-kin" data-color="kin" title="Dourado (kin)" aria-label="Dourado" style="background:#d6a23a"></button>
+    <button class="chip" id="c-midori" data-color="midori" title="Verde (midori)" aria-label="Verde" style="background:#5f9e6e"></button>
+  </div>
+</header>
+
+<main class="app">
+  <section class="stage" id="stage" aria-label="Modelo 3D do passo atual">
+    <div class="badge" id="badge">01</div>
+    <div class="hint">Arraste para girar · role ou pince para zoom</div>
+  </section>
+
+  <aside class="panel">
+    <div>
+      <div class="step-num" id="stepNum">Passo 1 de 12</div>
+      <h2 id="stepTitle">O papel</h2>
+    </div>
+    <p class="desc" id="stepText"></p>
+    <p class="tip" id="stepTip"></p>
+
+    <div class="controls">
+      <button class="btn" id="prev" aria-label="Passo anterior"><svg viewBox="0 0 16 16"><path d="M10.5 2 4.5 8l6 6 1.4-1.4L7.3 8l4.6-4.6z"/></svg></button>
+      <button class="btn primary" id="play"><svg viewBox="0 0 16 16" id="playIcon"><path d="M4 2.5v11l9-5.5z"/></svg><span id="playLabel">Pausar</span></button>
+      <button class="btn" id="next" aria-label="Próximo passo"><svg viewBox="0 0 16 16"><path d="M5.5 2 4.1 3.4 8.7 8l-4.6 4.6L5.5 14l6-6z"/></svg></button>
+    </div>
+    <div class="scrub">
+      <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Progresso do passo">
+      <div class="row">
+        <span>Velocidade</span>
+        <div class="seg" role="group" aria-label="Velocidade">
+          <button id="sp-05" data-speed="0.5" aria-pressed="false">0,5×</button>
+          <button id="sp-1" data-speed="1" aria-pressed="true">1×</button>
+          <button id="sp-2" data-speed="2" aria-pressed="false">2×</button>
+        </div>
+        <label><input type="checkbox" id="auto" checked> Avançar sozinho</label>
+      </div>
+    </div>
+
+    <div class="legend">
+      <h3>Notação (Yoshizawa–Randlett)</h3>
+      <div><svg viewBox="0 0 56 10"><line x1="0" y1="5" x2="56" y2="5" stroke="currentColor" stroke-width="2" stroke-dasharray="7 4"/></svg>Dobra vale: o papel dobra na sua direção</div>
+      <div><svg viewBox="0 0 56 10"><line x1="0" y1="5" x2="56" y2="5" stroke="currentColor" stroke-width="2" stroke-dasharray="9 3 1.5 3 1.5 3"/></svg>Dobra montanha: o papel dobra para trás</div>
+      <div><span class="swatch"></span>Parte do papel que está se movendo</div>
+    </div>
+
+    <div>
+      <div class="list-h">Passos</div>
+      <ol class="steps" id="stepList"></ol>
+    </div>
+  </aside>
+</main>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+
+/* ==========================================================================
+   GEOMETRIA DO TSURU
+   O papel é um quadrado 2×2 no plano (u, v). Cada face é um polígono 3D.
+   Coordenadas do modelo: x = u, y = altura (camadas), z = -v.
+   Cada passo é uma função build(t), t ∈ [0,1], que devolve as faces.
+   ========================================================================== */
+const D = 0.0105;                 // espessura visual de uma camada
+const A = Math.SQRT1_2;           // 0,7071 — meia diagonal da base preliminar
+const PI = Math.PI;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = x => x * x * (3 - 2 * x);
+const seg = (t, a, b) => ease(clamp((t - a) / (b - a)));
+const lerp = (a, b, t) => a + (b - a) * t;
+const bump = (t, a, b) => { const x = clamp((t - a) / (b - a)); return seg(x, 0, .42) - seg(x, .58, 1); };
+const mov = x => x > 0.001 && x < 0.999;
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const P = (u, v, h = 0) => V(u, h * D, -v);
+const uvP = (q, h) => P(q[0], q[1], h);
+
+function rotAround(p, a, b, ang) {
+  const ax = b.clone().sub(a).normalize();
+  return p.clone().sub(a).applyAxisAngle(ax, ang).add(a);
+}
+function centroid(pts) { const c = V(0, 0, 0); pts.forEach(p => c.add(p)); return c.multiplyScalar(1 / pts.length); }
+/* Dobra rígida: gira os pontos em torno da dobradiça a→b, levantando a aba para +y (dir=1) ou -y (dir=-1). */
+function foldPts(pts, a, b, ang, dir = 1) {
+  if (ang === 0) return pts.map(p => p.clone());
+  const c = centroid(pts), probe = rotAround(c, a, b, 0.3);
+  const g = ((probe.y - c.y) >= 0 ? 1 : -1) === dir ? 1 : -1;
+  return pts.map(p => rotAround(p, a, b, g * ang));
+}
+function F(pts, o = {}) { return { pts, back: o.back || 'paper', hl: !!o.hl, edges: o.edges || null }; }
+const mirrorX = f => ({ ...f, edges: null, pts: f.pts.map(p => V(-p.x, p.y, p.z)).reverse() });
+const mirrorY = f => ({ ...f, edges: null, pts: f.pts.map(p => V(p.x, -p.y, p.z)).reverse() });
+const both = arr => [...arr, ...arr.map(mirrorX)];      // metade direita + espelho esquerdo
+const L = (a, b, h, type) => ({ a: P(a[0], a[1], h), b: P(b[0], b[1], h), type });
+const mirrorLineX = l => ({ ...l, a: V(-l.a.x, l.a.y, l.a.z), b: V(-l.b.x, l.b.y, l.b.z) });
+const mirrorLineY = l => ({ ...l, a: V(l.a.x, -l.a.y, l.a.z), b: V(l.b.x, -l.b.y, l.b.z) });
+
+/* ---------- 1–3: o quadrado e os vincos ---------- */
+const SQ = { C: [0, 0], R: [1, 0], T: [0, 1], L: [-1, 0], Bm: [0, -1], TR: [1, 1], TL: [-1, 1], BL: [-1, -1], BR: [1, -1] };
+const SQ_TRIS = [['C','R','TR'],['C','TR','T'],['C','T','TL'],['C','TL','L'],['C','L','BL'],['C','BL','Bm'],['C','Bm','BR'],['C','BR','R']];
+function creaseOf(l, cr) {
+  if (l === 'TR' || l === 'BL') return cr.d1 ? 2 : 0;
+  if (l === 'TL' || l === 'BR') return cr.d2 ? 2 : 0;
+  if (l === 'L' || l === 'R') return cr.m1 ? 2 : 0;
+  return cr.m2 ? 2 : 0;
+}
+function squareFaces(cr, folds) {
+  return SQ_TRIS.map(tri => {
+    const uv = tri.map(l => SQ[l]);
+    let pts = uv.map(q => P(q[0], q[1], 0));
+    const cu = [(uv[0][0] + uv[1][0] + uv[2][0]) / 3, (uv[0][1] + uv[1][1] + uv[2][1]) / 3];
+    let hl = false;
+    for (const f of folds) if (f.ang > 0 && f.test(cu)) {
+      pts = foldPts(pts, P(f.a[0], f.a[1], f.h), P(f.b[0], f.b[1], f.h), f.ang, f.dir);
+      hl = f.ang < PI - 1e-3;
+    }
+    return F(pts, { back: 'white', hl, edges: [creaseOf(tri[1], cr), 1, creaseOf(tri[2], cr)] });
+  });
+}
+
+/* ---------- 4: recolher na base preliminar ----------
+   Vértice de grau 8: 4 vincos vale (diagonais) e 4 montanha (meios).
+   Os raios vale descem com ângulo polar β; o ângulo α dos raios montanha
+   sai da restrição de 45° entre raios vizinhos (triângulos rígidos). */
+const LBL = { C: [0, 0] };
+for (let k = 0; k < 4; k++) {
+  LBL['M' + k] = [Math.cos(k * PI / 2), -Math.sin(k * PI / 2)];
+  LBL['K' + k] = [Math.SQRT2 * Math.cos(k * PI / 2 + PI / 4), -Math.SQRT2 * Math.sin(k * PI / 2 + PI / 4)];
+}
+const PB_H = { 'C,M0,K0': 2, 'C,K0,M1': 2, 'C,K3,M0': 1, 'C,M1,K1': 1, 'C,K1,M2': -1, 'C,M3,K3': -1, 'C,M2,K2': -2, 'C,K2,M3': -2 };
+const COLL = [];
+for (let k = 0; k < 4; k++) {
+  const km = (k + 3) % 4;
+  for (const lab of [['C', 'K' + km, 'M' + k], ['C', 'M' + k, 'K' + k]]) {
+    const h = PB_H[lab.join(',')];
+    const [a, b, c] = lab.map(l => LBL[l]);
+    const area = (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
+    COLL.push({ lab: area < 0 ? [lab[0], lab[2], lab[1]] : lab, h });
+  }
+}
+function pbTarget(l, h) {
+  if (l === 'C') return P(0, A, h);
+  if (l[0] === 'K') return P(0, -A, h);
+  return P(l === 'M0' || l === 'M3' ? A : -A, 0, h);
+}
+const dirV = (p, az) => V(Math.sin(p) * Math.cos(az), -Math.cos(p), Math.sin(p) * Math.sin(az));
+const FIN_AZ = [4, 176, 184, 356].map(d => d * PI / 180);
+function collapseFaces(t) {
+  const p1 = seg(t, .17, .6), p2 = seg(t, .6, .8), p3 = seg(t, .82, 1);
+  const beta = (PI / 2) * (1 - p1);
+  const a = Math.sin(beta) * A, b = Math.cos(beta);
+  const R = Math.hypot(a, b), alpha = Math.atan2(a, b) + Math.acos(clamp(A / R, -1, 1));
+  const pos = { C: V(0, 0, 0) };
+  for (let k = 0; k < 4; k++) {
+    pos['M' + k] = dirV(alpha, lerp(k * PI / 2, FIN_AZ[k], p2));
+    pos['K' + k] = dirV(beta, k * PI / 2 + PI / 4).multiplyScalar(Math.SQRT2);
+  }
+  const X = V(1, 0, 0);
+  return COLL.map(tr => {
+    let pts = tr.lab.map(l => pos[l].clone());
+    const n = pts[1].clone().sub(pts[0]).cross(pts[2].clone().sub(pts[0])).normalize();
+    const eps = 0.007 * Math.min(1, p1 * 4) * (1 - p3);
+    pts.forEach(p => p.addScaledVector(n, eps));
+    if (p3 > 0) {
+      pts = pts.map(p => p.applyAxisAngle(X, -PI / 2 * p3).add(V(0, 0, -A * p3)));
+      const w = p3 ** 3;
+      pts.forEach((p, i) => p.lerp(pbTarget(tr.lab[i], tr.h), w));
+    }
+    return F(pts, { back: 'white', edges: [2, 1, 2], hl: p1 > 0 && p3 < 1 });
+  });
+}
+
+/* ---------- 5–8: pipa, vinco do topo, pétala → base do pássaro ---------- */
+const Tq = [0, A], Rq = [A, 0], Bq = [0, -A];
+const PRq = [Math.SQRT2 - 1, 1 - A];   // onde a dobra pipa encontra a borda
+const RPq = [0, 1 - A];                // R' — o canto R cai no vinco central
+const BPq = [0, 2 - A];                // B' — ponta da pétala levantada
+const hingeTop = h => [P(-PRq[0], PRq[1], h), P(PRq[0], PRq[1], h)];
+
+function sideA(k, tau, p) {   // metade direita de um lado (frente); camadas h>0
+  const out = [];
+  if (p <= 0) {
+    let s1 = [Tq, PRq, RPq].map(q => uvP(q, 1)), s3 = [Tq, PRq, RPq].map(q => uvP(q, 2));
+    if (tau > 0) { const [a, b] = hingeTop(4.5); s1 = foldPts(s1, a, b, PI * tau); s3 = foldPts(s3, a, b, PI * tau); }
+    out.push(F(s1, { hl: mov(tau) }), F(s3, { hl: mov(tau) }));
+    out.push(F([RPq, PRq, Bq].map(q => uvP(q, 1))), F([RPq, PRq, Bq].map(q => uvP(q, 2))));
+    let k2 = [Bq, Rq, PRq].map(q => uvP(q, 1)), k1 = [Bq, Rq, PRq].map(q => uvP(q, 2));
+    if (k > 0) { const a = uvP(Bq, 2.5), b = uvP(PRq, 2.5); k2 = foldPts(k2, a, b, PI * k); k1 = foldPts(k1, a, b, PI * k); }
+    out.push(F(k2, { hl: mov(k) }), F(k1, { hl: mov(k) }));
+  } else {
+    out.push(F([Tq, PRq, RPq].map(q => uvP(q, 1))), F([Tq, PRq, RPq].map(q => uvP(q, 2))), F([RPq, PRq, Bq].map(q => uvP(q, 1))));
+    const [ha, hb] = hingeTop(5);
+    const pet = foldPts([RPq, PRq, Bq].map(q => uvP(q, 2)), ha, hb, PI * p);
+    const sR = foldPts([Bq, Rq, PRq].map(q => uvP(q, 1)), uvP(Bq, 2), uvP(PRq, 2), PI * p);
+    const kB = pet[2].clone(); kB.y -= 0.5 * D;
+    const kR = sR[1].clone(); kR.y += 0.5 * D;
+    const kk = [kB, kR, uvP(PRq, lerp(2, 7.5, p))];
+    const w = p ** 4; kk.forEach(q => { q.y = lerp(q.y, 7.5 * D, w); });
+    out.push(F(sR, { hl: mov(p) }), F(kk, { hl: mov(p) }), F(pet, { hl: mov(p) }));
+  }
+  return out;
+}
+
+/* ---------- 9–12: afinar, dobras invertidas, cabeça e asas ---------- */
+const QRq = [Math.tan(PI / 16), 1 - A];                       // bissetriz de 22,5° a partir de B
+const PRpq = [0, -A + Math.hypot(PRq[0], PRq[1] + A)];        // PR refletido no vinco
+const LP = [0.06, 0.2];                                       // pivô da dobra invertida (pescoço/cauda)
+const LEG_PHI = (Math.atan2(Bq[1] - LP[1], Bq[0] - LP[0]) + 60 * PI / 180) / 2;
+const LD = [Math.cos(LEG_PHI), Math.sin(LEG_PHI)];
+const HP = [0.02, -0.50];                                      // pivô da cabeça (antes da dobra do pescoço)
+const HEAD_PHI = (-PI / 2 + 2 * LEG_PHI + 45 * PI / 180) / 2;
+const HD = [Math.cos(HEAD_PHI), Math.sin(HEAD_PHI)];
+const WING_MAX = 80 * PI / 180;
+
+const sideVal = (q, p0, d) => d[0] * (q[1] - p0[1]) - d[1] * (q[0] - p0[0]);
+function splitPoly(poly, p0, d) {
+  const Lp = [], Rp = [];
+  for (let i = 0; i < poly.length; i++) {
+    const a = poly[i], b = poly[(i + 1) % poly.length], sa = sideVal(a, p0, d), sb = sideVal(b, p0, d);
+    if (sa >= -1e-9) Lp.push(a);
+    if (sa <= 1e-9) Rp.push(a);
+    if ((sa > 1e-9 && sb < -1e-9) || (sa < -1e-9 && sb > 1e-9)) {
+      const t = sa / (sa - sb), x = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+      Lp.push(x); Rp.push(x);
+    }
+  }
+  const ok = p => { if (p.length < 3) return null; let s = 0; for (let i = 0; i < p.length; i++) { const a = p[i], b = p[(i + 1) % p.length]; s += a[0] * b[1] - b[0] * a[1]; } return Math.abs(s) > 1e-7 ? p : null; };
+  return [ok(Lp), ok(Rp)];
+}
+function splitBy(pieces, p0, d, flag) {
+  const bLeft = sideVal(Bq, p0, d) > 0;
+  return pieces.flatMap(pc => {
+    const [Lp, Rp] = splitPoly(pc.uv, p0, d), res = [];
+    const tip = bLeft ? Lp : Rp, rest = bLeft ? Rp : Lp;
+    if (rest) res.push({ ...pc, uv: rest });
+    if (tip) res.push({ ...pc, uv: tip, [flag]: true });
+    return res;
+  });
+}
+/* Dobra invertida interna: a ponta gira em 3D em torno da linha de dobra e
+   termina refletida no plano; as camadas se abrem (bulge) durante o movimento. */
+function animReflect(q, p0, d, ang) {
+  const dx = q[0] - p0[0], dy = q[1] - p0[1];
+  const along = dx * d[0] + dy * d[1], perp = -dx * d[1] + dy * d[0], pc = perp * Math.cos(ang);
+  return [p0[0] + d[0] * along - d[1] * pc, p0[1] + d[1] * along + d[0] * pc, Math.abs(perp * Math.sin(ang))];
+}
+const reflect2 = (q, p0, d) => { const r = animReflect(q, p0, d, PI); return [r[0], r[1]]; };
+
+function sideB({ n = 1, r = 0, hd = 0, w = 0, hlW = false }) {
+  const out = [];
+  out.push(F([Tq, PRq, RPq].map(q => uvP(q, 1))), F([Tq, PRq, RPq].map(q => uvP(q, 2))));
+  const [wa, wb] = hingeTop(8);
+  for (const f of [{ uv: [BPq, RPq, PRq], h: 7.5 }, { uv: [RPq, PRq, BPq], h: 8 }]) {
+    let pts = f.uv.map(q => uvP(q, f.h));
+    if (w > 0) pts = foldPts(pts, wa, wb, w);
+    out.push(F(pts, { hl: hlW }));
+  }
+  if (n < 1) {
+    const a = uvP(Bq, 3.5), b = uvP(QRq, 3.5);
+    for (const h of [1, 3]) {
+      out.push(F([Bq, QRq, RPq].map(q => uvP(q, h))));
+      let pts = [Bq, PRq, QRq].map(q => uvP(q, h));
+      if (n > 0) pts = foldPts(pts, a, b, PI * n);
+      out.push(F(pts, { hl: mov(n) }));
+    }
+    return out;
+  }
+  let pieces = [{ uv: [Bq, QRq, RPq], h: 1 }, { uv: [Bq, QRq, RPq], h: 3 }, { uv: [Bq, PRpq, QRq], h: 4 }, { uv: [Bq, PRpq, QRq], h: 6 }];
+  if (hd > 0) pieces = splitBy(pieces, HP, HD, 'head');
+  if (r > 0) pieces = splitBy(pieces, LP, LD, 'leg');
+  for (const pc of pieces) {
+    const pts = pc.uv.map(q => {
+      let u = q, bul = 0;
+      if (pc.head) { const s = animReflect(u, HP, HD, PI * hd); u = [s[0], s[1]]; bul += s[2] * 0.35; }
+      if (pc.leg) { const s = animReflect(u, LP, LD, PI * r); u = [s[0], s[1]]; bul += s[2] * 0.35; }
+      return P(u[0], u[1], pc.h + bul / D);
+    });
+    out.push(F(pts, { hl: (pc.leg && mov(r)) || (pc.head && mov(hd)) }));
+  }
+  return out;
+}
+const sideBfull = o => [...sideB({ ...o, hd: 0 }), ...sideB(o).map(mirrorX)];  // cabeça só do lado esquerdo
+const withBack = (front, back) => [...front, ...back.map(mirrorY)];
+
+/* ---------- linhas de dobra de cada passo ---------- */
+const kiteLines = h => [L(Bq, PRq, h, 'valley'), L(Bq, [-PRq[0], PRq[1]], h, 'valley')];
+const topLine = (h, type = 'valley') => [L([-PRq[0], PRq[1]], PRq, h, type)];
+function legLines(h) {
+  const a = [LP[0] - LD[0] * 0.1, LP[1] - LD[1] * 0.1], b = [LP[0] + LD[0] * 0.1, LP[1] + LD[1] * 0.1];
+  const l = L(a, b, h, 'mountain'); return [l, mirrorLineX(l)];
+}
+function headLine(h) {
+  const a = reflect2([HP[0] - HD[0] * .05, HP[1] - HD[1] * .05], LP, LD), b = reflect2([HP[0] + HD[0] * .05, HP[1] + HD[1] * .05], LP, LD);
+  return [mirrorLineX(L(a, b, h, 'mountain'))];
+}
+const frontBack = ls => [...ls, ...ls.map(mirrorLineY)];
+
+/* ---------- os 12 passos ---------- */
+let flap = 0;   // oscilação das asas no modelo pronto
+const STEPS = [
+  { title: 'O papel', view: 'flat', dur: 3,
+    text: 'Use um papel quadrado. O clássico tem 15 × 15 cm. Deixe o lado colorido para cima.',
+    tip: 'Papel de origami fino (kami) marca vincos melhor que sulfite, mas qualquer quadrado serve.',
+    build: t => ({ faces: squareFaces({}, []), lift: (1 - ease(t)) * 0.6 }) },
+  { title: 'Vincos nas diagonais', view: 'flat', dur: 6,
+    text: 'Dobre ao meio na diagonal, vinque bem e desdobre. Repita na outra diagonal.',
+    tip: 'Passe a unha sobre a dobra para deixar o vinco bem marcado.',
+    build: t => {
+      const f1 = bump(t, .03, .47), f2 = bump(t, .53, .97);
+      return {
+        faces: squareFaces({ d1: t > .25, d2: t > .75 }, [
+          { test: c => c[0] - c[1] > 0, a: SQ.BL, b: SQ.TR, ang: PI * f1, dir: 1, h: .5 },
+          { test: c => c[0] + c[1] < 0, a: SQ.BR, b: SQ.TL, ang: PI * f2, dir: 1, h: .5 }]),
+        lines: t < .5 ? [L(SQ.BL, SQ.TR, .4, 'valley')] : [L(SQ.BR, SQ.TL, .4, 'valley')] };
+    } },
+  { title: 'Vincos ao meio', view: 'flat', dur: 7,
+    text: 'Vire o papel, com o lado branco para cima. Dobre ao meio, borda com borda, e desdobre. Repita no outro sentido.',
+    tip: 'Vistos do lado colorido, esses vincos são dobras montanha. É essa alternância que faz o papel se recolher no próximo passo.',
+    build: t => {
+      const f1 = bump(t, .18, .57), f2 = bump(t, .6, .99);
+      return {
+        rotZ: PI * seg(t, 0, .14),
+        faces: squareFaces({ d1: 1, d2: 1, m1: t > .375, m2: t > .8 }, [
+          { test: c => c[1] < 0, a: SQ.L, b: SQ.R, ang: PI * f1, dir: -1, h: -.5 },
+          { test: c => c[0] < 0, a: SQ.Bm, b: SQ.T, ang: PI * f2, dir: -1, h: -.5 }]),
+        lines: t < .14 ? [] : t < .58 ? [L(SQ.L, SQ.R, -.4, 'valley')] : [L(SQ.Bm, SQ.T, -.4, 'valley')] };
+    } },
+  { title: 'Base preliminar', view: 'collapse', dur: 7,
+    text: 'Vire de novo, lado colorido para cima. Empurre o centro para baixo e junte os quatro cantos embaixo: o papel se recolhe num quadrado menor, com duas abas de cada lado.',
+    tip: 'Se o papel resistir, reforce os vincos dos passos 2 e 3. Deixe a ponta aberta (os quatro cantos) virada para você.',
+    build: t => ({ rotZ: PI * (1 - seg(t, 0, .14)), faces: collapseFaces(t) }) },
+  { title: 'Dobra pipa', view: 'base', dur: 4.5,
+    text: 'Com a ponta aberta para baixo, leve as bordas inferiores da camada da frente até o vinco central.',
+    tip: 'Alinhe as bordas exatamente sobre o vinco: a precisão aqui define a forma final.',
+    build: t => ({ faces: withBack(both(sideA(seg(t, .05, .95), 0, 0)), both(sideA(0, 0, 0))), lines: t < .95 ? kiteLines(2.6) : [] }) },
+  { title: 'Vinco do topo', view: 'base', dur: 6,
+    text: 'Dobre o triângulo de cima para baixo, por cima das abas, e vinque bem. Depois desdobre o triângulo e as duas abas.',
+    tip: 'Esse vinco horizontal é a dobradiça da dobra pétala.',
+    build: t => {
+      const tau = seg(t, .04, .34) - seg(t, .44, .68), k = 1 - seg(t, .72, .98);
+      return { faces: withBack(both(sideA(k, tau, 0)), both(sideA(0, 0, 0))), lines: t < .4 ? topLine(4.6) : [] };
+    } },
+  { title: 'Dobra pétala', view: 'base', dur: 6,
+    text: 'Levante a ponta de baixo da camada da frente, usando o vinco horizontal como dobradiça. As laterais se dobram para dentro pelos vincos da pipa. Achate tudo.',
+    tip: 'É a dobra mais difícil do tsuru. Vá devagar e deixe os vincos guiarem o papel.',
+    build: t => ({ faces: withBack(both(sideA(0, 0, seg(t, .05, .95))), both(sideA(0, 0, 0))),
+                   lines: t < .5 ? [...topLine(2.1), ...kiteLines(2.1).map(l => ({ ...l, type: 'mountain' }))] : [] }) },
+  { title: 'Base do pássaro', view: 'base', dur: 9,
+    text: 'Vire o modelo e repita os passos 5 a 7 no verso: pipa, vinco do topo e pétala. O resultado é a base do pássaro.',
+    tip: 'As duas pontas de baixo, que ficam separadas, viram pescoço e cauda. As de cima viram as asas.',
+    build: t => {
+      const k = seg(t, .15, .33) - seg(t, .64, .76), tau = seg(t, .36, .48) - seg(t, .52, .62), p = seg(t, .79, 1);
+      let lines = [];
+      if (t > .13 && t < .34) lines = kiteLines(2.6);
+      else if (t > .34 && t < .5) lines = topLine(4.6);
+      else if (t > .77 && t < .9) lines = [...topLine(2.1), ...kiteLines(2.1).map(l => ({ ...l, type: 'mountain' }))];
+      return { rotZ: PI * seg(t, 0, .12), faces: withBack(both(sideA(0, 0, 1)), both(sideA(k, tau, p))), lines: lines.map(mirrorLineY) };
+    } },
+  { title: 'Afinar as pontas', view: 'base', dur: 7,
+    text: 'Leve as bordas inferiores da camada da frente até o centro. Vire e repita no verso. As duas pontas de baixo ficam finas.',
+    tip: 'Quanto mais finas as pontas, mais elegante fica o pescoço.',
+    build: t => {
+      const nf = seg(t, .03, .4), nb = seg(t, .62, .99);
+      const l = [L(Bq, QRq, 3.6, 'valley'), L(Bq, [-QRq[0], QRq[1]], 3.6, 'valley')];
+      return { rotZ: PI * seg(t, .45, .58), faces: withBack(sideBfull({ n: nf }), sideBfull({ n: nb })),
+               lines: t < .42 ? l : t > .58 && t < .99 ? l.map(mirrorLineY) : [] };
+    } },
+  { title: 'Pescoço e cauda', view: 'base', dur: 5,
+    text: 'Faça uma dobra invertida interna em cada ponta fina: abra um pouco as camadas e leve a ponta para cima, entre as asas.',
+    tip: 'Marque antes a dobra para os dois lados. Assim a ponta entra sem amassar.',
+    build: t => { const r = seg(t, .05, .95); return { faces: withBack(sideBfull({ r }), sideBfull({ r })), lines: t < .95 ? frontBack(legLines(9)) : [] }; } },
+  { title: 'Cabeça', view: 'base', dur: 4,
+    text: 'Numa das pontas, faça outra dobra invertida interna, bem pequena, para formar a cabeça.',
+    tip: 'Uma cabeça curta e inclinada para baixo deixa o tsuru mais natural.',
+    build: t => { const hd = seg(t, .05, .95); return { faces: withBack(sideBfull({ r: 1, hd }), sideBfull({ r: 1, hd })), lines: t < .95 ? frontBack(headLine(9)) : [] }; } },
+  { title: 'Asas', view: 'stand', dur: 5,
+    text: 'Abaixe as duas asas e coloque o tsuru de pé. Puxe as asas com cuidado para dar volume ao corpo. Pronto!',
+    tip: 'Pela tradição japonesa, quem dobra mil tsurus (senbazuru) pode fazer um pedido.',
+    build: t => {
+      const s = seg(t, .35, 1), w = WING_MAX * s + (t >= 1 ? flap : 0);
+      const o = { r: 1, hd: 1, w, hlW: mov(s) };
+      return { rotX: PI / 2 * seg(t, 0, .4), faces: withBack(sideBfull(o), sideBfull(o)), lines: t < .35 ? frontBack(topLine(8.2)) : [] };
+    } },
+];
+
+/* ==========================================================================
+   CENA
+   ========================================================================== */
+const PAPERS = {
+  shu:    { color: '#c43a2f', line: '#fff3dc' },
+  ai:     { color: '#2f4f8f', line: '#fff3dc' },
+  kin:    { color: '#d6a23a', line: '#2a1d0a' },
+  midori: { color: '#5f9e6e', line: '#0f2418' },
+};
+const stageEl = document.getElementById('stage');
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+} catch (e) {
+  stageEl.insertAdjacentHTML('beforeend', '<div class="err">Este navegador não conseguiu iniciar o WebGL, necessário para o modelo 3D. Tente outro navegador ou ative a aceleração de hardware.</div>');
+  throw e;
+}
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+stageEl.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(38, 1, 0.05, 60);
+camera.position.set(0, 3.3, 2.5);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.minDistance = 1.2; controls.maxDistance = 9;
+controls.maxPolarAngle = PI * 0.49;
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a909c, 1.1));
+const sun = new THREE.DirectionalLight(0xffffff, 2.0);
+sun.position.set(2.2, 5, 2.8);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -2.6, right: 2.6, top: 2.6, bottom: -2.6, near: 1, far: 12 });
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.01;
+scene.add(sun);
+const fill = new THREE.DirectionalLight(0xdfe8ff, 0.55); fill.position.set(-3, 2, -2); scene.add(fill);
+
+/* Base de corte verde com grade de 1 cm (o papel de 15 cm mede 2 unidades). */
+function makeMat() {
+  const cm = 2 / 15, tile = 5, px = 512, s = px / tile, size = cm * 240;
+  const c = document.createElement('canvas'); c.width = c.height = px;
+  const g = c.getContext('2d');
+  g.fillStyle = '#2d5a4c'; g.fillRect(0, 0, px, px);
+  g.strokeStyle = 'rgba(200,230,215,.24)'; g.lineWidth = 1.5;
+  for (let i = 1; i < tile; i++) { g.beginPath(); g.moveTo(i * s, 0); g.lineTo(i * s, px); g.stroke(); g.beginPath(); g.moveTo(0, i * s); g.lineTo(px, i * s); g.stroke(); }
+  g.strokeStyle = 'rgba(220,240,230,.55)'; g.lineWidth = 3; g.strokeRect(0, 0, px, px);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(240 / tile, 240 / tile);
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), new THREE.MeshStandardMaterial({ map: tex, roughness: .95, metalness: 0 }));
+  m.rotation.x = -PI / 2; m.position.y = -0.001; m.receiveShadow = true;
+  return m;
+}
+scene.fog = new THREE.Fog(0x2d5a4c, 6, 15);
+scene.add(makeMat());
+
+const model = new THREE.Group();
+scene.add(model);
+const mats = {};
+function makeMats(key) {
+  const pc = new THREE.Color(PAPERS[key].color);
+  const base = { roughness: .82, metalness: 0, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 };
+  const hlE = new THREE.Color('#ffd27a');
+  const defs = {
+    front: { color: pc, side: THREE.FrontSide },
+    frontHL: { color: pc, side: THREE.FrontSide, emissive: hlE, emissiveIntensity: .16 },
+    backPaper: { color: pc, side: THREE.FrontSide },
+    backPaperHL: { color: pc, side: THREE.FrontSide, emissive: hlE, emissiveIntensity: .16 },
+    backWhite: { color: new THREE.Color('#f3f0ea'), side: THREE.FrontSide },
+    backWhiteHL: { color: new THREE.Color('#f3f0ea'), side: THREE.FrontSide, emissive: hlE, emissiveIntensity: .12 },
+  };
+  for (const k in defs) {
+    if (!mats[k]) mats[k] = new THREE.MeshStandardMaterial({ ...base, ...defs[k] });
+    else { mats[k].color.copy(defs[k].color); }
+  }
+  if (!mats.line) {
+    mats.edge = new THREE.LineBasicMaterial({ color: 0x000000, transparent: true, opacity: .38 });
+    mats.crease = new THREE.LineBasicMaterial({ color: 0x000000, transparent: true, opacity: .16 });
+    mats.line = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
+  }
+  mats.line.color.set(PAPERS[key].line);
+}
+let paperKey = 'shu';
+try { const s = localStorage.getItem('tsuru-paper'); if (s && PAPERS[s]) paperKey = s; } catch (e) {}
+makeMats(paperKey);
+
+const meshes = {};
+for (const k of ['front', 'frontHL', 'backPaper', 'backPaperHL', 'backWhite', 'backWhiteHL']) {
+  const m = new THREE.Mesh(new THREE.BufferGeometry(), mats[k]);
+  m.castShadow = true; m.frustumCulled = false; model.add(m); meshes[k] = m;
+}
+const edgeLines = new THREE.LineSegments(new THREE.BufferGeometry(), mats.edge);
+const creaseLines = new THREE.LineSegments(new THREE.BufferGeometry(), mats.crease);
+const foldRibbons = new THREE.Mesh(new THREE.BufferGeometry(), mats.line);
+for (const o of [edgeLines, creaseLines, foldRibbons]) { o.frustumCulled = false; model.add(o); }
+
+function setGeom(mesh, arr, normals = true) {
+  const g = mesh.geometry;
+  g.setAttribute('position', new THREE.Float32BufferAttribute(arr, 3));
+  g.deleteAttribute('normal');   // computeVertexNormals reaproveitaria o buffer antigo, de outro tamanho
+  if (normals) g.computeVertexNormals();
+  g.attributes.position.needsUpdate = true;
+}
+function pushTri(arr, a, b, c) { arr.push(a.x, a.y, a.z, b.x, b.y, b.z, c.x, c.y, c.z); }
+function dashSegments(a, b, type) {
+  const pat = type === 'valley' ? [0.055, 0.035] : [0.07, 0.025, 0.012, 0.025, 0.012, 0.025];
+  const len = a.distanceTo(b), dir = b.clone().sub(a).normalize(), out = [];
+  let s = 0, i = 0;
+  while (s < len) { const e = Math.min(len, s + pat[i % pat.length]); if (i % 2 === 0) out.push([s, e]); s = e; i++; }
+  return out.map(([s0, s1]) => [a.clone().addScaledVector(dir, s0), a.clone().addScaledVector(dir, s1)]);
+}
+
+function updateModel(state) {
+  const B = { front: [], frontHL: [], backPaper: [], backPaperHL: [], backWhite: [], backWhiteHL: [] };
+  const ed = [], cr = [];
+  for (const f of state.faces) {
+    const p = f.pts;
+    for (let i = 1; i < p.length - 1; i++) {
+      pushTri(B[f.hl ? 'frontHL' : 'front'], p[0], p[i], p[i + 1]);
+      const bk = f.back === 'white' ? (f.hl ? 'backWhiteHL' : 'backWhite') : (f.hl ? 'backPaperHL' : 'backPaper');
+      pushTri(B[bk], p[0], p[i + 1], p[i]);   // verso: mesma face com a ordem invertida
+    }
+    for (let i = 0; i < p.length; i++) {
+      const tp = f.edges ? f.edges[i] : 1;
+      if (!tp) continue;
+      const a = p[i], b = p[(i + 1) % p.length];
+      (tp === 2 ? cr : ed).push(a.x, a.y, a.z, b.x, b.y, b.z);
+    }
+  }
+  for (const k in B) setGeom(meshes[k], B[k]);
+  setGeom(edgeLines, ed, false); setGeom(creaseLines, cr, false);
+  const rb = [], wdt = 0.0075, up = V(0, 1, 0);
+  for (const l of state.lines || []) {
+    const side = l.b.clone().sub(l.a).cross(up).normalize().multiplyScalar(wdt);
+    for (const [a, b] of dashSegments(l.a, l.b, l.type)) {
+      const a1 = a.clone().add(side), a2 = a.clone().sub(side), b1 = b.clone().add(side), b2 = b.clone().sub(side);
+      pushTri(rb, a1, b1, b2); pushTri(rb, a1, b2, a2);
+    }
+  }
+  setGeom(foldRibbons, rb, false);
+
+  // apoiar o modelo na base de corte: o ponto mais baixo encosta em y=0
+  model.rotation.set(state.rotX || 0, 0, state.rotZ || 0);
+  model.updateMatrix();
+  const m = new THREE.Matrix4().makeRotationFromEuler(model.rotation), tmp = V(0, 0, 0);
+  let minY = Infinity;
+  for (const f of state.faces) for (const p of f.pts) { tmp.copy(p).applyMatrix4(m); if (tmp.y < minY) minY = tmp.y; }
+  model.position.set(0, -minY + 0.003 + (state.lift || 0), 0);
+}
+
+/* ---------- câmera: um enquadramento por tipo de passo ---------- */
+const VIEWS = {
+  flat:     { p: [0, 3.3, 2.5],   t: [0, 0, 0] },
+  collapse: { p: [2.5, 2.4, 3.1], t: [0, .55, 0] },
+  base:     { p: [0, 2.4, 1.75],  t: [0, 0, -.32] },
+  stand:    { p: [2.3, 1.3, 2.35], t: [0, .5, 0] },
+};
+let tween = null;
+function viewFor(name) {
+  const v = VIEWS[name], asp = camera.aspect, k = asp < 1 ? Math.min(1.9, Math.pow(1 / asp, 0.75)) : 1;
+  const t = V(...v.t), p = V(...v.p).sub(t).multiplyScalar(k).add(t);
+  return { p, t };
+}
+function goView(name, instant) {
+  const to = viewFor(name);
+  if (instant) { camera.position.copy(to.p); controls.target.copy(to.t); controls.update(); tween = null; return; }
+  tween = { fp: camera.position.clone(), ft: controls.target.clone(), tp: to.p, tt: to.t, s: 0 };
+}
+controls.addEventListener('start', () => { tween = null; });
+
+/* ==========================================================================
+   INTERFACE
+   ========================================================================== */
+const $ = id => document.getElementById(id);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur = 0, tt = 0, playing = !reduce, speed = 1, hold = 0, lastView = null;
+
+const list = $('stepList');
+STEPS.forEach((s, i) => {
+  const li = document.createElement('li');
+  li.innerHTML = `<button id="step-${i + 1}"><span class="n">${String(i + 1).padStart(2, '0')}</span><span>${s.title}</span></button>`;
+  li.firstElementChild.addEventListener('click', () => { goStep(i, 0); playing = true; syncUI(); });
+  list.appendChild(li);
+});
+
+function goStep(i, t = 0) {
+  cur = clamp(i, 0, STEPS.length - 1); tt = t; hold = 0;
+  const v = STEPS[cur].view;
+  if (v !== lastView) { goView(v, lastView === null); lastView = v; }
+  syncUI();
+}
+function syncUI() {
+  const s = STEPS[cur];
+  $('badge').textContent = String(cur + 1).padStart(2, '0');
+  $('stepNum').textContent = `Passo ${cur + 1} de ${STEPS.length}`;
+  $('stepTitle').textContent = s.title;
+  $('stepText').textContent = s.text;
+  $('stepTip').textContent = s.tip || '';
+  $('prev').disabled = cur === 0;
+  $('next').disabled = cur === STEPS.length - 1;
+  $('scrub').value = Math.round(tt * 1000);
+  $('playLabel').textContent = playing ? 'Pausar' : (tt >= 1 ? 'Repetir' : 'Reproduzir');
+  $('playIcon').innerHTML = playing ? '<path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/>' : '<path d="M4 2.5v11l9-5.5z"/>';
+  [...list.children].forEach((li, i) => { const b = li.firstElementChild; b.classList.toggle('active', i === cur); b.classList.toggle('done', i < cur); b.setAttribute('aria-current', i === cur ? 'step' : 'false'); });
+}
+$('prev').onclick = () => { goStep(cur - 1, 0); playing = true; syncUI(); };
+$('next').onclick = () => { goStep(cur + 1, 0); playing = true; syncUI(); };
+$('play').onclick = () => { if (!playing && tt >= 1) tt = 0; playing = !playing; hold = 0; syncUI(); };
+const scrub = $('scrub');
+scrub.addEventListener('input', () => { tt = scrub.value / 1000; playing = false; syncUI(); });
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  speed = +b.dataset.speed;
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+}));
+document.querySelectorAll('.chip').forEach(b => {
+  b.setAttribute('aria-pressed', String(b.dataset.color === paperKey));
+  b.addEventListener('click', () => {
+    paperKey = b.dataset.color; makeMats(paperKey);
+    try { localStorage.setItem('tsuru-paper', paperKey); } catch (e) {}
+    document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  });
+});
+window.addEventListener('keydown', e => {
+  if (e.target.closest('input, select, textarea')) return;
+  if (e.key === 'ArrowRight') $('next').click();
+  else if (e.key === 'ArrowLeft') $('prev').click();
+  else if (e.key === ' ') { e.preventDefault(); $('play').click(); }
+});
+
+function resize() {
+  const w = stageEl.clientWidth, h = stageEl.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / Math.max(1, h); camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(stageEl);
+resize();
+
+let last = performance.now(), clock = 0;
+function frame(now) {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now; clock += dt;
+  if (playing) {
+    if (tt < 1) tt = Math.min(1, tt + dt * speed / STEPS[cur].dur);
+    else if ($('auto').checked && cur < STEPS.length - 1) { hold += dt * speed; if (hold > 1.1) { goStep(cur + 1, 0); } }
+    else if (cur < STEPS.length - 1) { playing = false; syncUI(); }
+    scrub.value = Math.round(tt * 1000);
+  }
+  flap = (cur === STEPS.length - 1 && tt >= 1 && !reduce) ? Math.sin(clock * 1.6) * 0.1 : 0;
+  updateModel(STEPS[cur].build(tt));
+  if (tween) {
+    tween.s = Math.min(1, tween.s + dt / 1.2); const e = ease(tween.s);
+    camera.position.lerpVectors(tween.fp, tween.tp, e); controls.target.lerpVectors(tween.ft, tween.tt, e);
+    if (tween.s >= 1) tween = null;
+  }
+  controls.update();
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+goStep(0, 0);
+requestAnimationFrame(frame);
+
+/* ---------- exportação dos modelos (usada pelo script tools/export-glb.mjs) ---------- */
+function stateToGroup(i, t) {
+  const st = STEPS[i].build(t);
+  const m = new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(st.rotX || 0, 0, st.rotZ || 0));
+  let minY = Infinity;
+  const faces = st.faces.map(f => ({ ...f, pts: f.pts.map(p => { const q = p.clone().applyMatrix4(m); minY = Math.min(minY, q.y); return q; }) }));
+  const fr = [], bp = [], bw = [];
+  for (const f of faces) {
+    const p = f.pts.map(q => V(q.x, q.y - minY, q.z));
+    for (let k = 1; k < p.length - 1; k++) {
+      pushTri(fr, p[0], p[k], p[k + 1]);
+      pushTri(f.back === 'white' ? bw : bp, p[0], p[k + 1], p[k]);
+    }
+  }
+  const g = new THREE.Group(); g.name = `tsuru-passo-${String(i + 1).padStart(2, '0')}`;
+  const pc = new THREE.Color(PAPERS[paperKey].color);
+  const add = (arr, color, name) => {
+    if (!arr.length) return;
+    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(arr, 3)); geo.computeVertexNormals();
+    const mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color, roughness: .82, name })); mesh.name = name; g.add(mesh);
+  };
+  add(fr, pc, 'papel-frente'); add(bp, pc, 'papel-verso'); add(bw, new THREE.Color('#f3f0ea'), 'papel-branco');
+  return g;
+}
+window.tsuru = {
+  steps: STEPS.map(s => s.title),
+  show(i, t = 1) { playing = false; goStep(i, t); goView(STEPS[i].view, true); syncUI(); },
+  exportGLB(i, t = 1) {
+    return new Promise((res, rej) => new GLTFExporter().parse(stateToGroup(i, t), buf => {
+      const b = new Uint8Array(buf); let s = ''; for (let k = 0; k < b.length; k++) s += String.fromCharCode(b[k]); res(btoa(s));
+    }, rej, { binary: true }));
+  },
+};
+</script>
+</body>
+</html>
