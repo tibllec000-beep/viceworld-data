@@ -790,7 +790,9 @@ new ResizeObserver(resize).observe(stageEl);
 resize();
 
 let last = performance.now(), clock = 0;
+let videoMode = false;   // captura de vídeo: o laço normal para e cada quadro é desenhado sob demanda
 function frame(now) {
+  if (videoMode) { requestAnimationFrame(frame); return; }
   const dt = Math.min(0.05, (now - last) / 1000); last = now; clock += dt;
   if (playing) {
     if (tt < 1) tt = Math.min(1, tt + dt * speed / STEPS[cur].dur);
@@ -837,6 +839,22 @@ function stateToGroup(i, t) {
   return g;
 }
 window.tsuru = {
+  /* Desenha um quadro determinístico: passo i no instante t, câmera entre a vista
+     anterior (from) e a do passo (blend 0→1), girada em torno do alvo (yaw, rad). */
+  videoFrame(i, t, o = {}) {
+    videoMode = true; cur = i; tt = t; flap = o.flap || 0;
+    if (o.paper && PAPERS[o.paper] && o.paper !== paperKey) { paperKey = o.paper; makeMats(paperKey); }
+    updateModel(STEPS[i].build(t));
+    const a = viewFor(o.from || STEPS[i].view), b = viewFor(STEPS[i].view), e = ease(clamp(o.blend ?? 1));
+    const tgt = a.t.clone().lerp(b.t, e), off = a.p.clone().lerp(b.p, e).sub(tgt);
+    off.applyAxisAngle(V(0, 1, 0), o.yaw || 0).multiplyScalar(o.zoom || 1);
+    tgt.y -= o.dy || 0;   // dy > 0 sobe o modelo no quadro (abre espaço para a legenda)
+    camera.position.copy(tgt).add(off); camera.lookAt(tgt);
+    renderer.render(scene, camera);
+  },
+  durations: STEPS.map(s => s.dur),
+  texts: STEPS.map(s => s.text),
+  views: STEPS.map(s => s.view),
   steps: STEPS.map(s => s.title),
   show(i, t = 1) { playing = false; goStep(i, t); goView(STEPS[i].view, true); syncUI(); },
   exportGLB(i, t = 1) {
