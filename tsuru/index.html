@@ -366,7 +366,6 @@ function sideA(k, tau, p) {   // metade direita de um lado (frente); camadas h>0
 
 /* ---------- 9–12: afinar, dobras invertidas, cabeça e asas ---------- */
 const QRq = [Math.tan(PI / 16), 1 - A];                       // bissetriz de 22,5° a partir de B
-const PRpq = [0, -A + Math.hypot(PRq[0], PRq[1] + A)];        // PR refletido no vinco
 const LP = [0.06, 0.2];                                       // pivô da dobra invertida (pescoço/cauda)
 const LEG_PHI = (Math.atan2(Bq[1] - LP[1], Bq[0] - LP[0]) + 60 * PI / 180) / 2;
 const LD = [Math.cos(LEG_PHI), Math.sin(LEG_PHI)];
@@ -409,34 +408,61 @@ function animReflect(q, p0, d, ang) {
 }
 const reflect2 = (q, p0, d) => { const r = animReflect(q, p0, d, PI); return [r[0], r[1]]; };
 
+/* Afinar: uma linha só, de B até a borda de cima da pétala (X), dobra TODAS as
+   camadas da frente daquele lado juntas; o modelo vira uma ponta de flecha. */
+const NAR_D = [Math.sin(PI / 16), Math.cos(PI / 16)];          // passa por QR
+const NAR_X = (() => {   // interseção com a borda B'–PR
+  const ex = PRq[0] - BPq[0], ey = PRq[1] - BPq[1];
+  const det = NAR_D[0] * (-ey) - NAR_D[1] * (-ex);
+  const rx = BPq[0] - Bq[0], ry = BPq[1] - Bq[1];
+  const sN = (rx * (-ey) - ry * (-ex)) / det;
+  return [Bq[0] + NAR_D[0] * sN, Bq[1] + NAR_D[1] * sN];
+})();
+const NAR_HINGE = 8.5;   // acima de todas as camadas: as abas dobradas ficam por cima, visíveis
 function sideB({ n = 1, r = 0, hd = 0, w = 0, hlW = false }) {
   const out = [];
-  out.push(F([Tq, PRq, RPq].map(q => uvP(q, 1))), F([Tq, PRq, RPq].map(q => uvP(q, 2))));
-  const [wa, wb] = hingeTop(8);
-  for (const f of [{ uv: [BPq, RPq, PRq], h: 7.5 }, { uv: [RPq, PRq, BPq], h: 8 }]) {
-    let pts = f.uv.map(q => uvP(q, f.h));
-    if (w > 0) pts = foldPts(pts, wa, wb, w);
-    out.push(F(pts, { hl: hlW }));
+  const base = [
+    { uv: [Tq, PRq, RPq], h: 1, role: 'body' }, { uv: [Tq, PRq, RPq], h: 2, role: 'body' },
+    { uv: [RPq, PRq, Bq], h: 1, role: 'leg' },  { uv: [Bq, RPq, PRq], h: 3, role: 'leg' },
+    { uv: [BPq, RPq, PRq], h: 7.5, role: 'wing' }, { uv: [RPq, PRq, BPq], h: 8, role: 'wing' },
+  ];
+  const outerLeft = sideVal(PRq, Bq, NAR_D) > 0;
+  let pieces = [];
+  for (const f of base) {
+    if (n <= 0) { pieces.push({ ...f }); continue; }
+    const [Lp, Rp] = splitPoly(f.uv, Bq, NAR_D);
+    const inner = outerLeft ? Rp : Lp, outer = outerLeft ? Lp : Rp;
+    if (inner) pieces.push({ ...f, uv: inner });
+    if (outer) pieces.push({ ...f, uv: outer, folded: true });
   }
-  if (n < 1) {
-    const a = uvP(Bq, 3.5), b = uvP(QRq, 3.5);
-    for (const h of [1, 3]) {
-      out.push(F([Bq, QRq, RPq].map(q => uvP(q, h))));
-      let pts = [Bq, PRq, QRq].map(q => uvP(q, h));
-      if (n > 0) pts = foldPts(pts, a, b, PI * n);
-      out.push(F(pts, { hl: mov(n) }));
+  const [wa, wb] = hingeTop(8);
+  if (n < 1) {   // dobrando: as abas externas giram juntas em torno da linha B–X
+    const a = uvP(Bq, NAR_HINGE), b = uvP(NAR_X, NAR_HINGE);
+    for (const pc of pieces) {
+      let pts = pc.uv.map(q => uvP(q, pc.h));
+      if (pc.folded && n > 0) pts = foldPts(pts, a, b, PI * n);
+      out.push(F(pts, { hl: pc.folded && mov(n) }));
     }
     return out;
   }
-  let pieces = [{ uv: [Bq, QRq, RPq], h: 1 }, { uv: [Bq, QRq, RPq], h: 3 }, { uv: [Bq, PRpq, QRq], h: 4 }, { uv: [Bq, PRpq, QRq], h: 6 }];
-  if (hd > 0) pieces = splitBy(pieces, HP, HD, 'head');
-  if (r > 0) pieces = splitBy(pieces, LP, LD, 'leg');
-  for (const pc of pieces) {
+  // dobrado: abas refletidas na linha, com a ordem das camadas invertida
+  pieces = pieces.map(pc => pc.folded ? { ...pc, uv: pc.uv.map(q => reflect2(q, Bq, NAR_D)), h: 2 * NAR_HINGE - pc.h } : pc);
+  for (const pc of pieces.filter(p => p.role !== 'leg')) {
+    let pts = pc.uv.map(q => uvP(q, pc.h));
+    if (pc.role === 'wing' && w > 0) pts = foldPts(pts, wa, wb, w);
+    out.push(F(pts, { hl: pc.role === 'wing' && hlW }));
+  }
+  let legs = pieces.filter(p => p.role === 'leg');
+  if (hd > 0) legs = splitBy(legs, HP, HD, 'head');
+  if (r > 0) legs = splitBy(legs, LP, LD, 'leg');
+  for (const pc of legs) {
+    // a ponta que sobe vai para DENTRO, entre as asas: camadas abaixo da pétala (h < 8)
+    const h = pc.leg && pc.h > 8 ? lerp(pc.h, pc.h - 10, r) : pc.h;
     const pts = pc.uv.map(q => {
       let u = q, bul = 0;
       if (pc.head) { const s = animReflect(u, HP, HD, PI * hd); u = [s[0], s[1]]; bul += s[2] * 0.35; }
       if (pc.leg) { const s = animReflect(u, LP, LD, PI * r); u = [s[0], s[1]]; bul += s[2] * 0.35; }
-      return P(u[0], u[1], pc.h + bul / D);
+      return P(u[0], u[1], h + bul / D);
     });
     out.push(F(pts, { hl: (pc.leg && mov(r)) || (pc.head && mov(hd)) }));
   }
@@ -524,7 +550,7 @@ const STEPS = [
     tip: 'Quanto mais finas as pontas, mais elegante fica o pescoço.',
     build: t => {
       const nf = seg(t, .03, .4), nb = seg(t, .62, .99);
-      const l = [L(Bq, QRq, 3.6, 'valley'), L(Bq, [-QRq[0], QRq[1]], 3.6, 'valley')];
+      const l = [L(Bq, NAR_X, 9, 'valley'), L(Bq, [-NAR_X[0], NAR_X[1]], 9, 'valley')];
       return { rotZ: PI * seg(t, .45, .58), faces: withBack(sideBfull({ n: nf }), sideBfull({ n: nb })),
                lines: t < .42 ? l : t > .58 && t < .99 ? l.map(mirrorLineY) : [] };
     } },
