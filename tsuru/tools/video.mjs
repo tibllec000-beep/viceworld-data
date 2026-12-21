@@ -104,7 +104,9 @@ let prevView = meta.views[0];
 for (let i = 0; i < N; i++) {
   const from = prevView, dur = meta.durs[i] * SLOW;
   const cap = a => ({ kicker: `PASSO ${String(i + 1).padStart(2, '0')} / ${N}`, title: meta.titles[i], text: meta.texts[i], alpha: a });
-  const cam = (s, blend) => ({ from, blend, yaw: sway(s), paper, dy: H > W ? 0.35 : 0.22 });
+  // afasta a câmera onde o modelo é largo para o quadro (papel aberto no vertical) ou encosta na legenda
+  const zoom = H > W ? (meta.views[i] === 'flat' ? 1.32 : meta.views[i] === 'base' ? 1.12 : 1.05) : (meta.views[i] === 'base' ? 1.12 : 1.04);
+  const cam = (s, blend) => ({ from, blend, yaw: sway(s), paper, zoom, dy: H > W ? 0.35 : 0.26 });
   const pre = Math.max(0.35, 1.0 / SPEED), post = Math.max(0.45, 1.1 / SPEED);
   add(pre, (k, n) => { const s = (clock += 1 / FPS); return [i, 0, cam(s, (k / FPS) / BLEND), { ...cap(Math.min(1, k / 9)), progress: i / N }]; });
   add(dur, (k, n) => { const s = (clock += 1 / FPS); return [i, k / (n - 1), cam(s, (pre + k / FPS) / BLEND), { ...cap(1), progress: (i + k / n) / N }]; });
