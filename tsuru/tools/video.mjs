@@ -1,5 +1,6 @@
 // Renderiza o tutorial do tsuru como vídeo MP4, quadro a quadro.
-// Uso: node tools/video.mjs [largura] [altura] [saida.mp4] [cor do papel]
+// Uso: node tools/video.mjs [largura] [altura] [saida.mp4] [cor do papel] [velocidade]
+//   velocidade 1 = ritmo de aula; 2 = ritmo de redes sociais (≈ 50 s)
 //   node tools/video.mjs 1280 720  videos/tsuru-tutorial.mp4
 //   node tools/video.mjs 720  1280 videos/tsuru-tutorial-vertical.mp4
 // Requer Playwright (Chromium) e ffmpeg. Se a CDN jsDelivr estiver bloqueada,
@@ -14,7 +15,9 @@ const { chromium } = require('playwright');
 const W = +(process.argv[2] || 1280), H = +(process.argv[3] || 720);
 const out = path.resolve(process.argv[4] || 'videos/tsuru-tutorial.mp4');
 const paper = process.argv[5] || 'shu';
-const FPS = 30, SLOW = 1.15;               // um pouco mais lento que a página, para dar tempo de acompanhar
+const SPEED = +(process.argv[6] || 1);
+const FPS = 30, SLOW = 1.15 / SPEED;        // 1.15: um pouco mais lento que a página, para dar tempo de acompanhar
+const BLEND = 1.6 / SPEED;                  // tempo da transição de câmera entre passos
 fs.mkdirSync(path.dirname(out), { recursive: true });
 
 const here = path.dirname(new URL(import.meta.url).pathname);
@@ -95,20 +98,20 @@ const sway = s => Math.sin(s * 0.35) * 0.22;           // balanço lento da câm
 let clock = 0;
 const total = () => shots.reduce((a, s) => a + s.n, 0);
 
-add(3.2, (k, n) => [N - 1, 1, { yaw: 0.6 + (k / n) * 0.9, zoom: 1.05, flap: Math.sin(k / FPS * 1.6) * 0.1, paper },
+add(Math.max(1.4, 3.2 / SPEED), (k, n) => [N - 1, 1, { yaw: 0.6 + (k / n) * 0.9, zoom: 1.05, flap: Math.sin(k / FPS * 1.6) * 0.1, paper },
   { dim: 0.85, card: 'Tsuru de origami', sub: 'Tutorial em 3D · 12 passos', alpha: Math.min(1, k / 12) }]);
 let prevView = meta.views[0];
 for (let i = 0; i < N; i++) {
   const from = prevView, dur = meta.durs[i] * SLOW;
   const cap = a => ({ kicker: `PASSO ${String(i + 1).padStart(2, '0')} / ${N}`, title: meta.titles[i], text: meta.texts[i], alpha: a });
   const cam = (s, blend) => ({ from, blend, yaw: sway(s), paper, dy: H > W ? 0.35 : 0.22 });
-  const pre = 1.0, post = 1.1;
-  add(pre, (k, n) => { const s = (clock += 1 / FPS); return [i, 0, cam(s, (k / FPS) / 1.6), { ...cap(Math.min(1, k / 9)), progress: i / N }]; });
-  add(dur, (k, n) => { const s = (clock += 1 / FPS); return [i, k / (n - 1), cam(s, (pre + k / FPS) / 1.6), { ...cap(1), progress: (i + k / n) / N }]; });
+  const pre = Math.max(0.35, 1.0 / SPEED), post = Math.max(0.45, 1.1 / SPEED);
+  add(pre, (k, n) => { const s = (clock += 1 / FPS); return [i, 0, cam(s, (k / FPS) / BLEND), { ...cap(Math.min(1, k / 9)), progress: i / N }]; });
+  add(dur, (k, n) => { const s = (clock += 1 / FPS); return [i, k / (n - 1), cam(s, (pre + k / FPS) / BLEND), { ...cap(1), progress: (i + k / n) / N }]; });
   add(post, (k, n) => { const s = (clock += 1 / FPS); return [i, 1, cam(s, 1), { ...cap(1), progress: (i + 1) / N }]; });
   prevView = meta.views[i];
 }
-add(5, (k, n) => [N - 1, 1, { yaw: sway(clock) + ease(k / (n - 1)) * Math.PI * 2, flap: Math.sin(k / FPS * 1.6) * 0.1, paper },
+add(Math.max(3, 5 / SPEED), (k, n) => [N - 1, 1, { yaw: sway(clock) + ease(k / (n - 1)) * Math.PI * 2, flap: Math.sin(k / FPS * 1.6) * 0.1, paper },
   { dim: clamp((k - n + 40) / 40) * 0.8, card: k > n - 40 ? 'Pronto!' : null, title: k > n - 40 ? null : 'Pronto!', kicker: 'TSURU DE ORIGAMI',
     sub: 'Quem dobra mil tsurus (senbazuru) pode fazer um pedido.', alpha: 1, progress: 1 }]);
 

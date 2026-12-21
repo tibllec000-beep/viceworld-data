@@ -225,7 +225,7 @@ import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
    Coordenadas do modelo: x = u, y = altura (camadas), z = -v.
    Cada passo é uma função build(t), t ∈ [0,1], que devolve as faces.
    ========================================================================== */
-const D = 0.0105;                 // espessura visual de uma camada
+const D = 0.0028;                 // espessura visual de uma camada (fina como papel de verdade)
 const A = Math.SQRT1_2;           // 0,7071 — meia diagonal da base preliminar
 const PI = Math.PI;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -322,7 +322,7 @@ function collapseFaces(t) {
   return COLL.map(tr => {
     let pts = tr.lab.map(l => pos[l].clone());
     const n = pts[1].clone().sub(pts[0]).cross(pts[2].clone().sub(pts[0])).normalize();
-    const eps = 0.007 * Math.min(1, p1 * 4) * (1 - p3);
+    const eps = 0.003 * Math.min(1, p1 * 4) * (1 - p3);
     pts.forEach(p => p.addScaledVector(n, eps));
     if (p3 > 0) {
       pts = pts.map(p => p.applyAxisAngle(X, -PI / 2 * p3).add(V(0, 0, -A * p3)));
@@ -704,10 +704,10 @@ function updateModel(state) {
 
 /* ---------- câmera: um enquadramento por tipo de passo ---------- */
 const VIEWS = {
-  flat:     { p: [0, 3.3, 2.5],   t: [0, 0, 0] },
-  collapse: { p: [2.5, 2.4, 3.1], t: [0, .55, 0] },
-  base:     { p: [0, 2.4, 1.75],  t: [0, 0, -.32] },
-  stand:    { p: [2.3, 1.3, 2.35], t: [0, .5, 0] },
+  flat:     { p: [0, 3.9, 1.45],  t: [0, 0, 0] },
+  collapse: { p: [1.5, 3.3, 2.0],  t: [0, .45, 0] },
+  base:     { p: [0, 3.25, 1.05], t: [0, 0, -.32] },
+  stand:    { p: [1.7, 2.4, 1.75], t: [0, .42, 0] },
 };
 let tween = null;
 function viewFor(name) {
