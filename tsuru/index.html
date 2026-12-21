@@ -340,12 +340,18 @@ const RPq = [0, 1 - A];                // R' — o canto R cai no vinco central
 const BPq = [0, 2 - A];                // B' — ponta da pétala levantada
 const hingeTop = h => [P(-PRq[0], PRq[1], h), P(PRq[0], PRq[1], h)];
 
-function sideA(k, tau, p) {   // metade direita de um lado (frente); camadas h>0
+/* Triângulo de cima com TODAS as camadas (frente e verso): elas estão presas no
+   vinco central, então dobram juntas como um bloco só. */
+function topAll(tau) {
+  const [a, b] = hingeTop(4.5);
+  return [1, 2, -1, -2].map(h => F(foldPts([Tq, PRq, RPq].map(q => uvP(q, h)), a, b, PI * tau), { hl: mov(tau) }));
+}
+function sideA(k, tau, p, noTop = false) {   // metade direita de um lado (frente); camadas h>0
   const out = [];
   if (p <= 0) {
     let s1 = [Tq, PRq, RPq].map(q => uvP(q, 1)), s3 = [Tq, PRq, RPq].map(q => uvP(q, 2));
     if (tau > 0) { const [a, b] = hingeTop(4.5); s1 = foldPts(s1, a, b, PI * tau); s3 = foldPts(s3, a, b, PI * tau); }
-    out.push(F(s1, { hl: mov(tau) }), F(s3, { hl: mov(tau) }));
+    if (!noTop) out.push(F(s1, { hl: mov(tau) }), F(s3, { hl: mov(tau) }));
     out.push(F([RPq, PRq, Bq].map(q => uvP(q, 1))), F([RPq, PRq, Bq].map(q => uvP(q, 2))));
     let k2 = [Bq, Rq, PRq].map(q => uvP(q, 1)), k1 = [Bq, Rq, PRq].map(q => uvP(q, 2));
     if (k > 0) { const a = uvP(Bq, 2.5), b = uvP(PRq, 2.5); k2 = foldPts(k2, a, b, PI * k); k1 = foldPts(k1, a, b, PI * k); }
@@ -523,11 +529,11 @@ const STEPS = [
     tip: 'Alinhe as bordas exatamente sobre o vinco: a precisão aqui define a forma final.',
     build: t => ({ faces: withBack(both(sideA(seg(t, .05, .95), 0, 0)), both(sideA(0, 0, 0))), lines: t < .95 ? kiteLines(2.6) : [] }) },
   { title: 'Vinco do topo', view: 'base', dur: 6,
-    text: 'Dobre o triângulo de cima para baixo, por cima das abas, e vinque bem. Depois desdobre o triângulo e as duas abas.',
+    text: 'Dobre o triângulo de cima para baixo, por cima das abas, com todas as camadas juntas, e vinque bem. Depois desdobre o triângulo e as duas abas.',
     tip: 'Esse vinco horizontal é a dobradiça da dobra pétala.',
     build: t => {
       const tau = seg(t, .04, .34) - seg(t, .44, .68), k = 1 - seg(t, .72, .98);
-      return { faces: withBack(both(sideA(k, tau, 0)), both(sideA(0, 0, 0))), lines: t < .4 ? topLine(4.6) : [] };
+      return { faces: [...withBack(both(sideA(k, 0, 0, true)), both(sideA(0, 0, 0, true))), ...both(topAll(tau))], lines: t < .4 ? topLine(4.6) : [] };
     } },
   { title: 'Dobra pétala', view: 'base', dur: 6,
     text: 'Levante a ponta de baixo da camada da frente, usando o vinco horizontal como dobradiça. As laterais se dobram para dentro pelos vincos da pipa. Achate tudo.',
