@@ -159,6 +159,7 @@ body {
     <button class="chip" id="c-ai" data-color="ai" title="Índigo (ai)" aria-label="Índigo" style="background:#2f4f8f"></button>
     <button class="chip" id="c-kin" data-color="kin" title="Dourado (kin)" aria-label="Dourado" style="background:#d6a23a"></button>
     <button class="chip" id="c-midori" data-color="midori" title="Verde (midori)" aria-label="Verde" style="background:#5f9e6e"></button>
+    <button class="chip" id="c-momo" data-color="momo" title="Rosa (momo)" aria-label="Rosa" style="background:#ec7fa9"></button>
   </div>
 </header>
 
@@ -586,6 +587,7 @@ const PAPERS = {
   ai:     { color: '#2f4f8f', line: '#fff3dc' },
   kin:    { color: '#d6a23a', line: '#2a1d0a' },
   midori: { color: '#5f9e6e', line: '#0f2418' },
+  momo:   { color: '#ec7fa9', line: '#fff7fb' },
 };
 const stageEl = document.getElementById('stage');
 let renderer;
@@ -885,7 +887,7 @@ window.tsuru = {
     renderer.render(scene, camera);
   },
   // usados pelas cenas com personagens (tools/cenas.js) na gravação dos vídeos
-  internals: { THREE, renderer, stateToGroup, stopLoop() { videoMode = true; } },
+  internals: { THREE, renderer, stateToGroup, PAPERS, stopLoop() { videoMode = true; } },
   durations: STEPS.map(s => s.dur),
   texts: STEPS.map(s => s.text),
   views: STEPS.map(s => s.view),

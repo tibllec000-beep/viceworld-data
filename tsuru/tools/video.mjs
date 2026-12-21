@@ -1,5 +1,6 @@
 // Renderiza o tutorial do tsuru como vídeo MP4, quadro a quadro.
-// Uso: node tools/video.mjs [largura] [altura] [saida.mp4] [cor do papel] [velocidade]
+// Uso: node tools/video.mjs [largura] [altura] [saida.mp4] [cor do papel] [velocidade] [cenário]
+//   cor do papel: shu | ai | kin | midori | momo (rosa);  cenário: simples | praca
 //   velocidade 1 = ritmo de aula; 2 = ritmo de redes sociais (≈ 50 s)
 //   node tools/video.mjs 1280 720  videos/tsuru-tutorial.mp4
 //   node tools/video.mjs 720  1280 videos/tsuru-tutorial-vertical.mp4
@@ -17,6 +18,7 @@ const W = +(process.argv[2] || 1280), H = +(process.argv[3] || 720);
 const out = path.resolve(process.argv[4] || 'videos/tsuru-tutorial.mp4');
 const paper = process.argv[5] || 'shu';
 const SPEED = +(process.argv[6] || 1);
+const CENARIO = process.argv[7] || 'simples';   // cenário da abertura e do final: simples | praca
 const FPS = 30, SLOW = 1.15 / SPEED;        // 1.15: um pouco mais lento que a página, para dar tempo de acompanhar
 const BLEND = 1.6 / SPEED;                  // tempo da transição de câmera entre passos
 fs.mkdirSync(path.dirname(out), { recursive: true });
@@ -36,6 +38,7 @@ await page.goto(pathToFileURL(path.resolve(here, '../index.html')).href);
 await page.waitForFunction(() => window.tsuru);
 // só o palco 3D, ocupando a tela toda
 await page.addStyleTag({ content: `.top,.panel,.badge,.hint{display:none!important} .app{display:block!important} .stage{position:fixed!important;inset:0!important;height:auto!important}` });
+await page.evaluate(o => { window.CENAS_OPTS = o; }, { paper, cenario: CENARIO });
 await page.addScriptTag({ path: path.resolve(here, 'cenas.js') });   // personagens da abertura e do final
 await page.waitForTimeout(300);
 const meta = await page.evaluate(() => ({ titles: window.tsuru.steps, durs: window.tsuru.durations, texts: window.tsuru.texts, views: window.tsuru.views }));

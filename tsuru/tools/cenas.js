@@ -3,7 +3,10 @@
    Usa o THREE e o renderer da página (window.tsuru.internals).
    window.cenas.render('intro' | 'outro', t) desenha um quadro no instante t (s). */
 (() => {
-  const { THREE, renderer, stateToGroup, stopLoop } = window.tsuru.internals;
+  const { THREE, renderer, stateToGroup, stopLoop, PAPERS } = window.tsuru.internals;
+  // opções vindas do tools/video.mjs: cor do papel e cenário ('simples' ou 'praca')
+  const OPTS = Object.assign({ paper: 'shu', cenario: 'simples' }, window.CENAS_OPTS || {});
+  const PAPER_COLOR = (PAPERS && PAPERS[OPTS.paper] || { color: '#d9473a' }).color;
   const PI = Math.PI;
   const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
   const ease = x => x * x * (3 - 2 * x);
@@ -48,7 +51,9 @@
   const sun = new THREE.DirectionalLight(0xfff3e6, 2.2);
   sun.position.set(1.5, 4, 3); sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
-  Object.assign(sun.shadow.camera, { left: -2.5, right: 2.5, top: 2.5, bottom: -2.5, near: 0.5, far: 12 });
+  Object.assign(sun.shadow.camera, OPTS.cenario === 'praca'
+    ? { left: -6, right: 6, top: 6, bottom: -6, near: 0.5, far: 16 }
+    : { left: -2.5, right: 2.5, top: 2.5, bottom: -2.5, near: 0.5, far: 12 });
   sun.shadow.bias = -0.0005; sun.shadow.radius = 4;
   scene.add(sun);
   // sombreamento "cel": 3 faixas de luz, sem degradê
@@ -236,7 +241,7 @@
   // papel quadrado vermelho
   const paperTex = (() => {
     const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
-    g.fillStyle = '#d9473a'; g.fillRect(0, 0, 256, 256);
+    g.fillStyle = PAPER_COLOR; g.fillRect(0, 0, 256, 256);
     g.strokeStyle = INK; g.lineWidth = 22; g.strokeRect(11, 11, 234, 234);
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
   })();
@@ -244,7 +249,9 @@
   paper.userData.noOutline = true;
   // tsuru pronto, do próprio tutorial (centralizado e reduzido)
   const crane = new THREE.Group(); scene.add(crane);
-  {
+  // montado só no final, quando a página já está com a cor de papel do vídeo
+  function ensureCrane() {
+    if (crane.children.length) return;
     const g = stateToGroup(11, 1);
     g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.material.side = THREE.FrontSide; } });
     const box = new THREE.Box3().setFromObject(g), c = box.getCenter(new THREE.Vector3());
@@ -269,6 +276,134 @@
   });
 
   [kai.root, mia.root, gift, bulb, ...hearts].forEach(addOutlines);
+
+  /* ---------- PRAÇA (cenário opcional) ---------- */
+  let decorTick = () => {};
+  if (OPTS.cenario === 'praca') {
+    const plaza = new THREE.Group(); scene.add(plaza);
+    // chão: calçamento de pedras em anéis ao redor do centro, grama em volta
+    {
+      const N = 2048, c = document.createElement('canvas'); c.width = c.height = N;
+      const g = c.getContext('2d'), U = N / 28, cx = N / 2;   // U = pixels por metro
+      g.fillStyle = '#8fd17a'; g.fillRect(0, 0, N, N);
+      g.fillStyle = '#7cc46a';
+      for (let k = 0; k < 900; k++) { const a = Math.sin(k * 12.9898) * 43758.5453, x = (a - Math.floor(a)) * N, b = Math.sin(k * 78.233) * 12345.678, y = (b - Math.floor(b)) * N; g.beginPath(); g.ellipse(x, y, 10, 4, k, 0, 2 * PI); g.fill(); }
+      const R = 6.2 * U;
+      g.fillStyle = '#f3dcc0'; g.beginPath(); g.arc(cx, cx, R, 0, 2 * PI); g.fill();
+      g.strokeStyle = '#d9b994'; g.lineWidth = 5;
+      for (let r = 0.55 * U, ring = 0; r < R; r += 0.55 * U, ring++) {
+        g.beginPath(); g.arc(cx, cx, r, 0, 2 * PI); g.stroke();
+        const n = Math.max(6, Math.round(2 * PI * r / (0.6 * U)));
+        for (let k = 0; k < n; k++) {
+          const a = (k + (ring % 2) * 0.5) / n * 2 * PI;
+          g.beginPath(); g.moveTo(cx + Math.cos(a) * r, cx + Math.sin(a) * r); g.lineTo(cx + Math.cos(a) * (r - 0.55 * U), cx + Math.sin(a) * (r - 0.55 * U)); g.stroke();
+        }
+      }
+      // estrela-rosa no centro, debaixo dos personagens
+      g.fillStyle = '#f7b9cf'; g.beginPath();
+      for (let k = 0; k < 16; k++) { const a = k / 16 * 2 * PI, r = (k % 2 ? 0.55 : 1.25) * U; g[k ? 'lineTo' : 'moveTo'](cx + Math.cos(a) * r, cx + Math.sin(a) * r); }
+      g.closePath(); g.fill(); g.strokeStyle = '#e48fb0'; g.lineWidth = 8; g.stroke();
+      g.strokeStyle = INK; g.lineWidth = 14; g.beginPath(); g.arc(cx, cx, R, 0, 2 * PI); g.stroke();
+      const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+      floor.material = M('#ffffff', { map: tex });
+    }
+    const add = (geo, color, pos, parent = plaza, o = {}) => mesh(geo, M(color, o), parent, pos);
+    // chafariz atrás dos personagens
+    const fountain = new THREE.Group(); fountain.position.set(0, 0, -3.3); plaza.add(fountain);
+    add(new THREE.CylinderGeometry(1.25, 1.35, 0.38, 48), '#e9e2f2', [0, 0.19, 0], fountain);
+    add(new THREE.CylinderGeometry(1.08, 1.08, 0.05, 48), '#7fd3f2', [0, 0.36, 0], fountain).userData.noOutline = true;
+    add(new THREE.CylinderGeometry(0.14, 0.2, 0.9, 20), '#e9e2f2', [0, 0.8, 0], fountain);
+    add(new THREE.CylinderGeometry(0.55, 0.22, 0.22, 32), '#e9e2f2', [0, 1.3, 0], fountain);
+    add(new THREE.CylinderGeometry(0.48, 0.48, 0.04, 32), '#7fd3f2', [0, 1.4, 0], fountain).userData.noOutline = true;
+    add(new THREE.CylinderGeometry(0.06, 0.09, 0.35, 12), '#e9e2f2', [0, 1.58, 0], fountain);
+    const jets = [];
+    for (let k = 0; k < 6; k++) {
+      const j = add(new THREE.SphereGeometry(0.06, 12, 8), '#bfeeff', [0, 0, 0], fountain, { emissive: '#7fd3f2', emissiveIntensity: 0.3 });
+      j.castShadow = false; jets.push(j);
+    }
+    // cerejeiras
+    const trees = [[-2.7, -2.3, 1.0], [2.8, -2.6, 1.1], [-4.3, -4.8, 1.2], [4.5, -5.0, 1.15], [-1.6, -6.0, 1.0], [1.9, -6.3, 1.05], [-6.2, -2.0, 1.1], [6.3, -2.4, 1.0]];
+    trees.forEach(([x, z, k], i) => {
+      const tr = new THREE.Group(); tr.position.set(x, 0, z); tr.scale.setScalar(k); plaza.add(tr);
+      add(new THREE.CylinderGeometry(0.09, 0.14, 1.2, 12), '#8a5a3c', [0, 0.6, 0], tr);
+      const pink = i % 3 !== 2 ? ['#ffb7cf', '#ff9fc0', '#ffc9da'] : ['#8ed37a', '#79c36a', '#a2de8c'];
+      [[0, 1.5, 0, 0.6], [-0.42, 1.3, 0.1, 0.42], [0.4, 1.35, -0.05, 0.45], [0.05, 1.85, -0.05, 0.42]].forEach(([a, b, c, r], m) =>
+        add(new THREE.SphereGeometry(r, 24, 16), pink[m % 3], [a, b, c], tr));
+    });
+    // postes com bandeirinhas
+    const poleX = 1.55, poleZ = -1.9, poleH = 2.0;
+    for (const sx of [-1, 1]) {
+      const p = new THREE.Group(); p.position.set(sx * poleX, 0, poleZ); plaza.add(p);
+      add(new THREE.CylinderGeometry(0.035, 0.05, poleH, 12), '#2f5d50', [0, poleH / 2, 0], p);
+      add(new THREE.CylinderGeometry(0.09, 0.09, 0.05, 12), '#2f5d50', [0, 0.03, 0], p);
+      add(new THREE.SphereGeometry(0.12, 20, 14), '#fff3b0', [0, poleH + 0.08, 0], p, { emissive: '#ffd36b', emissiveIntensity: 0.6 });
+      add(new THREE.ConeGeometry(0.15, 0.1, 16), '#2f5d50', [0, poleH + 0.22, 0], p);
+    }
+    const flagColors = ['#ff6f91', '#ffc94a', '#5ec4e8', '#8ed37a', '#b48cf2'];
+    const flags = new THREE.Group(); plaza.add(flags);
+    const NF = 13, sag = 0.28, y0 = poleH - 0.08;
+    const ropePts = [];
+    for (let k = 0; k <= 40; k++) { const u = k / 40, x = lerp(-poleX, poleX, u); ropePts.push(new THREE.Vector3(x, y0 - sag * 4 * u * (1 - u), poleZ)); }
+    const rope = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ropePts), 40, 0.008, 6), new THREE.MeshBasicMaterial({ color: INK }));
+    flags.add(rope);
+    const flagGeo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-0.09, 0, 0), new THREE.Vector3(0.09, 0, 0), new THREE.Vector3(0, -0.2, 0)]);
+    flagGeo.computeVertexNormals();
+    const flagMeshes = [];
+    for (let k = 0; k < NF; k++) {
+      const u = (k + 0.5) / NF, x = lerp(-poleX, poleX, u);
+      const f = new THREE.Mesh(flagGeo, M(flagColors[k % flagColors.length], { side: THREE.DoubleSide }));
+      f.position.set(x, y0 - sag * 4 * u * (1 - u), poleZ); f.userData.noOutline = true; flags.add(f); flagMeshes.push(f);
+      // contorno 2D da bandeirinha
+      const e = new THREE.LineLoop(flagGeo, new THREE.LineBasicMaterial({ color: INK })); f.add(e);
+    }
+    // bancos
+    for (const sx of [-1, 1]) {
+      const b = new THREE.Group(); b.position.set(sx * 2.35, 0, -0.9); b.rotation.y = -sx * 0.5; plaza.add(b);
+      add(new THREE.BoxGeometry(1.0, 0.06, 0.34), '#d98b55', [0, 0.42, 0], b);
+      add(new THREE.BoxGeometry(1.0, 0.24, 0.05), '#d98b55', [0, 0.62, -0.16], b);
+      for (const lx of [-0.4, 0.4]) add(new THREE.BoxGeometry(0.06, 0.42, 0.3), '#3b3b48', [lx, 0.21, 0], b);
+    }
+    // canteiros de flores
+    const flowerCols = ['#ff6f91', '#ffd34d', '#ffffff', '#b48cf2', '#ff9f5a'];
+    [[-1.15, -1.5], [1.15, -1.5], [-3.6, -0.6], [3.6, -0.7]].forEach(([x, z], i) => {
+      const bed = new THREE.Group(); bed.position.set(x, 0, z); plaza.add(bed);
+      add(new THREE.CylinderGeometry(0.42, 0.46, 0.22, 28), '#c98a63', [0, 0.11, 0], bed);
+      add(new THREE.SphereGeometry(0.4, 24, 12, 0, 2 * PI, 0, PI / 2), '#5fae5a', [0, 0.2, 0], bed).scale.y = 0.55;
+      for (let k = 0; k < 7; k++) {
+        const a = k / 7 * 2 * PI + i, r = k ? 0.24 : 0;
+        add(new THREE.SphereGeometry(0.07, 12, 8), flowerCols[(k + i) % flowerCols.length], [Math.cos(a) * r, 0.36 - r * 0.25, Math.sin(a) * r], bed);
+      }
+    });
+    // arbustos em volta da praça
+    for (let k = 0; k < 34; k++) {
+      const a = PI + (k / 33) * PI * 1.0 + 0.0, r = 8.6 + Math.sin(k * 2.3) * 0.4;
+      const ang = -a; // de trás, da esquerda para a direita
+      const sc = 0.7 + (Math.sin(k * 5.1) * 0.5 + 0.5) * 0.6;
+      add(new THREE.SphereGeometry(0.75, 20, 14), k % 2 ? '#6fbf62' : '#5aae55', [Math.cos(ang) * r, 0.45 * sc, Math.sin(ang) * r]).scale.setScalar(sc);
+    }
+    addOutlines(plaza);
+    // pétalas de cerejeira caindo
+    const petalGeo = new THREE.CircleGeometry(0.035, 8); petalGeo.scale(1, 0.6, 1);
+    const petalMat = new THREE.MeshBasicMaterial({ color: '#ffb7cf', side: THREE.DoubleSide });
+    const petals = Array.from({ length: 70 }, (_, k) => {
+      const m = new THREE.Mesh(petalGeo, petalMat); scene.add(m);
+      const h = x => { const v = Math.sin(x) * 43758.5453; return v - Math.floor(v); };
+      m.userData = { x: (h(k + 1) - 0.5) * 7, z: -0.5 - h(k + 7) * 5, sp: 0.25 + h(k + 3) * 0.25, ph: h(k + 11) * 10, top: 2.6 };
+      return m;
+    });
+    decorTick = t => {
+      for (const p of petals) {
+        const u = p.userData, y = u.top - ((t * u.sp + u.ph) % 1) * u.top;
+        p.position.set(u.x + Math.sin(t * 1.3 + u.ph) * 0.25, y, u.z + Math.cos(t + u.ph) * 0.15);
+        p.rotation.set(t * 2 + u.ph, t * 1.5 + u.ph, 0);
+      }
+      jets.forEach((j, k) => {
+        const a = k / jets.length * 2 * PI, s = (t * 0.9 + k * 0.17) % 1;
+        j.position.set(Math.cos(a) * s * 0.42, 1.78 + Math.sin(s * PI) * 0.18 - s * 0.35, Math.sin(a) * s * 0.42);
+      });
+      flagMeshes.forEach((f, k) => { f.rotation.x = Math.sin(t * 3 + k) * 0.25; });
+    };
+  }
 
   const camera = new THREE.PerspectiveCamera(38, 1, 0.05, 50);
   function frameCamera(target, dist, elev = 0.22, yaw = 0, pf = 1.55) {
@@ -337,7 +472,7 @@
     const z = seg(t, 4.3, 5.0);
     const tgt = [0, lerp(1.0, 0.5, z), lerp(0, 0.38, z)];
     frameCamera(tgt, lerp(3.6, 0.75, z * z), lerp(0.1, 0.15, z), Math.sin(t * 0.6) * 0.12, lerp(1.2, 1.55, z));
-    drawFlat();
+    decorTick(t); drawFlat();
   }
 
   /* ---------- FINAL (6,5 s) ---------- */
@@ -376,7 +511,7 @@
     pose(mia, mp, t);
 
     // o tsuru vai das mãos do Kai para a cabeça da Mia, num arco
-    crane.visible = true;
+    ensureCrane(); crane.visible = true;
     const hands = handPos(kai, kai.armL).add(handPos(kai, kai.armR)).multiplyScalar(0.5);
     mia.root.updateMatrixWorld(true);
     const headTop = mia.head.localToWorld(new THREE.Vector3(0, 0.5, 0));
@@ -396,7 +531,7 @@
     });
 
     frameCamera([0, 1.0, 0], lerp(3.9, 3.6, seg(t, 0, 6.5)), 0.1, Math.sin(t * 0.5) * 0.12, 1.4);
-    drawFlat();
+    decorTick(t + 7); drawFlat();
   }
 
   stopLoop();
