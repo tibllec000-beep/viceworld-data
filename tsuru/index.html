@@ -884,6 +884,8 @@ window.tsuru = {
     camera.position.copy(tgt).add(off); camera.lookAt(tgt);
     renderer.render(scene, camera);
   },
+  // usados pelas cenas com personagens (tools/cenas.js) na gravação dos vídeos
+  internals: { THREE, renderer, stateToGroup, stopLoop() { videoMode = true; } },
   durations: STEPS.map(s => s.dur),
   texts: STEPS.map(s => s.text),
   views: STEPS.map(s => s.view),

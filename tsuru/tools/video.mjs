@@ -31,6 +31,7 @@ await page.goto('file://' + path.resolve(here, '../index.html'));
 await page.waitForFunction(() => window.tsuru);
 // só o palco 3D, ocupando a tela toda
 await page.addStyleTag({ content: `.top,.panel,.badge,.hint{display:none!important} .app{display:block!important} .stage{position:fixed!important;inset:0!important;height:auto!important}` });
+await page.addScriptTag({ path: path.resolve(here, 'cenas.js') });   // personagens da abertura e do final
 await page.waitForTimeout(300);
 const meta = await page.evaluate(() => ({ titles: window.tsuru.steps, durs: window.tsuru.durations, texts: window.tsuru.texts, views: window.tsuru.views }));
 const N = meta.titles.length;
@@ -45,7 +46,7 @@ await page.evaluate(() => {
   };
   const rr = (x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
   window.__shot = (i, t, cam, cap) => {
-    window.tsuru.videoFrame(i, t, cam);
+    if (cam.scene) window.cenas.render(cam.scene, cam.st); else window.tsuru.videoFrame(i, t, cam);
     const src = document.querySelector('#stage canvas');
     const W = src.width, H = src.height, u = Math.min(W, H) / 720, portrait = H > W;
     vc.width = W; vc.height = H;
@@ -82,6 +83,20 @@ await page.evaluate(() => {
       g.textAlign = 'left';
     }
     g.globalAlpha = 1;
+    if (cap.big) {   // legenda grande, estilo redes sociais, com contorno e entrada em "pop"
+      const sz = (portrait ? 60 : 54) * u, k = cap.bigPop ?? 1;
+      g.font = `800 ${sz}px "Inter Display", "Inter", sans-serif`;
+      const lines = wrap(cap.big, W - 2 * M - 20 * u), cy = H * (portrait ? 0.15 : 0.13);
+      g.save(); g.translate(W / 2, cy); g.scale(k, k);
+      g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+      lines.forEach((l, j) => {
+        const y = (j - (lines.length - 1) / 2) * sz * 1.12;
+        g.lineWidth = 11 * u; g.strokeStyle = '#1d2340'; g.strokeText(l, 0, y);
+        g.fillStyle = j === lines.length - 1 && cap.accent ? '#ffd34d' : '#ffffff'; g.fillText(l, 0, y);
+      });
+      g.restore(); g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    }
+    if (cap.flash) { g.fillStyle = `rgba(255,255,255,${cap.flash})`; g.fillRect(0, 0, W, H); }
     if (cap.progress != null) {
       g.fillStyle = 'rgba(255,255,255,.25)'; g.fillRect(0, H - 5 * u, W, 5 * u);
       g.fillStyle = '#f3c969'; g.fillRect(0, H - 5 * u, W * cap.progress, 5 * u);
@@ -98,8 +113,12 @@ const sway = s => Math.sin(s * 0.35) * 0.22;           // balanço lento da câm
 let clock = 0;
 const total = () => shots.reduce((a, s) => a + s.n, 0);
 
-add(Math.max(1.4, 3.2 / SPEED), (k, n) => [N - 1, 1, { yaw: 0.6 + (k / n) * 0.9, zoom: 1.05, flap: Math.sin(k / FPS * 1.6) * 0.1, paper },
-  { dim: 0.85, card: 'Tsuru de origami', sub: 'Tutorial em 3D · 12 passos', alpha: Math.min(1, k / 12) }]);
+// abertura com personagem: legendas em três tempos, "pop" a cada troca
+const bigPop = (t, a) => Math.min(1, 0.6 + 0.4 * Math.sin(Math.min(1, (t - a) / 0.22) * Math.PI / 2) + Math.sin(Math.min(1, (t - a) / 0.22) * Math.PI) * 0.08);
+const INTRO = [[0.15, 'Quer dar um presente pro seu amigo?'], [2.1, 'E não sabe o quê?'], [3.3, 'Faça um tsuru de origami!', true]];
+const OUTRO = [[0.1, 'Feito à mão, com carinho'], [2.7, 'O presente perfeito!'], [4.6, 'Agora é a sua vez!', true]];
+const bigAt = (list, t) => { let cur = null; for (const c of list) if (t >= c[0]) cur = c; return cur && { big: cur[1], accent: !!cur[2], bigPop: bigPop(t, cur[0]) }; };
+add(5.0, (k, n) => { const st = k / FPS; return [0, 0, { scene: 'intro', st }, { ...(bigAt(INTRO, st) || {}), flash: Math.max(0, (st - 4.75) / 0.25) }]; });
 let prevView = meta.views[0];
 for (let i = 0; i < N; i++) {
   const from = prevView, dur = meta.durs[i] * SLOW;
@@ -108,14 +127,15 @@ for (let i = 0; i < N; i++) {
   const zoom = H > W ? (meta.views[i] === 'flat' ? 1.32 : meta.views[i] === 'base' ? 1.12 : 1.05) : (meta.views[i] === 'base' ? 1.25 : meta.views[i] === 'flat' ? 1.18 : 1.04);
   const cam = (s, blend) => ({ from, blend, yaw: sway(s), paper, zoom, dy: H > W ? 0.35 : 0.4 });
   const pre = Math.max(0.35, 1.0 / SPEED), post = Math.max(0.45, 1.1 / SPEED);
-  add(pre, (k, n) => { const s = (clock += 1 / FPS); return [i, 0, cam(s, (k / FPS) / BLEND), { ...cap(Math.min(1, k / 9)), progress: i / N }]; });
+  add(pre, (k, n) => { const s = (clock += 1 / FPS); return [i, 0, cam(s, (k / FPS) / BLEND), { ...cap(Math.min(1, k / 9)), progress: i / N, flash: i === 0 ? Math.max(0, 1 - k / 8) : 0 }]; });
   add(dur, (k, n) => { const s = (clock += 1 / FPS); return [i, k / (n - 1), cam(s, (pre + k / FPS) / BLEND), { ...cap(1), progress: (i + k / n) / N }]; });
   add(post, (k, n) => { const s = (clock += 1 / FPS); return [i, 1, cam(s, 1), { ...cap(1), progress: (i + 1) / N }]; });
   prevView = meta.views[i];
 }
-add(Math.max(3, 5 / SPEED), (k, n) => [N - 1, 1, { yaw: sway(clock) + ease(k / (n - 1)) * Math.PI * 2, flap: Math.sin(k / FPS * 1.6) * 0.1, paper },
-  { dim: clamp((k - n + 40) / 40) * 0.8, card: k > n - 40 ? 'Pronto!' : null, title: k > n - 40 ? null : 'Pronto!', kicker: 'TSURU DE ORIGAMI',
-    sub: 'Quem dobra mil tsurus (senbazuru) pode fazer um pedido.', alpha: 1, progress: 1 }]);
+// o tsuru pronto girando, depois a cena final com os personagens
+add(Math.max(2.2, 3.4 / SPEED), (k, n) => [N - 1, 1, { yaw: sway(clock) + ease(k / (n - 1)) * Math.PI, flap: Math.sin(k / FPS * 1.6) * 0.1, paper, dy: H > W ? 0.35 : 0.3 },
+  { title: 'Pronto!', kicker: 'TSURU DE ORIGAMI', alpha: 1, progress: 1, flash: Math.max(0, (k - n + 6) / 6) }]);
+add(6.5, (k, n) => { const st = k / FPS; return [0, 0, { scene: 'outro', st }, { ...(bigAt(OUTRO, st) || {}), flash: Math.max(0, 1 - k / 8) }]; });
 
 // ---------- renderização ----------
 const frames = total();
