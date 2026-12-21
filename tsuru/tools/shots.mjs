@@ -1,5 +1,6 @@
 // Uso: node tools/shots.mjs <pasta-saida> [node_modules local opcional]
 // Abre a página, mostra cada passo em alguns instantes e salva screenshots.
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -17,7 +18,7 @@ if (localThree) await page.route(/cdn\.jsdelivr\.net\/npm\/three@[^/]+\/(.*)$/, 
   r.fulfill({ path: path.join(localThree, rel), contentType: 'application/javascript' });
 });
 await page.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
-await page.goto('file://' + path.resolve(path.dirname(new URL(import.meta.url).pathname), '../index.html'));
+await page.goto(pathToFileURL(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../index.html')).href);
 await page.waitForFunction(() => window.tsuru);
 const times = (process.env.TIMES || '0.5,1').split(',').map(Number);
 const only = process.env.STEPS ? process.env.STEPS.split(',').map(Number) : null;

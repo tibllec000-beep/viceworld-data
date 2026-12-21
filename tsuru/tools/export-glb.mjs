@@ -2,12 +2,13 @@
 // Uso: node tools/export-glb.mjs
 // Requer Playwright (com Chromium). Se a CDN jsDelivr estiver bloqueada,
 // defina LOCAL_THREE=/caminho/para/node_modules/three (versão 0.160.0).
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import fs from 'node:fs';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
-const here = path.dirname(new URL(import.meta.url).pathname);
+const here = path.dirname(fileURLToPath(import.meta.url));
 const outDir = path.resolve(here, '../modelos');
 fs.mkdirSync(outDir, { recursive: true });
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
@@ -16,7 +17,7 @@ page.on('pageerror', e => console.error('pageerror:', e.message));
 if (process.env.LOCAL_THREE) await page.route(/cdn\.jsdelivr\.net\/npm\/three@[^/]+\/(.*)$/, r =>
   r.fulfill({ path: path.join(process.env.LOCAL_THREE, r.request().url().replace(/.*three@[^/]+\//, '')), contentType: 'application/javascript' }));
 await page.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
-await page.goto('file://' + path.resolve(here, '../index.html'));
+await page.goto(pathToFileURL(path.resolve(here, '../index.html')).href);
 await page.waitForFunction(() => window.tsuru);
 const titles = await page.evaluate(() => window.tsuru.steps);
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

@@ -5,6 +5,7 @@
 //   node tools/video.mjs 720  1280 videos/tsuru-tutorial-vertical.mp4
 // Requer Playwright (Chromium) e ffmpeg. Se a CDN jsDelivr estiver bloqueada,
 // defina LOCAL_THREE=/caminho/para/node_modules/three (versão 0.160.0).
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
 import path from 'node:path';
@@ -20,14 +21,18 @@ const FPS = 30, SLOW = 1.15 / SPEED;        // 1.15: um pouco mais lento que a p
 const BLEND = 1.6 / SPEED;                  // tempo da transição de câmera entre passos
 fs.mkdirSync(path.dirname(out), { recursive: true });
 
-const here = path.dirname(new URL(import.meta.url).pathname);
-const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+const here = path.dirname(fileURLToPath(import.meta.url));
+// RENDER_GPU=1 usa a placa de vídeo do computador (Windows: Direct3D 11); sem ele, renderiza na CPU (SwiftShader)
+const GL_ARGS = process.env.RENDER_GPU
+  ? ['--use-angle=' + (process.platform === 'win32' ? 'd3d11' : 'default'), '--enable-gpu', '--ignore-gpu-blocklist']
+  : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'];
+const browser = await chromium.launch({ args: GL_ARGS });
 const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
 page.on('pageerror', e => console.error('pageerror:', e.message));
 if (process.env.LOCAL_THREE) await page.route(/cdn\.jsdelivr\.net\/npm\/three@[^/]+\/(.*)$/, r =>
   r.fulfill({ path: path.join(process.env.LOCAL_THREE, r.request().url().replace(/.*three@[^/]+\//, '')), contentType: 'application/javascript' }));
 await page.route(/fonts\.(googleapis|gstatic)\.com/, r => r.abort());
-await page.goto('file://' + path.resolve(here, '../index.html'));
+await page.goto(pathToFileURL(path.resolve(here, '../index.html')).href);
 await page.waitForFunction(() => window.tsuru);
 // só o palco 3D, ocupando a tela toda
 await page.addStyleTag({ content: `.top,.panel,.badge,.hint{display:none!important} .app{display:block!important} .stage{position:fixed!important;inset:0!important;height:auto!important}` });

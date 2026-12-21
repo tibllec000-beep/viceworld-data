@@ -1,0 +1,12 @@
+{
+  "name": "origami-3d-tsuru",
+  "private": true,
+  "description": "Tutorial 3D do tsuru: página, vídeos e modelos gerados por código",
+  "scripts": {
+    "video:vertical": "node tools/video.mjs 720 1280 videos/tsuru-tutorial-vertical.mp4 shu 2",
+    "video:horizontal": "node tools/video.mjs 1280 720 videos/tsuru-tutorial.mp4 shu 1"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}
