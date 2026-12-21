@@ -23,28 +23,130 @@
   }
 
   const scene = new THREE.Scene();
-  {
-    const c = document.createElement('canvas'); c.width = 4; c.height = 256;
-    const g = c.getContext('2d'), gr = g.createLinearGradient(0, 0, 0, 256);
-    gr.addColorStop(0, '#9fd3f0'); gr.addColorStop(0.62, '#ffe1ea'); gr.addColorStop(1, '#ffd6c4');
-    g.fillStyle = gr; g.fillRect(0, 0, 4, 256);
+  const INK = '#1f1a2e';   // cor dos contornos
+  // céu desenhado em 2D (nuvens com contorno grosso), uma versão por formato
+  function skyTex(w, h) {
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    const g = c.getContext('2d'), gr = g.createLinearGradient(0, 0, 0, h);
+    gr.addColorStop(0, '#8fd0f5'); gr.addColorStop(0.55, '#c9ecff'); gr.addColorStop(1, '#ffe6ef');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    const s = Math.min(w, h) / 720;
+    const cloud = (x, y, k) => {
+      const blobs = [[-70, 10, 48], [-25, -22, 62], [35, -12, 54], [80, 14, 40], [0, 18, 50]];
+      const path = () => { g.beginPath(); for (const [dx, dy, r] of blobs) { g.moveTo(x + (dx + r) * k * s, y + dy * k * s); g.arc(x + dx * k * s, y + dy * k * s, r * k * s, 0, 2 * PI); } };
+      g.lineJoin = 'round'; g.lineWidth = 14 * k * s; g.strokeStyle = INK; path(); g.stroke();
+      g.fillStyle = '#ffffff'; path(); g.fill();
+      g.fillStyle = '#e3f1fb'; g.beginPath(); g.ellipse(x + 10 * k * s, y + 40 * k * s, 95 * k * s, 16 * k * s, 0, 0, 2 * PI); g.fill();
+    };
+    if (w > h) { cloud(w * 0.13, h * 0.2, 1.0); cloud(w * 0.86, h * 0.14, 0.8); cloud(w * 0.55, h * 0.33, 0.55); }
+    else { cloud(w * 0.2, h * 0.24, 1.0); cloud(w * 0.82, h * 0.33, 0.75); cloud(w * 0.6, h * 0.12, 0.55); }
     const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace;
-    scene.background = tex;
+    return tex;
   }
-  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8b8b0, 1.25));
-  const sun = new THREE.DirectionalLight(0xfff3e6, 1.9);
+  const skies = { land: skyTex(1280, 720), port: skyTex(720, 1280) };
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8b8b0, 1.0));
+  const sun = new THREE.DirectionalLight(0xfff3e6, 2.2);
   sun.position.set(1.5, 4, 3); sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
   Object.assign(sun.shadow.camera, { left: -2.5, right: 2.5, top: 2.5, bottom: -2.5, near: 0.5, far: 12 });
   sun.shadow.bias = -0.0005; sun.shadow.radius = 4;
   scene.add(sun);
-  const floor = new THREE.Mesh(new THREE.CircleGeometry(14, 96), new THREE.MeshStandardMaterial({ color: '#f7c9b8', roughness: 1 }));
-  floor.rotation.x = -PI / 2; floor.receiveShadow = true; scene.add(floor);
-  const rim = new THREE.Mesh(new THREE.RingGeometry(14, 14.2, 96), new THREE.MeshStandardMaterial({ color: '#f2b2a0', roughness: 1 }));
-  rim.rotation.x = -PI / 2; rim.position.y = 0.001; scene.add(rim);
+  // sombreamento "cel": 3 faixas de luz, sem degradê
+  const ramp = new THREE.DataTexture(new Uint8Array([110, 190, 255]), 3, 1, THREE.RedFormat);
+  ramp.minFilter = ramp.magFilter = THREE.NearestFilter; ramp.needsUpdate = true;
+  const M = (c, o = {}) => { const { roughness, metalness, ...rest } = o; return new THREE.MeshToonMaterial({ color: c, gradientMap: ramp, ...rest }); };
 
-  const M = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.65, ...o });
+  const floor = new THREE.Mesh(new THREE.CircleGeometry(14, 96), M('#ffd2bf'));
+  floor.rotation.x = -PI / 2; floor.receiveShadow = true; scene.add(floor);
+  // horizonte desenhado: uma linha grossa onde o chão encontra o céu
+  const rim = new THREE.Mesh(new THREE.RingGeometry(13.75, 14, 96), new THREE.MeshBasicMaterial({ color: INK }));
+  rim.rotation.x = -PI / 2; rim.position.y = 0.002; scene.add(rim);
   const mesh = (geo, mat, parent, pos = [0, 0, 0]) => { const m = new THREE.Mesh(geo, mat); m.position.set(...pos); m.castShadow = true; parent.add(m); return m; };
+
+  /* ---------- rosto 2D ---------- */
+  const FACE_PHI = 1.8, FACE_T0 = 0.95, FACE_TH = 1.2, FW = 768, FH = 512, FR = 0.333;
+  // posição no desenho a partir do deslocamento (dx, dy) em relação ao centro da cabeça
+  const FP = (dx, dy) => [FW / 2 + Math.asin(dx / FR) / FACE_PHI * FW, (PI / 2 - Math.asin(dy / FR) - FACE_T0) / FACE_TH * FH];
+  function drawFace(eyes, mouth, { lash }) {
+    const c = document.createElement('canvas'); c.width = FW; c.height = FH;
+    const g = c.getContext('2d');
+    g.lineCap = g.lineJoin = 'round';
+    for (const side of [-1, 1]) {   // bochechas
+      const [x, y] = FP(0.19 * side, -0.075);
+      g.fillStyle = 'rgba(255,120,150,0.55)'; g.beginPath(); g.ellipse(x, y, 62, 36, 0, 0, 2 * PI); g.fill();
+      g.strokeStyle = 'rgba(230,80,110,0.75)'; g.lineWidth = 6;
+      for (const k of [-1, 0, 1]) { g.beginPath(); g.moveTo(x + k * 20 - 8, y + 11); g.lineTo(x + k * 20 + 8, y - 11); g.stroke(); }
+    }
+    for (const side of [-1, 1]) {   // olhos
+      const [x, y] = FP(0.125 * side, -0.005);
+      g.fillStyle = g.strokeStyle = INK;
+      if (eyes === 'happy') {
+        g.lineWidth = 30; g.beginPath(); g.arc(x, y + 30, 56, PI * 1.12, PI * 1.88); g.stroke();
+      } else if (eyes === 'blink') {
+        g.lineWidth = 28; g.beginPath(); g.moveTo(x - 52, y + 6); g.quadraticCurveTo(x, y + 32, x + 52, y + 6); g.stroke();
+      } else {
+        g.beginPath(); g.ellipse(x, y, 54, 72, 0, 0, 2 * PI); g.fill();
+        g.fillStyle = '#ffffff';
+        g.beginPath(); g.ellipse(x + 17, y - 26, 20, 24, 0, 0, 2 * PI); g.fill();
+        g.beginPath(); g.arc(x - 17, y + 30, 11, 0, 2 * PI); g.fill();
+        if (lash) { g.lineWidth = 9; g.strokeStyle = INK; g.beginPath(); g.moveTo(x + 44 * side, y - 48); g.lineTo(x + 70 * side, y - 68); g.stroke(); }
+      }
+    }
+    const [mx, my] = FP(0, -0.115);
+    g.strokeStyle = INK; g.lineWidth = 15; g.save(); g.translate(mx, my); g.scale(1.9, 1.9); g.translate(-mx, -my);
+    if (mouth === 'oh') {
+      g.fillStyle = '#b23a48'; g.beginPath(); g.ellipse(mx, my + 4, 20, 26, 0, 0, 2 * PI); g.fill(); g.stroke();
+    } else {
+      // sorriso aberto: boca preenchida com contorno
+      g.fillStyle = '#b23a48';
+      g.beginPath(); g.moveTo(mx - 34, my - 8); g.quadraticCurveTo(mx, my + 52, mx + 34, my - 8); g.closePath(); g.fill();
+      g.fillStyle = '#ff8a9a'; g.beginPath(); g.ellipse(mx, my + 18, 14, 8, 0, 0, 2 * PI); g.fill();
+      g.beginPath(); g.moveTo(mx - 34, my - 8); g.quadraticCurveTo(mx, my + 52, mx + 34, my - 8); g.closePath(); g.stroke();
+    }
+    g.restore();
+    const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+    return tex;
+  }
+  function setFace(ch, eyes, mouth) {
+    const key = eyes + '/' + mouth;
+    const tex = ch.faceCache[key] ||= drawFace(eyes, mouth, ch.faceOpts);
+    if (ch.face.material.map !== tex) { ch.face.material.map = tex; ch.face.material.needsUpdate = true; }
+  }
+
+  /* ---------- contornos grossos (casco invertido, espessura constante na tela) ---------- */
+  const outlineMat = new THREE.ShaderMaterial({
+    uniforms: { color: { value: new THREE.Color(INK) }, thick: { value: 0.0042 } },
+    vertexShader: `uniform float thick;
+      void main() {
+        vec4 mv = modelViewMatrix * vec4(position, 1.0);
+        vec3 n = normalize(normalMatrix * normal);
+        mv.xyz += n * thick * max(0.25, -mv.z);
+        gl_Position = projectionMatrix * mv;
+      }`,
+    fragmentShader: `uniform vec3 color; void main() { gl_FragColor = vec4(color, 1.0); }`,
+    side: THREE.BackSide,
+  });
+  // normais "lisas" (média por posição) para o casco não abrir nas quinas das caixas
+  const smoothCache = new Map();
+  function smoothGeo(geo) {
+    if (smoothCache.has(geo)) return smoothCache.get(geo);
+    const g = geo.clone(), p = g.attributes.position, n = g.attributes.normal, acc = new Map();
+    const key = i => `${p.getX(i).toFixed(4)},${p.getY(i).toFixed(4)},${p.getZ(i).toFixed(4)}`;
+    for (let i = 0; i < p.count; i++) {
+      const k = key(i), a = acc.get(k) || [0, 0, 0];
+      a[0] += n.getX(i); a[1] += n.getY(i); a[2] += n.getZ(i); acc.set(k, a);
+    }
+    for (let i = 0; i < p.count; i++) {
+      const a = acc.get(key(i)), l = Math.hypot(...a) || 1;
+      n.setXYZ(i, a[0] / l, a[1] / l, a[2] / l);
+    }
+    smoothCache.set(geo, g); return g;
+  }
+  function addOutlines(root) {
+    const list = [];
+    root.traverse(o => { if (o.isMesh && !o.userData.noOutline) list.push(o); });
+    for (const o of list) { const h = new THREE.Mesh(smoothGeo(o.geometry), outlineMat); h.userData.noOutline = true; o.add(h); }
+  }
 
   /* ---------- personagem chibi ---------- */
   function makeChar({ skin, hair, shirt, pants, shoes, buns = false, bangs = true }) {
@@ -74,22 +176,12 @@
       b.scale.set(1.1, 0.55, 0.55); b.rotation.x = 0.5;
     }
     if (buns) for (const side of [-1, 1]) mesh(new THREE.SphereGeometry(0.12, 20, 14), hairM, head, [0.22 * side, 0.47, -0.05]);
-    // olhos (normais e "felizes" em arco)
-    ch.eyes = new THREE.Group(); head.add(ch.eyes);
-    ch.happy = new THREE.Group(); head.add(ch.happy); ch.happy.visible = false;
-    for (const side of [-1, 1]) {
-      const e = mesh(new THREE.SphereGeometry(0.045, 16, 12), M('#1d1a22', { roughness: 0.3 }), ch.eyes, [0.115 * side, 0.2, 0.3]);
-      e.scale.set(0.85, 1.15, 0.5);
-      mesh(new THREE.SphereGeometry(0.014, 8, 6), M('#ffffff', { emissive: '#ffffff', emissiveIntensity: 0.6 }), ch.eyes, [0.115 * side + 0.012, 0.225, 0.322]);
-      const h = mesh(new THREE.TorusGeometry(0.04, 0.011, 8, 16, PI), M('#1d1a22'), ch.happy, [0.115 * side, 0.19, 0.31]);
-      h.rotation.z = 0;
-      const blush = new THREE.Mesh(new THREE.CircleGeometry(0.045, 20), new THREE.MeshBasicMaterial({ color: '#ff8fa3', transparent: true, opacity: 0.55 }));
-      blush.position.set(0.19 * side, 0.12, 0.275); blush.rotation.y = 0.55 * side; head.add(blush);
-    }
-    ch.mouth = mesh(new THREE.TorusGeometry(0.038, 0.01, 8, 16, PI), M('#7a2b2b'), head, [0, 0.1, 0.32]);
-    ch.mouth.rotation.z = PI;
-    ch.mouthO = mesh(new THREE.SphereGeometry(0.03, 12, 10), M('#7a2b2b'), head, [0, 0.09, 0.31]);
-    ch.mouthO.scale.set(1, 1.2, 0.5); ch.mouthO.visible = false;
+    // rosto desenhado em 2D, numa "casca" fina na frente da cabeça (troca a textura por expressão)
+    const face = new THREE.Mesh(
+      new THREE.SphereGeometry(0.333, 48, 32, PI / 2 - FACE_PHI / 2, FACE_PHI, FACE_T0, FACE_TH),
+      new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false }));
+    face.position.set(0, 0.2, 0); face.userData.noOutline = true; head.add(face);
+    ch.face = face; ch.faceCache = {}; ch.faceOpts = { lash: buns };
     scene.add(root);
     return ch;
   }
@@ -103,10 +195,8 @@
     ch.root.rotation.y = p.ry || 0;
     const step = p.walk ? Math.sin(t * 14) * 0.35 * p.walk : 0;
     ch.legL.rotation.x = step; ch.legR.rotation.x = -step;
-    const blink = (t % 2.7) > 2.6;   // pisca de vez em quando
-    ch.eyes.scale.y = blink ? 0.1 : 1;
-    ch.eyes.visible = !p.happy; ch.happy.visible = !!p.happy;
-    ch.mouth.visible = !p.oh; ch.mouthO.visible = !!p.oh;
+    const blink = (t % 2.7) > 2.58;   // pisca de vez em quando
+    setFace(ch, p.happy ? 'happy' : blink ? 'blink' : 'open', p.oh ? 'oh' : 'smile');
   }
 
   const kai = makeChar({ skin: '#f6cfae', hair: '#2b2230', shirt: '#3d7fd9', pants: '#2c3550', shoes: '#f4f4f4' });
@@ -120,10 +210,11 @@
     s.scale.set(size, size, 1); scene.add(s); return s;
   }
   const question = sprite(g => {
-    g.fillStyle = '#ffffff'; g.beginPath(); g.arc(128, 118, 100, 0, 2 * PI); g.fill();
-    g.beginPath(); g.moveTo(90, 200); g.lineTo(70, 250); g.lineTo(130, 212); g.fill();
+    const bub = () => { g.beginPath(); g.arc(128, 112, 92, 0, 2 * PI); g.moveTo(92, 190); g.lineTo(66, 244); g.lineTo(134, 200); };
+    g.lineJoin = 'round'; g.lineWidth = 18; g.strokeStyle = INK; bub(); g.stroke();
+    g.fillStyle = '#ffffff'; bub(); g.fill();
     g.fillStyle = '#3d7fd9'; g.font = '800 150px "Inter Display", "Inter", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('?', 128, 124);
+    g.lineWidth = 14; g.strokeStyle = INK; g.strokeText('?', 128, 118); g.fillText('?', 128, 118);
   }, 0.42);
   // caixa de presente com tampa que abre
   const gift = new THREE.Group(); scene.add(gift);
@@ -143,7 +234,14 @@
     const a = k / 8 * 2 * PI; r.position.set(Math.cos(a) * 0.2, 0.06 + Math.sin(a) * 0.2, 0); r.rotation.z = a - PI / 2;
   }
   // papel quadrado vermelho
-  const paper = mesh(new THREE.PlaneGeometry(0.34, 0.34), M('#c43a2f', { side: THREE.DoubleSide, roughness: 0.85 }), scene);
+  const paperTex = (() => {
+    const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+    g.fillStyle = '#d9473a'; g.fillRect(0, 0, 256, 256);
+    g.strokeStyle = INK; g.lineWidth = 22; g.strokeRect(11, 11, 234, 234);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+  })();
+  const paper = mesh(new THREE.PlaneGeometry(0.34, 0.34), M('#ffffff', { map: paperTex, side: THREE.DoubleSide }), scene);
+  paper.userData.noOutline = true;
   // tsuru pronto, do próprio tutorial (centralizado e reduzido)
   const crane = new THREE.Group(); scene.add(crane);
   {
@@ -170,13 +268,20 @@
     return h;
   });
 
+  [kai.root, mia.root, gift, bulb, ...hearts].forEach(addOutlines);
+
   const camera = new THREE.PerspectiveCamera(38, 1, 0.05, 50);
   function frameCamera(target, dist, elev = 0.22, yaw = 0, pf = 1.55) {
     const asp = renderer.domElement.width / renderer.domElement.height;
     camera.aspect = asp; camera.updateProjectionMatrix();
+    scene.background = asp < 1 ? skies.port : skies.land;
     const d = dist * (asp < 1 ? pf : 1);
     camera.position.set(target[0] + Math.sin(yaw) * d, target[1] + d * elev, target[2] + Math.cos(yaw) * d);
     camera.lookAt(target[0], target[1], target[2]);
+  }
+  function drawFlat() {
+    const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping;
+    renderer.render(scene, camera); renderer.toneMapping = tm;
   }
   const hide = (...objs) => objs.forEach(o => { o.visible = false; });
   const handPos = (ch, arm) => { ch.root.updateMatrixWorld(true); return arm.localToWorld(new THREE.Vector3(0, -0.3, 0)); };
@@ -232,7 +337,7 @@
     const z = seg(t, 4.3, 5.0);
     const tgt = [0, lerp(1.0, 0.5, z), lerp(0, 0.38, z)];
     frameCamera(tgt, lerp(3.6, 0.75, z * z), lerp(0.1, 0.15, z), Math.sin(t * 0.6) * 0.12, lerp(1.2, 1.55, z));
-    renderer.render(scene, camera);
+    drawFlat();
   }
 
   /* ---------- FINAL (6,5 s) ---------- */
@@ -291,7 +396,7 @@
     });
 
     frameCamera([0, 1.0, 0], lerp(3.9, 3.6, seg(t, 0, 6.5)), 0.1, Math.sin(t * 0.5) * 0.12, 1.4);
-    renderer.render(scene, camera);
+    drawFlat();
   }
 
   stopLoop();
