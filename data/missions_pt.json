@@ -1,0 +1,734 @@
+{
+ "releaseDate": "2026-11-19T00:00:00Z",
+ "source": "Lista feita por fãs com as 91 missões principais. A ordem pode variar um pouco conforme o jogo.",
+ "missions": [
+  {
+   "id": "prologue",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Prologue",
+   "description": "Na prisão, Lucia conta a uma conselheira como foi parar ali, enquanto avaliam se ela pode sair.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "gone-fishing",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Gone Fishing",
+   "description": "Jason e Cal ajudam Donnie numa entrega de hidroavião. O negócio dá errado e Jason precisa resgatar Donnie.",
+   "giver": "Donnie Carter",
+   "reward": ""
+  },
+  {
+   "id": "gear-up",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Gear Up",
+   "description": "Passe na Ammu-Nation e compre uma arma longa para os trabalhos mais perigosos.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "just-a-scratch",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Just a Scratch",
+   "description": "Leve o carro de Jason à oficina. A missão ensina a consertar e pintar veículos.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "lab-fees",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Lab Fees",
+   "description": "Jason vai cobrar o aluguel atrasado de uma loja de lembrancinhas que esconde outro negócio.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "unwanted-attention",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Unwanted Attention",
+   "description": "Com Cal, Jason tira um carro do pátio da polícia em Hamlet e precisa despistar as viaturas.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "pipework",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Pipework",
+   "description": "Mandy só paga o aluguel se Jason consertar a pia entupida dela.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "hey-arnold",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Hey Arnold!",
+   "description": "Jason e Cal procuram Arnold, um antigo parceiro que anda fugindo de Brian. No fim, você decide o destino dele.",
+   "giver": "Brian Heder",
+   "reward": "$1,200"
+  },
+  {
+   "id": "island-dreams",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Island Dreams",
+   "description": "Um mergulho disfarçado de despedida de solteiro, em busca de objetos de valor num navio afundado. Cuidado com o tubarão.",
+   "giver": "Kenton Rees",
+   "reward": ""
+  },
+  {
+   "id": "feng-shui",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Feng Shui",
+   "description": "Cal ajuda Jason a arrumar a casa para a volta de Lucia.",
+   "giver": "Cal Hampton",
+   "reward": ""
+  },
+  {
+   "id": "coming-home",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Coming Home",
+   "description": "Jason busca Lucia na saída da prisão. A noite no The Rusty Anchor termina em briga e fuga da polícia.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "clean-up-after-donnie",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Clean Up After Donnie",
+   "description": "Donnie perdeu um pacote em Grassrivers. Jason precisa recuperar a carga e levar até o trailer dele.",
+   "giver": "Donnie Carter",
+   "reward": ""
+  },
+  {
+   "id": "buck-me",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Buck Me",
+   "description": "O banco recusa abrir conta para Jason, então o casal passa a usar o aplicativo BuckMe.",
+   "giver": "Lucia Caminos",
+   "reward": ""
+  },
+  {
+   "id": "down-to-earth",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Down to Earth",
+   "description": "Jason e Lucia fazem uma entrega de hidroavião para Brian. O comprador não paga e começa um tiroteio.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "clear-skies",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Clear Skies",
+   "description": "Jason fica de olho em Donnie durante um contrabando, mas um acordo secreto põe os dois em perigo.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "day-release",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Day Release",
+   "description": "Um dia de luxo com Kat e Mattia: iate, corrida de moto aquática e um passeio por Vice City. No fim surge uma proposta de trabalho.",
+   "giver": "Mattia & Kat",
+   "reward": ""
+  },
+  {
+   "id": "swamped",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Swamped",
+   "description": "Brian e Jason vão resolver a rixa com os Kingfishers e caem numa emboscada. Lori é levada e começa a perseguição.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "don-gone",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Don Gone",
+   "description": "Jason vai ao trailer de Donnie apagar os sinais da ligação dele com Brian.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "recalibration",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Recalibration",
+   "description": "Jason e Lucia visitam Cal, que não está bem. Os três pescam e cozinham juntos.",
+   "giver": "Lucia Caminos",
+   "reward": ""
+  },
+  {
+   "id": "tourist-trap",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Tourist Trap",
+   "description": "O trabalho bem pago de Mattia parecia simples: buscar uma bolsa num centro de visitantes. Era uma armadilha.",
+   "giver": "Mattia & Kat",
+   "reward": ""
+  },
+  {
+   "id": "home-sweet-home",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Home Sweet Home",
+   "description": "Lucia volta para casa buscar as coisas de Jason e encontra invasores lá dentro.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "discharge-time",
+   "chapter": "Capítulo 1: Just Like Paradise",
+   "title": "Discharge Time",
+   "description": "Lucia chega ao hospital em Vice City, e o casal precisa abrir caminho até a saída.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "whats-in-the-bag",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "What's in the Bag?",
+   "description": "Escondida num motel em Port Gellhorn, Lucia abre a bolsa: uma estátua antiga e um HD criptografado.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "ambulance-chaser",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Ambulance Chaser",
+   "description": "Lucia dá um fim na ambulância usada na fuga, para ninguém achar o casal.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "just-moved-in",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Just Moved In",
+   "description": "Enquanto Jason se recupera, Lucia organiza a estadia e compra o básico.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "girls-trip",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Girl's Trip",
+   "description": "Lucia sai com Vicki pela cidade atrás de um remédio para dor que funcione.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "moses",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Moses",
+   "description": "Lucia conhece o mecânico Moses, aprende a reconhecer carros rastreados e registra um veículo próprio.",
+   "giver": "Moses Watkins",
+   "reward": ""
+  },
+  {
+   "id": "daily-driver",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Daily Driver",
+   "description": "Roube um Crawler e entregue para Moses.",
+   "giver": "Moses Watkins",
+   "reward": ""
+  },
+  {
+   "id": "slam-dunk",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Slam Dunk",
+   "description": "Lucia e Dunk vão atrás do remédio de Jason e acabam enfrentando uma gangue.",
+   "giver": "Dunk",
+   "reward": ""
+  },
+  {
+   "id": "breakfast-run",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Breakfast Run",
+   "description": "Jason e Lucia saem para tomar café da manhã e conversar sobre a situação.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "coffee-break",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Coffee Break",
+   "description": "O casal planeja a saída de Port Gellhorn e a volta para Vice City.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "afternoon-delight",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Afternoon Delight",
+   "description": "Precisando de dinheiro, Jason e Lucia assaltam o chefe de Vicki.",
+   "giver": "Vicki",
+   "reward": "$10,000"
+  },
+  {
+   "id": "checking-out",
+   "chapter": "Capítulo 2: Paradise Lost",
+   "title": "Checking Out",
+   "description": "Com o dinheiro na mão, o casal deixa o motel e parte para Vice City.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "welcome-to-vice-city",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Welcome to Vice City",
+   "description": "Dre'Quan recebe o casal e os apresenta a Boobie Ike, que arruma um apartamento para eles.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "dealers-choice",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Dealer's Choice",
+   "description": "Jason faz uma negociação com Dre'Quan e abre uma nova fonte de renda na cidade.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "dubious-provenance",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Dubious Provenance",
+   "description": "Jason e Lucia levam a estátua a um antiquário para descobrir quanto ela vale.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "mami-knows-best",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Mami Knows Best",
+   "description": "Lucia reencontra a mãe, Mia, para falar da família.",
+   "giver": "Mia Caminos",
+   "reward": ""
+  },
+  {
+   "id": "south-leonida-real-estate",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "South Leonida Real Estate",
+   "description": "Mia é levada pela gangue M7 durante a venda de um imóvel, e Lucia vai buscá-la.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "boobie-time",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Boobie Time",
+   "description": "Jason acompanha Boobie nos negócios dele pela cidade.",
+   "giver": "Boobie Ike",
+   "reward": ""
+  },
+  {
+   "id": "tyrone",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Tyrone",
+   "description": "Jason procura Tyrone em busca de trabalho.",
+   "giver": "Tyrone",
+   "reward": ""
+  },
+  {
+   "id": "here-kitty-kitty",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Here, Kitty Kitty",
+   "description": "A pedido de Tyrone, Jason procura Charles, que se perdeu no vício. A busca leva a um acampamento em La Perle.",
+   "giver": "Tyrone",
+   "reward": ""
+  },
+  {
+   "id": "meet-the-heders",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Meet the Heders",
+   "description": "O casal revê Brian e Lori Heder depois da mudança.",
+   "giver": "Brian & Lori Heder",
+   "reward": ""
+  },
+  {
+   "id": "car-service",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Car Service",
+   "description": "Lucia rouba um carro para Raul, o primeiro contato com o grupo dele.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "top-billing",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Top Billing",
+   "description": "Jason e Lucia vão com Dre'Quan ver um show da dupla Real Dimez.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "first-impressions",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "First Impressions",
+   "description": "Raul apresenta sua equipe e fala de assaltos bem maiores.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "crosstown-traffic",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Crosstown Traffic",
+   "description": "Lucia faz uma vigilância para Raul enquanto Jason conhece Karim.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "credit-check",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Credit Check",
+   "description": "Raul reúne a equipe e começa a planejar o assalto a um banco.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "clonin-keys-makin-gs",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Clonin' Keys, Makin' Gs",
+   "description": "Roube um Zorrusso para Randy usando técnicas para carros de luxo.",
+   "giver": "Randy",
+   "reward": ""
+  },
+  {
+   "id": "caught-slipping",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Caught Slipping",
+   "description": "O casal chega em casa e flagra ladrões mexendo nas coisas deles. Hora de ir atrás.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "sinfrontera-national-bank",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Sinfrontera National Bank",
+   "description": "A equipe visita o banco para estudar a segurança antes do golpe.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "security-expert",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Security Expert",
+   "description": "Jason e Lucia conhecem Nicole, que traz a ajuda técnica para o assalto.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "company-property",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Company Property",
+   "description": "O casal ajuda Brian com um carregamento de armas para o golpe.",
+   "giver": "Brian Heder",
+   "reward": ""
+  },
+  {
+   "id": "safe-word",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Safe Word",
+   "description": "Lucia consegue um cofre para a equipe treinar.",
+   "giver": "Nicole",
+   "reward": ""
+  },
+  {
+   "id": "the-missing-link",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "The Missing Link",
+   "description": "Lucia encontra Andrea numa rinha de galos para conseguir informações para Raul.",
+   "giver": "Andrea",
+   "reward": ""
+  },
+  {
+   "id": "ride-or-die",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Ride or Die",
+   "description": "Jason ajuda Dre'Quan num plano para fazer as Real Dimez decolarem.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "cooties",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Cooties",
+   "description": "Lucia participa da gravação de um clipe das Real Dimez.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "hidden-charges",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Hidden Charges",
+   "description": "A equipe prepara os explosivos e o equipamento para entrar no banco.",
+   "giver": "Karim",
+   "reward": ""
+  },
+  {
+   "id": "bricked-up",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "Bricked Up",
+   "description": "Boobie manda o casal recuperar uma carga que está com a San4San. A polícia aparece e é preciso fugir do prédio.",
+   "giver": "Boobie Ike",
+   "reward": ""
+  },
+  {
+   "id": "the-cartel-heist",
+   "chapter": "Capítulo 3: T*** A** Drug Money",
+   "title": "The Cartel Heist",
+   "description": "O grande assalto ao Sinfrontera National Bank. O pagamento varia conforme o desempenho.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "ocean-beach",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Ocean Beach",
+   "description": "Depois do assalto, Valentina instala o casal numa suíte do Y Hotel e fala de dinheiro e advogados.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "another-life",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Another Life",
+   "description": "Lucia relembra o tempo com o filho, Tomás, e pensa no futuro.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "lawyer-up",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Lawyer Up",
+   "description": "O casal conhece o advogado Abe Gonzalez para tentar conseguir novas identidades.",
+   "giver": "Valentina",
+   "reward": ""
+  },
+  {
+   "id": "heavy-lifting",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Heavy Lifting",
+   "description": "Entregue o HD a Raul e investigue a turma de Kordell na academia Ajax. O dono do HD é revelado.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "company-cars",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Company Cars",
+   "description": "Pelo serviço do hotel, Jason e Lucia escolhem um carro cada um.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "party-hard",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Party Hard",
+   "description": "O casal faz a segurança do ator Andrés de León num evento que é invadido por homens armados.",
+   "giver": "Valentina",
+   "reward": ""
+  },
+  {
+   "id": "photo-shoot",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Photo/Shoot",
+   "description": "A sessão de fotos das Real Dimez acaba com Dre'Quan sequestrado. Vá atrás dele.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "making-gainz",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Making Gainz",
+   "description": "Lucia treina com Nate na academia e depois se reúne com Jason e Raul para planejar o próximo golpe.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "too-much-baggage",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Too Much Baggage",
+   "description": "Jason se passa por carregador de malas para conhecer o aeroporto por dentro.",
+   "giver": "Andrea",
+   "reward": ""
+  },
+  {
+   "id": "watch-it",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Watch It",
+   "description": "Jason encontra Dre'Quan numa joalheria e sai atrás de um relógio.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "cash-injections",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Cash Injections",
+   "description": "Lucia acompanha Nate numa negociação, recupera o carro dele e despista a polícia.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "amateur-hour",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Amateur Hour",
+   "description": "Lucia ajuda um colega da academia a cobrar o que devem a ele.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "dirty-work",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Dirty Work",
+   "description": "O casal vigia um motel, tira fotos de Raina e leva o resultado para Nate.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "adventures-in-babysitting",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Adventures in Babysitting",
+   "description": "Jason faz a segurança de Andrés numa noite de balada bem agitada.",
+   "giver": "Andrés de León",
+   "reward": ""
+  },
+  {
+   "id": "fresh-evidence",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Fresh Evidence",
+   "description": "Jason e Dre'Quan entram numa mansão em Starfish Island para copiar provas. Há um tigre no caminho.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "childs-play",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Child's Play",
+   "description": "Rafa foi sequestrado, e o casal vai tentar trazê-lo de volta.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "power-play",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Power Play",
+   "description": "Lucia ajuda a turma de Kordell enquanto Jason fotografa os planos deles.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "delivery-method",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Delivery Method",
+   "description": "Disfarçado de entregador, Jason invade os computadores de uma empresa de segurança.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "close-surveillance",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Close Surveillance",
+   "description": "Jason segue os fisiculturistas com um drone e instala câmeras escondidas.",
+   "giver": "Karim",
+   "reward": ""
+  },
+  {
+   "id": "team-building",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Team Building",
+   "description": "Para ganhar a confiança de Kordell, Lucia encara uma luta na jaula.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "fully-catered",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Fully Catered",
+   "description": "Jason rouba um caminhão de comida de avião para usar no golpe.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "headliners",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Headliners",
+   "description": "Lucia cuida da área VIP na festa de lançamento das Real Dimez. A recompensa depende das mesas escolhidas.",
+   "giver": "Dre'Quan Priest",
+   "reward": ""
+  },
+  {
+   "id": "vcia-takedown",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "VCIA Takedown",
+   "description": "O golpe no aeroporto: entrar no cofre, passar o dinheiro para o avião e escapar.",
+   "giver": "Raul Bautista",
+   "reward": ""
+  },
+  {
+   "id": "sunset",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Sunset",
+   "description": "Depois do golpe, o casal vai atrás de Raul em busca de respostas.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "starting-from-zero",
+   "chapter": "Capítulo 4: Vice City, Baby",
+   "title": "Starting From Zero",
+   "description": "Sem dinheiro e com a polícia atrás, Jason e Lucia recomeçam e procuram Mattia.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "bird-in-the-hand",
+   "chapter": "Capítulo 5: Top of the World, Ma",
+   "title": "Bird in the Hand",
+   "description": "Jason e Lucia se infiltram numa base militar para conseguir um helicóptero.",
+   "giver": "Giorgio Gallo",
+   "reward": ""
+  },
+  {
+   "id": "taking-liberties",
+   "chapter": "Capítulo 5: Top of the World, Ma",
+   "title": "Taking Liberties",
+   "description": "Giorgio recebe o casal na cobertura e mostra o que tem a oferecer.",
+   "giver": "Giorgio Gallo",
+   "reward": ""
+  },
+  {
+   "id": "doggie-bag",
+   "chapter": "Capítulo 5: Top of the World, Ma",
+   "title": "Doggie Bag",
+   "description": "Lucia entra num navio de cruzeiro para levar embora Rocco, um cão farejador.",
+   "giver": "Vinny",
+   "reward": ""
+  },
+  {
+   "id": "vc-baby",
+   "chapter": "Capítulo 5: Top of the World, Ma",
+   "title": "VC Baby",
+   "description": "Mattia pede socorro para chegar ao hospital. Você decide se ajuda ou não.",
+   "giver": "Mattia",
+   "reward": ""
+  },
+  {
+   "id": "operation-savage-glory",
+   "chapter": "Capítulo 5: Top of the World, Ma",
+   "title": "Operation Savage Glory",
+   "description": "Duas equipes atacam ao mesmo tempo a Guarda Costeira e um navio de carga.",
+   "giver": "Giorgio Gallo",
+   "reward": "$50,000"
+  },
+  {
+   "id": "protective-custody",
+   "chapter": "Capítulo 5: Top of the World, Ma",
+   "title": "Protective Custody",
+   "description": "Uma entrega dá errado e o casal é separado. Uma escolha no fim da missão influencia o final do jogo.",
+   "giver": "",
+   "reward": ""
+  },
+  {
+   "id": "the-end-of-the-road",
+   "chapter": "Capítulo 5: Top of the World, Ma",
+   "title": "The End of the Road",
+   "description": "A última missão. O jogo tem vários finais, que dependem das suas escolhas.",
+   "giver": "",
+   "reward": ""
+  }
+ ]
+}
