@@ -1,0 +1,567 @@
+{
+ "source": "Lista feita por fãs. Códigos conferidos em três guias independentes: GTABase, Alcast e GTA BOOM.",
+ "guide": [
+  {
+   "id": "when",
+   "title": "Quando os cheats aparecem",
+   "body": "Só depois de terminar a história principal. Aí a lista surge no menu Progresso, em Cheats. Não precisa ter 100% do jogo."
+  },
+  {
+   "id": "unlock",
+   "title": "Cada um tem um desafio",
+   "body": "Além de terminar a história, quase todo cheat pede um desafio próprio, como ganhar medalhas ou completar treinos. O que você já fez durante a história conta. Digitar o código antes de liberar não faz nada."
+  },
+  {
+   "id": "how",
+   "title": "Como usar",
+   "body": "1. Aperte para cima no direcional para abrir o celular.\n2. Segure L1 + R1 (no Xbox, LB + RB).\n3. Sem soltar, digite o código no direcional.\nOs códigos são iguais no PS5 e no Xbox Series X|S."
+  },
+  {
+   "id": "trophies",
+   "title": "Desliga troféus e conquistas",
+   "body": "Ao usar qualquer cheat, até um filtro de tela, os troféus e as conquistas ficam desligados até você sair do jogo."
+  },
+  {
+   "id": "save",
+   "title": "Não dá para salvar",
+   "body": "Com cheat usado, o jogo não salva mais naquela sessão. Dinheiro, veículos e progresso somem ao sair. Salve antes. Para voltar ao normal, saia do jogo e carregue o seu último salvamento."
+  },
+  {
+   "id": "mix",
+   "title": "Nem todos funcionam juntos",
+   "body": "Alguns cheats desligam outros. Por exemplo: Força de ataque e Foco ilimitado não ficam ligados ao mesmo tempo."
+  },
+  {
+   "id": "online",
+   "title": "Só no modo história",
+   "body": "Os cheats não funcionam no GTA Online."
+  }
+ ],
+ "cheats": [
+  {
+   "id": "money",
+   "category": "player",
+   "code": "URDLULDR",
+   "name": "$250.000",
+   "effect": "Coloca $250.000 na sua conta na hora.",
+   "unlock": "Termine a história."
+  },
+  {
+   "id": "drunk",
+   "category": "player",
+   "code": "ULRUULRULR",
+   "name": "Bêbado",
+   "original": "Drunk",
+   "effect": "Deixa você e seu par bêbados na hora.",
+   "unlock": "Gaste $2.500 em bebida alcoólica."
+  },
+  {
+   "id": "raise-heat",
+   "category": "player",
+   "code": "LDRDUDU",
+   "name": "Aumentar a pressão policial",
+   "original": "Raise Heat Level",
+   "effect": "Aumenta a pressão da polícia em todo o mapa.",
+   "unlock": "Escape 25 vezes de um nível de procurado de 3 estrelas."
+  },
+  {
+   "id": "raise-wanted",
+   "category": "player",
+   "code": "LDRDURU",
+   "name": "Aumentar o nível de procurado",
+   "original": "Raise Wanted Level",
+   "effect": "Aumenta o seu nível de procurado.",
+   "unlock": "Escape 50 vezes de um nível de procurado de 3 estrelas."
+  },
+  {
+   "id": "unlimited-focus",
+   "category": "player",
+   "code": "DUUDUDUDUR",
+   "name": "Foco ilimitado",
+   "original": "Unlimited Focus",
+   "effect": "O Foco nunca acaba.",
+   "unlock": "Termine a história."
+  },
+  {
+   "id": "no-fall-damage",
+   "category": "player",
+   "code": "DUUUUUUUD",
+   "name": "Sem dano de queda",
+   "original": "No Fall Damage",
+   "effect": "Você não se machuca ao cair.",
+   "unlock": "Sobreviva 20 vezes a uma queda livre de 12 metros (40 pés)."
+  },
+  {
+   "id": "parachute",
+   "category": "player",
+   "code": "RULURULUR",
+   "name": "Paraquedas",
+   "original": "Parachute",
+   "effect": "Adiciona um paraquedas ao seu equipamento.",
+   "unlock": "Faça 50 saltos de paraquedas ou BASE de pelo menos 90 metros (300 pés)."
+  },
+  {
+   "id": "body-armor",
+   "category": "player",
+   "code": "DULUUUUUDD",
+   "name": "Colete à prova de balas",
+   "original": "Body Armor",
+   "effect": "Adiciona um colete ao seu equipamento.",
+   "unlock": "Complete 100 treinos."
+  },
+  {
+   "id": "repair-vehicle",
+   "category": "player",
+   "code": "RDDRDRRD",
+   "name": "Consertar veículo",
+   "original": "Repair Vehicle",
+   "effect": "Conserta por completo o veículo em que você está.",
+   "unlock": "Vença 10 corridas em Gellhorn Raceway, Thrillbilly Mud Club e Boone Speedway."
+  },
+  {
+   "id": "unlimited-nitrous",
+   "category": "player",
+   "code": "RDDRDRRL",
+   "name": "Nitro ilimitado",
+   "original": "Unlimited Nitrous",
+   "effect": "O nitro e o combustível do veículo não acabam.",
+   "unlock": "Complete 50 saltos acrobáticos."
+  },
+  {
+   "id": "max-ammo",
+   "category": "combat",
+   "code": "DURDLLUUDL",
+   "name": "Munição no máximo",
+   "original": "Max Ammo",
+   "effect": "Enche a munição de todas as suas armas.",
+   "unlock": "Ganhe 25 medalhas de bronze ou melhores nos estandes de tiro."
+  },
+  {
+   "id": "infinite-ammo",
+   "category": "combat",
+   "code": "DURDLLUDDD",
+   "name": "Munição infinita",
+   "original": "Infinite Ammo",
+   "effect": "A munição nunca acaba.",
+   "unlock": "Ganhe 25 medalhas de prata ou melhores nos estandes de tiro."
+  },
+  {
+   "id": "no-reload",
+   "category": "combat",
+   "code": "DURDLLUDDU",
+   "name": "Sem recarregar",
+   "original": "No Reload",
+   "effect": "Munição infinita e sem precisar recarregar.",
+   "unlock": "Ganhe 25 medalhas de ouro nos estandes de tiro."
+  },
+  {
+   "id": "all-explosives",
+   "category": "combat",
+   "code": "RULURULUL",
+   "name": "Todas as armas explosivas",
+   "original": "All Explosive Weapons",
+   "effect": "Adiciona todas as armas explosivas, com munição cheia.",
+   "unlock": "Arremesse 100 granadas."
+  },
+  {
+   "id": "incendiary-ammo",
+   "category": "combat",
+   "code": "DURDLDURDD",
+   "name": "Munição incendiária",
+   "original": "Incendiary Ammo",
+   "effect": "Os tiros põem fogo nos alvos.",
+   "unlock": "Queime 100 inimigos com dano de fogo."
+  },
+  {
+   "id": "exploding-bottles",
+   "category": "combat",
+   "code": "DULLRDDUL",
+   "name": "Garrafas explosivas",
+   "original": "Exploding Bottles",
+   "effect": "As garrafas explodem quando levam dano.",
+   "unlock": "Arremesse 100 coquetéis molotov."
+  },
+  {
+   "id": "explosive-shotgun",
+   "category": "combat",
+   "code": "DURDLDURDL",
+   "name": "Escopeta explosiva",
+   "original": "Explosive Shotgun",
+   "effect": "Adiciona uma Mason & Keen Shortstraw com cartuchos explosivos.",
+   "unlock": "Atinja 100 inimigos com dano explosivo."
+  },
+  {
+   "id": "hauners-hat",
+   "category": "combat",
+   "code": "RULURULUU",
+   "name": "Hauners H-AT",
+   "effect": "Adiciona um Hauners H-AT ao seu equipamento.",
+   "unlock": "Exploda 100 veículos."
+  },
+  {
+   "id": "attack-force",
+   "category": "combat",
+   "code": "DULLRDDUD",
+   "name": "Força de ataque",
+   "original": "Attack Force",
+   "effect": "Tiros e golpes jogam os alvos longe.",
+   "unlock": "Termine a história."
+  },
+  {
+   "id": "exploding-balls",
+   "category": "combat",
+   "code": "DULLRDDUR",
+   "name": "Bolas explosivas",
+   "original": "Exploding Balls",
+   "effect": "Bolas de esporte explodem ao bater em algo.",
+   "unlock": "Atinja 20 inimigos com dano explosivo."
+  },
+  {
+   "id": "vehicle-force",
+   "category": "combat",
+   "code": "DULLRDLUD",
+   "name": "Força de atropelamento",
+   "original": "Vehicle Force",
+   "effect": "Quem é atingido por um veículo sai voando.",
+   "unlock": "Elimine 25 inimigos com um veículo."
+  },
+  {
+   "id": "interstate-ambulance",
+   "category": "vehicle",
+   "code": "LURDLRRR",
+   "name": "Interstate Ambulance",
+   "effect": "Ambulância.",
+   "unlock": "Descubra a Interstate Ambulance no menu Progresso."
+  },
+  {
+   "id": "airboat-09",
+   "category": "vehicle",
+   "code": "LURDLDUR",
+   "name": "Airboat 09",
+   "effect": "Aerobarco, bom para o pântano.",
+   "unlock": "Complete 5 desafios de sobrevivência."
+  },
+  {
+   "id": "bravado-banshee",
+   "category": "vehicle",
+   "code": "LURDLRUL",
+   "name": "Bravado Banshee",
+   "effect": "Carro esportivo.",
+   "unlock": "Complete todos os desafios de combate."
+  },
+  {
+   "id": "tuff-bmx",
+   "category": "vehicle",
+   "code": "LURDLLUR",
+   "name": "Tuff BMX",
+   "effect": "Bicicleta BMX.",
+   "unlock": "Complete 5 desafios de condicionamento físico."
+  },
+  {
+   "id": "maibatsu-boomazoom",
+   "category": "vehicle",
+   "code": "LURDLLUL",
+   "name": "Maibatsu Boomazoom",
+   "effect": "Scooter de mobilidade de três rodas.",
+   "unlock": "Complete 5 desafios de compras."
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "category": "vehicle",
+   "code": "LURDLLUU",
+   "name": "Nagasaki Carbon RS",
+   "effect": "Moto esportiva.",
+   "unlock": "Complete todos os desafios de exploração."
+  },
+  {
+   "id": "vapid-dominator-65",
+   "category": "vehicle",
+   "code": "LURDLRLR",
+   "name": "'65 Vapid Dominator",
+   "effect": "Carro clássico de 1965.",
+   "unlock": "Complete todos os desafios de condicionamento físico."
+  },
+  {
+   "id": "progen-emerus",
+   "category": "vehicle",
+   "code": "LURDLRUR",
+   "name": "Progen Emerus",
+   "effect": "Supercarro.",
+   "unlock": "Complete todos os desafios de veículos."
+  },
+  {
+   "id": "inflatable-flamingo",
+   "category": "vehicle",
+   "code": "LURDLDUD",
+   "name": "Inflatable Flamingo",
+   "effect": "Flamingo inflável para a água.",
+   "unlock": "Destrua 50 flamingos de cocaína."
+  },
+  {
+   "id": "mtl-pumper",
+   "category": "vehicle",
+   "code": "LURDLRRU",
+   "name": "MTL Pumper",
+   "effect": "Caminhão de bombeiros.",
+   "unlock": "Descubra o MTL Pumper no menu Progresso."
+  },
+  {
+   "id": "vapid-stanier-taxi",
+   "category": "vehicle",
+   "code": "LURDLRRL",
+   "name": "Vapid Stanier G2 Taxi",
+   "effect": "Táxi.",
+   "unlock": "Complete 5 desafios de esportes."
+  },
+  {
+   "id": "hauners-lazer",
+   "category": "vehicle",
+   "code": "LURDLUUD",
+   "name": "Hauners P-996 Lazer",
+   "effect": "Caça militar.",
+   "unlock": "Complete todos os desafios do jogo."
+  },
+  {
+   "id": "hvy-bulldozer",
+   "category": "vehicle",
+   "code": "LURDLRRD",
+   "name": "HVY Bulldozer",
+   "effect": "Trator de esteira.",
+   "unlock": "Descubra o HVY Bulldozer no menu Progresso."
+  },
+  {
+   "id": "lapwing-mallard",
+   "category": "vehicle",
+   "code": "LURDLUUU",
+   "name": "Lapwing Mallard",
+   "effect": "Avião acrobático.",
+   "unlock": "Complete 5 desafios de veículos."
+  },
+  {
+   "id": "brimstone-golfer",
+   "category": "vehicle",
+   "code": "LURDLRUD",
+   "name": "Brimstone Golfer",
+   "effect": "Carrinho de golfe.",
+   "unlock": "Complete todos os desafios de esportes."
+  },
+  {
+   "id": "hauners-rhino",
+   "category": "vehicle",
+   "code": "LURDLRLU",
+   "name": "Hauners Rhino Tank",
+   "effect": "Tanque de guerra.",
+   "unlock": "Complete todos os desafios de sobrevivência."
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "category": "vehicle",
+   "code": "LURDLLRU",
+   "name": "Maibatsu Sanchez",
+   "effect": "Moto de trilha.",
+   "unlock": "Complete 5 desafios criminais."
+  },
+  {
+   "id": "nagasaki-sea-sparrow",
+   "category": "vehicle",
+   "code": "LURDLUUR",
+   "name": "Nagasaki Sea Sparrow",
+   "effect": "Helicóptero que pousa na água.",
+   "unlock": "Complete 5 desafios de exploração."
+  },
+  {
+   "id": "speeder-700-gt",
+   "category": "vehicle",
+   "code": "LURDLDUU",
+   "name": "Speeder 700 GT",
+   "effect": "Lancha.",
+   "unlock": "Complete 5 desafios de combate."
+  },
+  {
+   "id": "truffade-thrax",
+   "category": "vehicle",
+   "code": "LURDLRUU",
+   "name": "Truffade Thrax",
+   "effect": "Supercarro.",
+   "unlock": "Complete todos os desafios de compras."
+  },
+  {
+   "id": "western-zombie",
+   "category": "vehicle",
+   "code": "LURDLLUD",
+   "name": "Western Zombie Bobber",
+   "effect": "Moto estilo bobber.",
+   "unlock": "Complete todos os desafios criminais."
+  },
+  {
+   "id": "time-forward",
+   "category": "world",
+   "code": "DRUDRUU",
+   "name": "Avançar as horas",
+   "original": "Move Time Forward",
+   "effect": "Adianta a hora do dia.",
+   "unlock": "Encontre 10 relógios colecionáveis."
+  },
+  {
+   "id": "pause-time",
+   "category": "world",
+   "code": "DRUDRUL",
+   "name": "Parar o relógio",
+   "original": "Pause Time of Day",
+   "effect": "A hora do dia fica parada.",
+   "unlock": "Encontre 20 relógios colecionáveis."
+  },
+  {
+   "id": "cycle-weather",
+   "category": "world",
+   "code": "DRUDRUR",
+   "name": "Mudar o clima",
+   "original": "Cycle Weather",
+   "effect": "Troca o clima a cada uso.",
+   "unlock": "Termine a história."
+  },
+  {
+   "id": "golden-hour",
+   "category": "filter",
+   "code": "DDURRULLUU",
+   "name": "Hora dourada",
+   "original": "Golden Hour",
+   "effect": "Tom dourado e tela larga de cinema.",
+   "unlock": "Passe 4 horas de mãos dadas com seu par."
+  },
+  {
+   "id": "powdered-sugar",
+   "category": "filter",
+   "code": "DDURRULLUR",
+   "name": "Açúcar de confeiteiro",
+   "original": "Powdered Sugar",
+   "effect": "Mundo branco com brilhos.",
+   "unlock": "Escaneie todos os destroços espaciais com o WAiNK."
+  },
+  {
+   "id": "pinhole",
+   "category": "filter",
+   "code": "DDURRULLUD",
+   "name": "Pinhole",
+   "effect": "Filtro de câmera antiga de furo.",
+   "unlock": "Conclua 25 operações de gangue com seu par."
+  },
+  {
+   "id": "neon-jungle",
+   "category": "filter",
+   "code": "DDURRULLUL",
+   "name": "Selva de neon",
+   "original": "Neon Jungle",
+   "effect": "Realces de neon por todo lado.",
+   "unlock": "Descubra os 16 veículos Girlypop."
+  },
+  {
+   "id": "yesteryear",
+   "category": "filter",
+   "code": "DDURRULLRU",
+   "name": "Antigamente",
+   "original": "Yesteryear",
+   "effect": "TV antiga em preto e branco.",
+   "unlock": "Descubra o Ridgeway."
+  },
+  {
+   "id": "cataclysm",
+   "category": "filter",
+   "code": "DDURRULLRR",
+   "name": "Cataclismo",
+   "original": "Cataclysm",
+   "effect": "Enche o mundo de fumaça escura.",
+   "unlock": "Descubra o Martha's Vamos no menu Progresso."
+  },
+  {
+   "id": "videotape",
+   "category": "filter",
+   "code": "DDURRULLRD",
+   "name": "Fita de vídeo",
+   "original": "Videotape",
+   "effect": "Imagem de fita VHS.",
+   "unlock": "Conclua 50 atividades com seu par."
+  },
+  {
+   "id": "dark-mirror",
+   "category": "filter",
+   "code": "DDURRULLRL",
+   "name": "Espelho sombrio",
+   "original": "Dark Mirror",
+   "effect": "Mundo escuro e de cabeça para baixo.",
+   "unlock": "Ganhe $500.000 vendendo veículos."
+  },
+  {
+   "id": "migraine",
+   "category": "filter",
+   "code": "DDURRULLDU",
+   "name": "Enxaqueca",
+   "original": "Migraine",
+   "effect": "Imagem borrada e distorcida.",
+   "unlock": "Sobreviva 6 minutos com 6 estrelas de procurado."
+  },
+  {
+   "id": "dollhouse",
+   "category": "filter",
+   "code": "DDURRULLDR",
+   "name": "Casa de boneca",
+   "original": "Dollhouse",
+   "effect": "Cores vivas e tela estreita.",
+   "unlock": "Passe 8 horas com seu par."
+  },
+  {
+   "id": "bubblegum",
+   "category": "filter",
+   "code": "DDURRULLDD",
+   "name": "Chiclete",
+   "original": "Bubblegum",
+   "effect": "Mundo roxo e amarelo com brilhos.",
+   "unlock": "Encontre as 24 cartas dos Vice City Flamingos."
+  },
+  {
+   "id": "fast-forward",
+   "category": "filter",
+   "code": "DDURRULLDL",
+   "name": "Avanço rápido",
+   "original": "Fast Forward",
+   "effect": "Desfoque de movimento e nuvens aceleradas.",
+   "unlock": "Complete 50 meditações."
+  },
+  {
+   "id": "fisheye",
+   "category": "filter",
+   "code": "DDURRULLLU",
+   "name": "Olho de peixe",
+   "original": "Fisheye",
+   "effect": "Lente olho de peixe.",
+   "unlock": "Pesque 100 peixes."
+  },
+  {
+   "id": "faded-glory",
+   "category": "filter",
+   "code": "DDURRULLLR",
+   "name": "Glória desbotada",
+   "original": "Faded Glory",
+   "effect": "TV antiga colorida.",
+   "unlock": "Assalte 50 lojas com seu par."
+  },
+  {
+   "id": "pixel-art",
+   "category": "filter",
+   "code": "DDURRULLLD",
+   "name": "Pixel art",
+   "original": "Pixel Art",
+   "effect": "Deixa a imagem toda pixelada.",
+   "unlock": "Ganhe $250.000 vendendo colecionáveis."
+  },
+  {
+   "id": "hellscape",
+   "category": "filter",
+   "code": "DDURRULLLL",
+   "name": "Paisagem infernal",
+   "original": "Hellscape",
+   "effect": "Mundo vermelho e laranja com ondas de calor.",
+   "unlock": "Roube 100 veículos da polícia."
+  }
+ ]
+}

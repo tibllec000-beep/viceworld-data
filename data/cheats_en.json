@@ -1,0 +1,530 @@
+{
+ "source": "Fan-made list. Codes checked against three independent guides: GTABase, Alcast and GTA BOOM.",
+ "guide": [
+  {
+   "id": "when",
+   "title": "When cheats become available",
+   "body": "Only after you finish the main story. The list then shows up in the Progress menu, under Cheats. You do not need 100% completion."
+  },
+  {
+   "id": "unlock",
+   "title": "Each one has a challenge",
+   "body": "Besides finishing the story, almost every cheat has its own challenge, such as winning medals or completing workouts. Anything you did during the story counts. Entering a code before unlocking it does nothing."
+  },
+  {
+   "id": "how",
+   "title": "How to use them",
+   "body": "1. Press up on the D-pad to open the phone.\n2. Hold L1 + R1 (LB + RB on Xbox).\n3. While holding, enter the code on the D-pad.\nThe codes are the same on PS5 and Xbox Series X|S."
+  },
+  {
+   "id": "trophies",
+   "title": "Turns off trophies and achievements",
+   "body": "Using any cheat, even a screen filter, disables trophies and achievements until you quit the game."
+  },
+  {
+   "id": "save",
+   "title": "You cannot save",
+   "body": "Once a cheat is used, the game no longer saves in that session. Money, vehicles and progress are gone when you quit. Save first. To go back to normal, quit and load your last save."
+  },
+  {
+   "id": "mix",
+   "title": "Some do not work together",
+   "body": "Some cheats turn others off. For example, Attack Force and Unlimited Focus cannot be active at the same time."
+  },
+  {
+   "id": "online",
+   "title": "Story mode only",
+   "body": "Cheats do not work in GTA Online."
+  }
+ ],
+ "cheats": [
+  {
+   "id": "money",
+   "category": "player",
+   "code": "URDLULDR",
+   "name": "$250,000",
+   "effect": "Adds $250,000 to your balance right away.",
+   "unlock": "Finish the story."
+  },
+  {
+   "id": "drunk",
+   "category": "player",
+   "code": "ULRUULRULR",
+   "name": "Drunk",
+   "effect": "Makes you and your partner drunk instantly.",
+   "unlock": "Spend $2,500 on alcohol."
+  },
+  {
+   "id": "raise-heat",
+   "category": "player",
+   "code": "LDRDUDU",
+   "name": "Raise Heat Level",
+   "effect": "Raises your heat across the whole map.",
+   "unlock": "Lose a 3-star wanted level 25 times."
+  },
+  {
+   "id": "raise-wanted",
+   "category": "player",
+   "code": "LDRDURU",
+   "name": "Raise Wanted Level",
+   "effect": "Raises your wanted level.",
+   "unlock": "Lose a 3-star wanted level 50 times."
+  },
+  {
+   "id": "unlimited-focus",
+   "category": "player",
+   "code": "DUUDUDUDUR",
+   "name": "Unlimited Focus",
+   "effect": "Your Focus never runs out.",
+   "unlock": "Finish the story."
+  },
+  {
+   "id": "no-fall-damage",
+   "category": "player",
+   "code": "DUUUUUUUD",
+   "name": "No Fall Damage",
+   "effect": "You take no damage from falls.",
+   "unlock": "Survive a 40 ft freefall 20 times."
+  },
+  {
+   "id": "parachute",
+   "category": "player",
+   "code": "RULURULUR",
+   "name": "Parachute",
+   "effect": "Adds a parachute to your loadout.",
+   "unlock": "Complete 50 skydives or BASE jumps from 300 ft or higher."
+  },
+  {
+   "id": "body-armor",
+   "category": "player",
+   "code": "DULUUUUUDD",
+   "name": "Body Armor",
+   "effect": "Adds body armor to your loadout.",
+   "unlock": "Complete 100 workouts."
+  },
+  {
+   "id": "repair-vehicle",
+   "category": "player",
+   "code": "RDDRDRRD",
+   "name": "Repair Vehicle",
+   "effect": "Fully repairs the vehicle you are in.",
+   "unlock": "Win 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway."
+  },
+  {
+   "id": "unlimited-nitrous",
+   "category": "player",
+   "code": "RDDRDRRL",
+   "name": "Unlimited Nitrous",
+   "effect": "Your vehicle never runs out of nitrous or fuel.",
+   "unlock": "Complete 50 stunt jumps."
+  },
+  {
+   "id": "max-ammo",
+   "category": "combat",
+   "code": "DURDLLUUDL",
+   "name": "Max Ammo",
+   "effect": "Fills up the ammo of all your weapons.",
+   "unlock": "Win 25 bronze medals or better at shooting ranges."
+  },
+  {
+   "id": "infinite-ammo",
+   "category": "combat",
+   "code": "DURDLLUDDD",
+   "name": "Infinite Ammo",
+   "effect": "You never run out of ammo.",
+   "unlock": "Win 25 silver medals or better at shooting ranges."
+  },
+  {
+   "id": "no-reload",
+   "category": "combat",
+   "code": "DURDLLUDDU",
+   "name": "No Reload",
+   "effect": "Endless ammo with no need to reload.",
+   "unlock": "Win 25 gold medals at shooting ranges."
+  },
+  {
+   "id": "all-explosives",
+   "category": "combat",
+   "code": "RULURULUL",
+   "name": "All Explosive Weapons",
+   "effect": "Adds every explosive weapon with full ammo.",
+   "unlock": "Throw 100 grenades."
+  },
+  {
+   "id": "incendiary-ammo",
+   "category": "combat",
+   "code": "DURDLDURDD",
+   "name": "Incendiary Ammo",
+   "effect": "Your bullets set targets on fire.",
+   "unlock": "Burn 100 enemies with fire damage."
+  },
+  {
+   "id": "exploding-bottles",
+   "category": "combat",
+   "code": "DULLRDDUL",
+   "name": "Exploding Bottles",
+   "effect": "Bottles explode when they are damaged.",
+   "unlock": "Throw 100 Molotovs."
+  },
+  {
+   "id": "explosive-shotgun",
+   "category": "combat",
+   "code": "DURDLDURDL",
+   "name": "Explosive Shotgun",
+   "effect": "Adds a Mason & Keen Shortstraw that fires explosive shells.",
+   "unlock": "Hit 100 enemies with explosive damage."
+  },
+  {
+   "id": "hauners-hat",
+   "category": "combat",
+   "code": "RULURULUU",
+   "name": "Hauners H-AT",
+   "effect": "Adds a Hauners H-AT to your loadout.",
+   "unlock": "Blow up 100 vehicles."
+  },
+  {
+   "id": "attack-force",
+   "category": "combat",
+   "code": "DULLRDDUD",
+   "name": "Attack Force",
+   "effect": "Shots and melee hits send targets flying.",
+   "unlock": "Finish the story."
+  },
+  {
+   "id": "exploding-balls",
+   "category": "combat",
+   "code": "DULLRDDUR",
+   "name": "Exploding Balls",
+   "effect": "Sports balls explode on impact.",
+   "unlock": "Hit 20 enemies with explosive damage."
+  },
+  {
+   "id": "vehicle-force",
+   "category": "combat",
+   "code": "DULLRDLUD",
+   "name": "Vehicle Force",
+   "effect": "Anyone hit by a vehicle is launched into the air.",
+   "unlock": "Take out 25 enemies with a vehicle."
+  },
+  {
+   "id": "interstate-ambulance",
+   "category": "vehicle",
+   "code": "LURDLRRR",
+   "name": "Interstate Ambulance",
+   "effect": "Ambulance.",
+   "unlock": "Discover the Interstate Ambulance in the Progress menu."
+  },
+  {
+   "id": "airboat-09",
+   "category": "vehicle",
+   "code": "LURDLDUR",
+   "name": "Airboat 09",
+   "effect": "Airboat, great for the swamp.",
+   "unlock": "Complete 5 survival challenges."
+  },
+  {
+   "id": "bravado-banshee",
+   "category": "vehicle",
+   "code": "LURDLRUL",
+   "name": "Bravado Banshee",
+   "effect": "Sports car.",
+   "unlock": "Complete all combat challenges."
+  },
+  {
+   "id": "tuff-bmx",
+   "category": "vehicle",
+   "code": "LURDLLUR",
+   "name": "Tuff BMX",
+   "effect": "BMX bike.",
+   "unlock": "Complete 5 fitness challenges."
+  },
+  {
+   "id": "maibatsu-boomazoom",
+   "category": "vehicle",
+   "code": "LURDLLUL",
+   "name": "Maibatsu Boomazoom",
+   "effect": "Three-wheeled mobility scooter.",
+   "unlock": "Complete 5 shopping challenges."
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "category": "vehicle",
+   "code": "LURDLLUU",
+   "name": "Nagasaki Carbon RS",
+   "effect": "Sports bike.",
+   "unlock": "Complete all exploration challenges."
+  },
+  {
+   "id": "vapid-dominator-65",
+   "category": "vehicle",
+   "code": "LURDLRLR",
+   "name": "'65 Vapid Dominator",
+   "effect": "Classic 1965 car.",
+   "unlock": "Complete all fitness challenges."
+  },
+  {
+   "id": "progen-emerus",
+   "category": "vehicle",
+   "code": "LURDLRUR",
+   "name": "Progen Emerus",
+   "effect": "Supercar.",
+   "unlock": "Complete all vehicle challenges."
+  },
+  {
+   "id": "inflatable-flamingo",
+   "category": "vehicle",
+   "code": "LURDLDUD",
+   "name": "Inflatable Flamingo",
+   "effect": "Inflatable flamingo for the water.",
+   "unlock": "Destroy 50 cocaine flamingos."
+  },
+  {
+   "id": "mtl-pumper",
+   "category": "vehicle",
+   "code": "LURDLRRU",
+   "name": "MTL Pumper",
+   "effect": "Fire truck.",
+   "unlock": "Discover the MTL Pumper in the Progress menu."
+  },
+  {
+   "id": "vapid-stanier-taxi",
+   "category": "vehicle",
+   "code": "LURDLRRL",
+   "name": "Vapid Stanier G2 Taxi",
+   "effect": "Taxi.",
+   "unlock": "Complete 5 sports challenges."
+  },
+  {
+   "id": "hauners-lazer",
+   "category": "vehicle",
+   "code": "LURDLUUD",
+   "name": "Hauners P-996 Lazer",
+   "effect": "Military jet.",
+   "unlock": "Complete every challenge in the game."
+  },
+  {
+   "id": "hvy-bulldozer",
+   "category": "vehicle",
+   "code": "LURDLRRD",
+   "name": "HVY Bulldozer",
+   "effect": "Bulldozer.",
+   "unlock": "Discover the HVY Bulldozer in the Progress menu."
+  },
+  {
+   "id": "lapwing-mallard",
+   "category": "vehicle",
+   "code": "LURDLUUU",
+   "name": "Lapwing Mallard",
+   "effect": "Stunt plane.",
+   "unlock": "Complete 5 vehicle challenges."
+  },
+  {
+   "id": "brimstone-golfer",
+   "category": "vehicle",
+   "code": "LURDLRUD",
+   "name": "Brimstone Golfer",
+   "effect": "Golf cart.",
+   "unlock": "Complete all sports challenges."
+  },
+  {
+   "id": "hauners-rhino",
+   "category": "vehicle",
+   "code": "LURDLRLU",
+   "name": "Hauners Rhino Tank",
+   "effect": "Tank.",
+   "unlock": "Complete all survival challenges."
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "category": "vehicle",
+   "code": "LURDLLRU",
+   "name": "Maibatsu Sanchez",
+   "effect": "Dirt bike.",
+   "unlock": "Complete 5 criminal challenges."
+  },
+  {
+   "id": "nagasaki-sea-sparrow",
+   "category": "vehicle",
+   "code": "LURDLUUR",
+   "name": "Nagasaki Sea Sparrow",
+   "effect": "Helicopter that can land on water.",
+   "unlock": "Complete 5 exploration challenges."
+  },
+  {
+   "id": "speeder-700-gt",
+   "category": "vehicle",
+   "code": "LURDLDUU",
+   "name": "Speeder 700 GT",
+   "effect": "Speedboat.",
+   "unlock": "Complete 5 combat challenges."
+  },
+  {
+   "id": "truffade-thrax",
+   "category": "vehicle",
+   "code": "LURDLRUU",
+   "name": "Truffade Thrax",
+   "effect": "Supercar.",
+   "unlock": "Complete all shopping challenges."
+  },
+  {
+   "id": "western-zombie",
+   "category": "vehicle",
+   "code": "LURDLLUD",
+   "name": "Western Zombie Bobber",
+   "effect": "Bobber-style motorcycle.",
+   "unlock": "Complete all criminal challenges."
+  },
+  {
+   "id": "time-forward",
+   "category": "world",
+   "code": "DRUDRUU",
+   "name": "Move Time Forward",
+   "effect": "Moves the time of day forward.",
+   "unlock": "Find 10 collectible watches."
+  },
+  {
+   "id": "pause-time",
+   "category": "world",
+   "code": "DRUDRUL",
+   "name": "Pause Time of Day",
+   "effect": "Freezes the time of day.",
+   "unlock": "Find 20 collectible watches."
+  },
+  {
+   "id": "cycle-weather",
+   "category": "world",
+   "code": "DRUDRUR",
+   "name": "Cycle Weather",
+   "effect": "Switches to another type of weather.",
+   "unlock": "Finish the story."
+  },
+  {
+   "id": "golden-hour",
+   "category": "filter",
+   "code": "DDURRULLUU",
+   "name": "Golden Hour",
+   "effect": "Golden tint with a widescreen picture.",
+   "unlock": "Spend 4 hours holding hands."
+  },
+  {
+   "id": "powdered-sugar",
+   "category": "filter",
+   "code": "DDURRULLUR",
+   "name": "Powdered Sugar",
+   "effect": "White world with sparkling highlights.",
+   "unlock": "Scan all space debris with WAiNK."
+  },
+  {
+   "id": "pinhole",
+   "category": "filter",
+   "code": "DDURRULLUD",
+   "name": "Pinhole",
+   "effect": "Pinhole camera look.",
+   "unlock": "Clear 25 gang operations with your partner."
+  },
+  {
+   "id": "neon-jungle",
+   "category": "filter",
+   "code": "DDURRULLUL",
+   "name": "Neon Jungle",
+   "effect": "Neon highlights everywhere.",
+   "unlock": "Discover all 16 Girlypop vehicles."
+  },
+  {
+   "id": "yesteryear",
+   "category": "filter",
+   "code": "DDURRULLRU",
+   "name": "Yesteryear",
+   "effect": "Old black and white TV look.",
+   "unlock": "Discover the Ridgeway."
+  },
+  {
+   "id": "cataclysm",
+   "category": "filter",
+   "code": "DDURRULLRR",
+   "name": "Cataclysm",
+   "effect": "Fills the world with murky smoke.",
+   "unlock": "Discover Martha's Vamos in the Progress menu."
+  },
+  {
+   "id": "videotape",
+   "category": "filter",
+   "code": "DDURRULLRD",
+   "name": "Videotape",
+   "effect": "Old VHS tape look.",
+   "unlock": "Complete 50 activities with your partner."
+  },
+  {
+   "id": "dark-mirror",
+   "category": "filter",
+   "code": "DDURRULLRL",
+   "name": "Dark Mirror",
+   "effect": "Dark, upside-down world.",
+   "unlock": "Make $500,000 selling vehicles."
+  },
+  {
+   "id": "migraine",
+   "category": "filter",
+   "code": "DDURRULLDU",
+   "name": "Migraine",
+   "effect": "Blurred, distorted picture.",
+   "unlock": "Survive 6 minutes with a 6-star wanted level."
+  },
+  {
+   "id": "dollhouse",
+   "category": "filter",
+   "code": "DDURRULLDR",
+   "name": "Dollhouse",
+   "effect": "Vivid colors with a narrow picture.",
+   "unlock": "Spend 8 hours with your partner."
+  },
+  {
+   "id": "bubblegum",
+   "category": "filter",
+   "code": "DDURRULLDD",
+   "name": "Bubblegum",
+   "effect": "Purple and yellow world with sparkles.",
+   "unlock": "Find all 24 Vice City Flamingos cards."
+  },
+  {
+   "id": "fast-forward",
+   "category": "filter",
+   "code": "DDURRULLDL",
+   "name": "Fast Forward",
+   "effect": "Motion blur and fast-moving clouds.",
+   "unlock": "Complete 50 meditations."
+  },
+  {
+   "id": "fisheye",
+   "category": "filter",
+   "code": "DDURRULLLU",
+   "name": "Fisheye",
+   "effect": "Fisheye lens.",
+   "unlock": "Catch 100 fish."
+  },
+  {
+   "id": "faded-glory",
+   "category": "filter",
+   "code": "DDURRULLLR",
+   "name": "Faded Glory",
+   "effect": "Old color TV look.",
+   "unlock": "Rob 50 stores with your partner."
+  },
+  {
+   "id": "pixel-art",
+   "category": "filter",
+   "code": "DDURRULLLD",
+   "name": "Pixel Art",
+   "effect": "Turns the picture into pixels.",
+   "unlock": "Make $250,000 selling collectibles."
+  },
+  {
+   "id": "hellscape",
+   "category": "filter",
+   "code": "DDURRULLLL",
+   "name": "Hellscape",
+   "effect": "Red and orange world with a heat haze.",
+   "unlock": "Steal 100 cop vehicles."
+  }
+ ]
+}

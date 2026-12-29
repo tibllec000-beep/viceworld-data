@@ -23,6 +23,8 @@ const ASSETS = path.join(here, "..", "assets", "data");
 const CACHE = path.join(here, "cache");
 const config = readJson(path.join(here, "config.json"));
 const manual = readJson(path.join(here, "wiki_manual.json"), {});
+// Personagens com texto próprio (gerado por tool/personagens.py no projeto do app).
+const own = readJson(path.join(here, "personagens.json"), []);
 const args = new Set(process.argv.slice(2));
 const doVideos = !args.has("--wiki");
 const doWiki = !args.has("--videos");
@@ -310,19 +312,32 @@ async function updateWiki() {
   const tcache = readJson(tcacheFile, {});
   const results = Object.fromEntries(config.langs.map((l) => [l, []]));
 
-  for (const ch of config.characters) {
+  // Quem está em personagens.json usa só o texto próprio (sem spoiler solto e sem
+  // depender da wiki estar no ar). config.characters continua valendo para incluir
+  // alguém com o texto direto da GTA Wiki.
+  const ids = new Set(own.map((c) => c.id));
+  const all = [...own, ...config.characters.filter((c) => !ids.has(c.id))];
+  all.sort((a, b) => (a.name || a.page).localeCompare(b.name || b.page, "en", { sensitivity: "base" }));
+
+  for (const ch of all) {
     let en = null;
-    try {
-      en = await fetchCharacterEnglish(ch);
-    } catch (e) {
-      console.log(`wiki: ${ch.page} falhou (${e.message}), usando texto manual.`);
+    if (ch.texts) {
+      en = { name: ch.name, sections: ch.texts.en, url: config.wiki.pageUrl + encodeURIComponent(ch.page.replace(/ /g, "_")) };
+    } else {
+      try {
+        en = await fetchCharacterEnglish(ch);
+      } catch (e) {
+        console.log(`wiki: ${ch.page} falhou (${e.message}), usando texto manual.`);
+      }
     }
     const man = manual[ch.id] || {};
-    const enSections = { ...(man.en?.sections || {}), ...(en?.sections || {}) };
+    const enSections = ch.texts ? ch.texts.en : { ...(man.en?.sections || {}), ...(en?.sections || {}) };
 
     for (const lang of config.langs) {
       let sections = enSections;
-      if (lang !== "en" && Object.keys(enSections).length) {
+      if (ch.texts?.[lang]) {
+        sections = ch.texts[lang];
+      } else if (lang !== "en" && Object.keys(enSections).length) {
         const key = `${ch.id}:${lang}:${sha(JSON.stringify(enSections))}`;
         if (!tcache[key]) {
           try {
@@ -333,7 +348,7 @@ async function updateWiki() {
           }
         }
         // Tradução automática > texto manual no idioma > inglês (último caso).
-        sections = tcache[key] || man[lang]?.sections || enSections;
+        sections = tcache[key] || (man[lang]?.sections ? { ...enSections, ...man[lang].sections } : enSections);
       }
       results[lang].push({
         id: ch.id,
@@ -343,14 +358,20 @@ async function updateWiki() {
         image: ch.image || null,
         color: ch.color,
         spoilers: ch.spoilers || [],
+        missions: ch.missions || [], // ids de missions_*.json, para abrir a missão no app
         sections,
-        source: en ? { title: "GTA Wiki: " + en.name, url: en.url } : null,
+        source: en ? { title: "GTA Wiki: " + (ch.texts ? ch.page : en.name), url: en.url } : null,
       });
     }
     console.log(`wiki: ${ch.page} ok (${Object.keys(enSections).join(", ") || "vazio"})`);
   }
 
   writeJson(tcacheFile, tcache);
+  // Trava: se algo der errado e a lista encolher muito, não apaga a wiki publicada.
+  const before = readJson(path.join(OUT, "wiki_en.json"), { characters: [] }).characters.length;
+  const now = results.en.filter((c) => Object.keys(c.sections).length).length;
+  if (now < before * 0.8) throw new Error(`wiki: só ${now} personagens (antes ${before}); nada foi gravado.`);
+
   for (const lang of config.langs) {
     const file = path.join(OUT, `wiki_${lang}.json`);
     const characters = results[lang].filter((c) => Object.keys(c.sections).length);

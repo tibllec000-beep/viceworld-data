@@ -1,0 +1,5844 @@
+{
+ "source": "GTA Wiki (Fandom, CC BY-SA 3.0), GTABase e guias de fãs",
+ "sourceUrl": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+ "vehicles": [
+  {
+   "id": "sp-1010-cheetah",
+   "name": "1010 Cheetah",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Grotti Cheetah com pintura do artista 1010.",
+   "where": "Fotografe os 5 murais 1010 e use o código 1010 na Southside Storage. Dá para perder."
+  },
+  {
+   "id": "1776-phantom",
+   "name": "1776 Phantom",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": ""
+  },
+  {
+   "id": "advertising-trailer",
+   "name": "Advertising Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "airgator-airboat-09",
+   "name": "Airgator Airboat 09",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Airgator. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "sp-airgator-big-game-airboat",
+   "name": "Airgator Big Game Airboat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Emerald Springs, Condado de Kelly.",
+   "map": 2671
+  },
+  {
+   "id": "sp-airgator-dr-sheehan-s-airboat",
+   "name": "Airgator Dr Sheehan's Airboat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Watson Bay, Condado de Mariana.",
+   "map": 436
+  },
+  {
+   "id": "sp-airgator-kowaachobee-airboat",
+   "name": "Airgator Kowaachobee Airboat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Emerald Springs, Condado de Kelly.",
+   "map": 2672
+  },
+  {
+   "id": "sp-airgator-naughty-boy-airboat",
+   "name": "Airgator Naughty Boy Airboat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Emerald Springs, Condado de Kelly.",
+   "map": 472
+  },
+  {
+   "id": "sp-airgator-will-o-the-wisp-airboat",
+   "name": "Airgator Will o' the Wisp Airboat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Emerald Springs, Condado de Kelly.",
+   "map": 2673
+  },
+  {
+   "id": "sp-albany-booty-bang-cavalcade",
+   "name": "Albany Booty Bang Cavalcade",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Southside, Condado de Vice-Dale.",
+   "map": 2623
+  },
+  {
+   "id": "albany-buccaneer-1965",
+   "name": "Albany Buccaneer (1965)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Albany. Ano do modelo: 1965."
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "name": "Albany Cavalcade XL",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Albany."
+  },
+  {
+   "id": "sp-albany-cotton-candy-devanity",
+   "name": "Albany Cotton Candy Devanity",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Waning Sands, Condado de Leonard.",
+   "map": 2557
+  },
+  {
+   "id": "albany-devanity-1959",
+   "name": "Albany Devanity (1959)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Albany. Ano do modelo: 1959."
+  },
+  {
+   "id": "sp-albany-driveshaft-devanity",
+   "name": "Albany Driveshaft Devanity",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Tallaloko, Condado de Lummox.",
+   "map": 466
+  },
+  {
+   "id": "albany-emperor-1985",
+   "name": "Albany Emperor (1985)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Albany. Ano do modelo: 1985."
+  },
+  {
+   "id": "albany-hermes-1950",
+   "name": "Albany Hermes (1950)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Albany. Ano do modelo: 1950."
+  },
+  {
+   "id": "albany-manana-1977",
+   "name": "Albany Manana (1977)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Albany. Ano do modelo: 1977."
+  },
+  {
+   "id": "sp-albany-narcos-cavalcade",
+   "name": "Albany Narcos Cavalcade",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Waxman Island, Condado de Vice-Dale.",
+   "map": 2542
+  },
+  {
+   "id": "albany-primo",
+   "name": "Albany Primo",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Albany."
+  },
+  {
+   "id": "sp-albany-sunrise-emperor",
+   "name": "Albany Sunrise Emperor",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Stockyard, Condado de Vice-Dale ou Decor District, Condado de Vice-Dale.",
+   "map": 2636
+  },
+  {
+   "id": "sp-albany-teniente-manana",
+   "name": "Albany Teniente Manana",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 446
+  },
+  {
+   "id": "albany-v-str",
+   "name": "Albany V-STR",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Albany."
+  },
+  {
+   "id": "sp-albany-verdant-buccaneer",
+   "name": "Albany Verdant Buccaneer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Millport, Condado de Lummox.",
+   "map": 404
+  },
+  {
+   "id": "aml-205",
+   "name": "AML 205",
+   "type": "Trem",
+   "icon": "train",
+   "text": "Marca: AML."
+  },
+  {
+   "id": "aml-c2",
+   "name": "AML C2",
+   "type": "Trem",
+   "icon": "train",
+   "text": "Marca: AML."
+  },
+  {
+   "id": "sp-annis-chameleon-elegy",
+   "name": "Annis Chameleon Elegy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Washington Beach, Condado de Vice-Dale.",
+   "map": 2550
+  },
+  {
+   "id": "annis-elegy-1990",
+   "name": "Annis Elegy (1990)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Annis. Ano do modelo: 1990."
+  },
+  {
+   "id": "annis-hellion-1995",
+   "name": "Annis Hellion (1995)",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Annis. Ano do modelo: 1995.",
+   "where": "Veículo raro. Há um neste ponto: A nordeste de Tallaloko, Condado de Lummox.",
+   "map": 406
+  },
+  {
+   "id": "ascot-paragon",
+   "name": "Ascot Paragon",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Ascot."
+  },
+  {
+   "id": "sp-ascot-queen-bee-paragon",
+   "name": "Ascot Queen Bee Paragon",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Waning Sands, Condado de Leonard.",
+   "map": 2558
+  },
+  {
+   "id": "b3000-excavator",
+   "name": "B3000 Excavator",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": ""
+  },
+  {
+   "id": "baggage-trailer",
+   "name": "Baggage Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "bale-trailer",
+   "name": "Bale Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "benefactor-dubsta",
+   "name": "Benefactor Dubsta",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Benefactor."
+  },
+  {
+   "id": "sp-benefactor-fatstaks-dubsta",
+   "name": "Benefactor Fatstaks Dubsta",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waxman Island, Condado de Vice-Dale.",
+   "map": 2544
+  },
+  {
+   "id": "sp-benefactor-gilded-dubsta",
+   "name": "Benefactor Gilded Dubsta",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waxman Island, Condado de Vice-Dale.",
+   "map": 2545
+  },
+  {
+   "id": "sp-benefactor-lagoon-schafter",
+   "name": "Benefactor Lagoon Schafter",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Washington Beach, Condado de Vice-Dale.",
+   "map": 2549
+  },
+  {
+   "id": "sp-benefactor-nightlight-schafer",
+   "name": "Benefactor Nightlight Schafer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Little Cuba, Condado de Vice-Dale.",
+   "map": 453
+  },
+  {
+   "id": "sp-benefactor-red-queen-dubsta",
+   "name": "Benefactor Red Queen Dubsta",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Decor District, Condado de Vice-Dale.",
+   "map": 2555
+  },
+  {
+   "id": "benefactor-schafter-s",
+   "name": "Benefactor Schafter S",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Benefactor."
+  },
+  {
+   "id": "benefactor-schafter-v12",
+   "name": "Benefactor Schafter V12",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Benefactor."
+  },
+  {
+   "id": "benefactor-schutzen",
+   "name": "Benefactor Schutzen",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Benefactor."
+  },
+  {
+   "id": "benefactor-spritz",
+   "name": "Benefactor Spritz",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Benefactor."
+  },
+  {
+   "id": "benefactor-xls",
+   "name": "Benefactor XLS",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Benefactor."
+  },
+  {
+   "id": "bf-bandito-1977",
+   "name": "BF Bandito (1977)",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: BF. Ano do modelo: 1977."
+  },
+  {
+   "id": "sp-bf-beer-buggy-bandito",
+   "name": "BF Beer Buggy Bandito",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Port Gellhorn, Condado de Kelly.",
+   "map": 2590
+  },
+  {
+   "id": "sp-bf-blood-moon-bandito",
+   "name": "BF Blood Moon Bandito",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Hamlet, Condado de Vice-Dale.",
+   "map": 438
+  },
+  {
+   "id": "bf-greta",
+   "name": "BF Greta",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: BF."
+  },
+  {
+   "id": "bf-injection-1973",
+   "name": "BF Injection (1973)",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: BF. Ano do modelo: 1973."
+  },
+  {
+   "id": "sp-bf-muckspreader-bandito",
+   "name": "BF Muckspreader Bandito",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 2620
+  },
+  {
+   "id": "sp-bf-sludge-wraith-injection",
+   "name": "BF Sludge Wraith Injection",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Ambrosia, Condado de Kelly.",
+   "map": 465
+  },
+  {
+   "id": "blade-500",
+   "name": "Blade 500",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Blade."
+  },
+  {
+   "id": "boat-trailer",
+   "name": "Boat Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "bombora",
+   "name": "Bombora",
+   "type": "Barco",
+   "icon": "boat",
+   "text": ""
+  },
+  {
+   "id": "bottcher-015a",
+   "name": "Bottcher 015A",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Bottcher."
+  },
+  {
+   "id": "bottcher-020",
+   "name": "Bottcher 020",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Bottcher."
+  },
+  {
+   "id": "bottcher-buzzard",
+   "name": "Bottcher Buzzard",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Bottcher."
+  },
+  {
+   "id": "sp-bottcher-meteor-duster",
+   "name": "Bottcher Meteor Duster",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de West Kalaga, Condado de Kelly.",
+   "map": 2585
+  },
+  {
+   "id": "box-trailer",
+   "name": "Box Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "sp-bravado-acid-youga",
+   "name": "Bravado Acid Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Capri, Condado de Kelly.",
+   "map": 2592
+  },
+  {
+   "id": "sp-bravado-allegiance-dorado",
+   "name": "Bravado Allegiance Dorado",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 2655
+  },
+  {
+   "id": "sp-bravado-alpha-bison",
+   "name": "Bravado Alpha Bison",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Tallaloko, Condado de Lummox.",
+   "map": 408
+  },
+  {
+   "id": "bravado-aphid",
+   "name": "Bravado Aphid",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "bravado-banshee",
+   "name": "Bravado Banshee",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Bravado. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "bravado-bison",
+   "name": "Bravado Bison",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "bravado-bison-1800",
+   "name": "Bravado Bison 1800",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "bravado-bison-3800",
+   "name": "Bravado Bison 3800",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "bravado-bison-900-1995",
+   "name": "Bravado Bison 900 (1995)",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Bravado. Ano do modelo: 1995."
+  },
+  {
+   "id": "bravado-bogan",
+   "name": "Bravado Bogan",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "bravado-buffalo-2007",
+   "name": "Bravado Buffalo (2007)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Bravado. Ano do modelo: 2007."
+  },
+  {
+   "id": "bravado-buffalo-2019",
+   "name": "Bravado Buffalo (2019)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Bravado. Ano do modelo: 2019."
+  },
+  {
+   "id": "sp-bravado-bullion-gauntlet",
+   "name": "Bravado Bullion Gauntlet",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Millport, Condado de Lummox.",
+   "map": 2573
+  },
+  {
+   "id": "sp-bravado-circles-of-hell-youga",
+   "name": "Bravado Circles of Hell Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Port Gellhorn, Condado de Kelly.",
+   "map": 411
+  },
+  {
+   "id": "sp-bravado-copperheads-gauntlet",
+   "name": "Bravado Copperheads Gauntlet",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 461
+  },
+  {
+   "id": "sp-bravado-devil-s-rope-gauntlet",
+   "name": "Bravado Devil's Rope Gauntlet",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 473
+  },
+  {
+   "id": "bravado-dorado",
+   "name": "Bravado Dorado",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "sp-bravado-driveshaft-banshee",
+   "name": "Bravado Driveshaft Banshee",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 2621
+  },
+  {
+   "id": "sp-bravado-driveshaft-gauntlet",
+   "name": "Bravado Driveshaft Gauntlet",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Grayson, Condado de Lummox.",
+   "map": 2581
+  },
+  {
+   "id": "sp-bravado-driveshaft-youga",
+   "name": "Bravado Driveshaft Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Millport, Condado de Lummox.",
+   "map": 2571
+  },
+  {
+   "id": "sp-bravado-elven-queen-youga",
+   "name": "Bravado Elven Queen Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Capri, Condado de Kelly.",
+   "map": 418
+  },
+  {
+   "id": "sp-bravado-gator-shack-bison",
+   "name": "Bravado Gator Shack Bison",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Grassrivers, Condado de Mariana.",
+   "map": 2604
+  },
+  {
+   "id": "bravado-gauntlet-custom-1969",
+   "name": "Bravado Gauntlet Custom (1969)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Bravado. Ano do modelo: 1969."
+  },
+  {
+   "id": "bravado-gauntlet-hellfire",
+   "name": "Bravado Gauntlet Hellfire",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "bravado-gresley-xt",
+   "name": "Bravado Gresley XT",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "sp-bravado-interdimensional-youga",
+   "name": "Bravado Interdimensional Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Grayson, Condado de Lummox.",
+   "map": 2584
+  },
+  {
+   "id": "sp-bravado-king-of-swing-youga",
+   "name": "Bravado King of Swing Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Watson Bay, Condado de Mariana.",
+   "map": 2610
+  },
+  {
+   "id": "bravado-sojourn",
+   "name": "Bravado Sojourn",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "bravado-swamp-blaster",
+   "name": "Bravado Swamp Blaster",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: Bravado."
+  },
+  {
+   "id": "sp-bravado-third-eye-youga",
+   "name": "Bravado Third Eye Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Grayson, Condado de Lummox.",
+   "map": 20
+  },
+  {
+   "id": "sp-bravado-tropic-dawn-youga",
+   "name": "Bravado Tropic Dawn Youga",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Key Lento, Condado de Mariana.",
+   "map": 443
+  },
+  {
+   "id": "bravado-youga-1974",
+   "name": "Bravado Youga (1974)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Bravado. Ano do modelo: 1974."
+  },
+  {
+   "id": "bravado-youga-xl-1979",
+   "name": "Bravado Youga XL (1979)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Bravado. Ano do modelo: 1979."
+  },
+  {
+   "id": "brute-boxville",
+   "name": "Brute Boxville",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Brute.",
+   "where": "Veículo raro. Há um neste ponto: A nordeste de Waning Sands, Condado de Leonard.",
+   "map": 401
+  },
+  {
+   "id": "sp-brute-cherry-popper-boxville",
+   "name": "Brute Cherry Popper Boxville",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Watson Bay, Condado de Mariana.",
+   "map": 433
+  },
+  {
+   "id": "brute-police-riot",
+   "name": "Brute Police Riot",
+   "type": "Emergência",
+   "icon": "emergency",
+   "text": "Marca: Brute."
+  },
+  {
+   "id": "brute-rental-bus",
+   "name": "Brute Rental Bus",
+   "type": "Transporte",
+   "icon": "bus",
+   "text": "Marca: Brute."
+  },
+  {
+   "id": "brute-ripley",
+   "name": "Brute Ripley",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": "Marca: Brute."
+  },
+  {
+   "id": "brute-taco-van",
+   "name": "Brute Taco Van",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": "Marca: Brute."
+  },
+  {
+   "id": "sp-buckingham-atlantic-volatus",
+   "name": "Buckingham Atlantic Volatus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "VCIA, Condado de Vice-Dale.",
+   "map": 2626
+  },
+  {
+   "id": "sp-buckingham-bourbon-windsor",
+   "name": "Buckingham Bourbon Windsor",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 456
+  },
+  {
+   "id": "sp-buckingham-cellerica-shamal",
+   "name": "Buckingham Cellerica Shamal",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Belville, Condado de Leonard.",
+   "map": 2661
+  },
+  {
+   "id": "sp-buckingham-diamond-jubilee",
+   "name": "Buckingham Diamond Jubilee",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Decor District, Condado de Vice-Dale ou a oeste de Capri, Condado de Mariana.",
+   "map": 2556
+  },
+  {
+   "id": "sp-buckingham-dragonfly-volatus",
+   "name": "Buckingham Dragonfly Volatus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Downtown, Condado de Vice-Dale.",
+   "map": 2627
+  },
+  {
+   "id": "sp-buckingham-gilf-windsor",
+   "name": "Buckingham Gilf Windsor",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Capri, Condado de Mariana.",
+   "map": 2594
+  },
+  {
+   "id": "sp-buckingham-gold-scarab-windsor",
+   "name": "Buckingham Gold Scarab Windsor",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waning Sands, Condado de Leonard.",
+   "map": 2559
+  },
+  {
+   "id": "buckingham-jubilee",
+   "name": "Buckingham Jubilee",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Buckingham."
+  },
+  {
+   "id": "buckingham-maverick",
+   "name": "Buckingham Maverick",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Buckingham."
+  },
+  {
+   "id": "sp-buckingham-princess-jubilee",
+   "name": "Buckingham Princess Jubilee",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Bayside, Condado de Vice-Dale.",
+   "map": 2645
+  },
+  {
+   "id": "buckingham-shamal",
+   "name": "Buckingham Shamal",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Buckingham."
+  },
+  {
+   "id": "buckingham-supervolito",
+   "name": "Buckingham SuperVolito",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Buckingham."
+  },
+  {
+   "id": "buckingham-swift",
+   "name": "Buckingham Swift",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Buckingham."
+  },
+  {
+   "id": "buckingham-valkyrie",
+   "name": "Buckingham Valkyrie",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Buckingham."
+  },
+  {
+   "id": "buckingham-volatus",
+   "name": "Buckingham Volatus",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Buckingham.",
+   "where": "Veículo raro. Há um neste ponto: A leste de Tallaloko, Condado de Lummox.",
+   "map": 405
+  },
+  {
+   "id": "buckingham-windsor-drop",
+   "name": "Buckingham Windsor Drop",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Buckingham."
+  },
+  {
+   "id": "calder",
+   "name": "Calder",
+   "type": "Barco",
+   "icon": "boat",
+   "text": ""
+  },
+  {
+   "id": "sp-calder-ambergris-torlan",
+   "name": "Calder Ambergris Torlan",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Waning Sands, Condado de Leonard.",
+   "map": 2564
+  },
+  {
+   "id": "calder-dibnah",
+   "name": "Calder Dibnah",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Calder."
+  },
+  {
+   "id": "sp-calder-dot-matrix-dibnah",
+   "name": "Calder Dot Matrix Dibnah",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Stockyard, Condado de Vice-Dale.",
+   "map": 2640
+  },
+  {
+   "id": "calder-marquis",
+   "name": "Calder Marquis",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Calder."
+  },
+  {
+   "id": "sp-calder-mosaic-dibnah",
+   "name": "Calder Mosaic Dibnah",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Condado de Vice-Dale.",
+   "map": 2647
+  },
+  {
+   "id": "sp-calder-ocean-pearl-cb69",
+   "name": "Calder Ocean Pearl CB69",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Tequesta, Condado de Vice-Dale.",
+   "map": 2649
+  },
+  {
+   "id": "calder-shasa",
+   "name": "Calder Shasa",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Calder."
+  },
+  {
+   "id": "calder-torlan",
+   "name": "Calder Torlan",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Calder."
+  },
+  {
+   "id": "calder-yakuruna",
+   "name": "Calder Yakuruna",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Calder."
+  },
+  {
+   "id": "sp-camus-black-moth-kamacho",
+   "name": "Camus Black Moth Kamacho",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Watson Bay, Condado de Mariana.",
+   "map": 431
+  },
+  {
+   "id": "canis-crawler-1982",
+   "name": "Canis Crawler (1982)",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Canis. Ano do modelo: 1982."
+  },
+  {
+   "id": "sp-canis-gunrunner-kamacho",
+   "name": "Canis Gunrunner Kamacho",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Balsero, Condado de Vice-Dale.",
+   "map": 475
+  },
+  {
+   "id": "canis-kamacho",
+   "name": "Canis Kamacho",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Canis."
+  },
+  {
+   "id": "canis-mesa",
+   "name": "Canis Mesa",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Canis."
+  },
+  {
+   "id": "sp-canis-nancy-s-crawler",
+   "name": "Canis Nancy's Crawler",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de West Kalaga, Condado de Lummox.",
+   "map": 7
+  },
+  {
+   "id": "car-trailer",
+   "name": "Car Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "cartright-biff",
+   "name": "Cartright Biff",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: Cartright."
+  },
+  {
+   "id": "cartright-hauler",
+   "name": "Cartright Hauler",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: Cartright."
+  },
+  {
+   "id": "clarion",
+   "name": "Clarion",
+   "type": "Barco",
+   "icon": "boat",
+   "text": ""
+  },
+  {
+   "id": "sp-classique-apocalypse-stallion",
+   "name": "Classique Apocalypse Stallion",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Tallaloko, Condado de Lummox.",
+   "map": 2574
+  },
+  {
+   "id": "sp-classique-emancipator-stallion",
+   "name": "Classique Emancipator Stallion",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Ambrosia, Condado de Kelly.",
+   "map": 463
+  },
+  {
+   "id": "sp-classique-rampant-stallion",
+   "name": "Classique Rampant Stallion",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Waning Sands, Condado de Leonard.",
+   "map": 2566
+  },
+  {
+   "id": "classique-stallion-1968",
+   "name": "Classique Stallion (1968)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Classique. Ano do modelo: 1968."
+  },
+  {
+   "id": "coil-raiden",
+   "name": "Coil Raiden",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Coil."
+  },
+  {
+   "id": "container-trailer",
+   "name": "Container Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "crest-kayak",
+   "name": "Crest Kayak",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Crest."
+  },
+  {
+   "id": "decker-crake",
+   "name": "Decker Crake",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Decker."
+  },
+  {
+   "id": "declasse-akane",
+   "name": "Declasse Akane",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Declasse."
+  },
+  {
+   "id": "declasse-ambulance",
+   "name": "Declasse Ambulance",
+   "type": "Emergência",
+   "icon": "emergency",
+   "text": "Marca: Declasse."
+  },
+  {
+   "id": "sp-declasse-applesauce-bobcat",
+   "name": "Declasse Applesauce Bobcat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Grayson, Condado de Kelly.",
+   "map": 2587
+  },
+  {
+   "id": "sp-declasse-battler-picador",
+   "name": "Declasse Battler Picador",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Capri, Condado de Kelly.",
+   "map": 2602
+  },
+  {
+   "id": "sp-declasse-beach-candy-bobcat",
+   "name": "Declasse Beach Candy Bobcat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Grassrivers, Condado de Mariana.",
+   "map": 427
+  },
+  {
+   "id": "sp-declasse-blue-silk-walton",
+   "name": "Declasse Blue Silk Walton",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de La Perle, Condado de Vice-Dale.",
+   "map": 2667
+  },
+  {
+   "id": "declasse-bobcat-500-1955",
+   "name": "Declasse Bobcat 500 (1955)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1955."
+  },
+  {
+   "id": "declasse-bobcat-xl-1984",
+   "name": "Declasse Bobcat XL (1984)",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Declasse. Ano do modelo: 1984."
+  },
+  {
+   "id": "sp-declasse-broken-oat-bobcat",
+   "name": "Declasse Broken Oat Bobcat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Millport, Condado de Leonard.",
+   "map": 2650
+  },
+  {
+   "id": "sp-declasse-bugstars-burrito",
+   "name": "Declasse Bugstars Burrito",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Capri, Condado de Mariana ou Decor District, Condado de Vice-Dale.",
+   "map": 423
+  },
+  {
+   "id": "declasse-burrito-1998",
+   "name": "Declasse Burrito (1998)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Declasse. Ano do modelo: 1998."
+  },
+  {
+   "id": "sp-declasse-caliente-picador",
+   "name": "Declasse Caliente Picador",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Watson Bay, Condado de Mariana.",
+   "map": 434
+  },
+  {
+   "id": "sp-declasse-cousin-carlo-s-akane",
+   "name": "Declasse Cousin Carlo's Akane",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Key Lento, Condado de Mariana.",
+   "map": 440
+  },
+  {
+   "id": "declasse-d7700",
+   "name": "Declasse D7700",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: Declasse."
+  },
+  {
+   "id": "sp-declasse-flamingo-bobcat",
+   "name": "Declasse Flamingo Bobcat",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Capri, Condado de Mariana.",
+   "map": 2679
+  },
+  {
+   "id": "sp-declasse-flower-powered-rancher",
+   "name": "Declasse Flower Powered Rancher",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Tallaloko, Condado de Lummox.",
+   "map": 467
+  },
+  {
+   "id": "sp-declasse-fruit-outlet-walton",
+   "name": "Declasse Fruit Outlet Walton",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Port Gellhorn, Condado de Kelly.",
+   "map": 415
+  },
+  {
+   "id": "sp-declasse-ghosts-exposed-parkland",
+   "name": "Declasse Ghosts Exposed Parkland",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Capri, Condado de Mariana.",
+   "map": 422
+  },
+  {
+   "id": "declasse-granger",
+   "name": "Declasse Granger",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Declasse."
+  },
+  {
+   "id": "declasse-granger-3600lx",
+   "name": "Declasse Granger 3600LX",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Declasse."
+  },
+  {
+   "id": "sp-declasse-gravekeeper-walton",
+   "name": "Declasse Gravekeeper Walton",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Grayson, Condado de Lummox.",
+   "map": 2582
+  },
+  {
+   "id": "declasse-impaler-1980",
+   "name": "Declasse Impaler (1980)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1980."
+  },
+  {
+   "id": "declasse-impaler-2020",
+   "name": "Declasse Impaler (2020)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 2020."
+  },
+  {
+   "id": "declasse-impaler-sz-1995",
+   "name": "Declasse Impaler SZ (1995)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1995."
+  },
+  {
+   "id": "declasse-mamba-gt-1964",
+   "name": "Declasse Mamba GT (1964)",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Declasse. Ano do modelo: 1964."
+  },
+  {
+   "id": "sp-declasse-martha-s-vamos",
+   "name": "Declasse Martha's Vamos",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Bonanza, Condado de Lummox.",
+   "map": 3
+  },
+  {
+   "id": "sp-declasse-mountain-yosemite",
+   "name": "Declasse Mountain Yosemite",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Watson Bay, Condado de Mariana.",
+   "map": 432
+  },
+  {
+   "id": "declasse-parkland-1971",
+   "name": "Declasse Parkland (1971)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1971."
+  },
+  {
+   "id": "declasse-picador-1972",
+   "name": "Declasse Picador (1972)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1972."
+  },
+  {
+   "id": "sp-declasse-pink-gin-tulip",
+   "name": "Declasse Pink Gin Tulip",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "La Perle, Condado de Vice-Dale.",
+   "map": 454
+  },
+  {
+   "id": "declasse-rancher-1986",
+   "name": "Declasse Rancher (1986)",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Declasse. Ano do modelo: 1986."
+  },
+  {
+   "id": "sp-declasse-red-apple-orchard-rancher",
+   "name": "Declasse Red Apple Orchard Rancher",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Grayson, Condado de Kelly.",
+   "map": 31
+  },
+  {
+   "id": "sp-declasse-seaform-picador",
+   "name": "Declasse Seaform Picador",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Washington Beach, Condado de Vice-Dale.",
+   "map": 2551
+  },
+  {
+   "id": "sp-declasse-truther-burrito",
+   "name": "Declasse Truther Burrito",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Millport, Condado de Lummox.",
+   "map": 402
+  },
+  {
+   "id": "declasse-tulip-1972",
+   "name": "Declasse Tulip (1972)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1972."
+  },
+  {
+   "id": "declasse-tulip-m-100-1978",
+   "name": "Declasse Tulip M-100 (1978)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1978."
+  },
+  {
+   "id": "sp-declasse-twinstripe-vigero",
+   "name": "Declasse Twinstripe Vigero",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Key Lento, Condado de Mariana.",
+   "map": 2612
+  },
+  {
+   "id": "declasse-vamos-1974",
+   "name": "Declasse Vamos (1974)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1974."
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "name": "Declasse Vigero ZX Convertible",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Declasse."
+  },
+  {
+   "id": "declasse-walton-1981",
+   "name": "Declasse Walton (1981)",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Declasse. Ano do modelo: 1981."
+  },
+  {
+   "id": "declasse-yosemite-1967",
+   "name": "Declasse Yosemite (1967)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Declasse. Ano do modelo: 1967."
+  },
+  {
+   "id": "declasse-yosemite-1500",
+   "name": "Declasse Yosemite 1500",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Declasse."
+  },
+  {
+   "id": "del-perro-erode",
+   "name": "Del Perro Erode",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Del Perro."
+  },
+  {
+   "id": "sp-del-perro-midsummer-erode",
+   "name": "Del Perro Midsummer Erode",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Bonanza, Condado de Lummox.",
+   "map": 5
+  },
+  {
+   "id": "del-perro-scorcher",
+   "name": "Del Perro Scorcher",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Del Perro.",
+   "where": "Veículo raro. Há um neste ponto: A nordeste de Tallaloko, Condado de Lummox.",
+   "map": 407
+  },
+  {
+   "id": "deviant-1972",
+   "name": "Deviant (1972)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Ano do modelo: 1972."
+  },
+  {
+   "id": "dingus-como",
+   "name": "Dingus Como",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Dingus."
+  },
+  {
+   "id": "dingus-garda",
+   "name": "Dingus Garda",
+   "type": "Emergência",
+   "icon": "emergency",
+   "text": "Marca: Dingus."
+  },
+  {
+   "id": "dingus-nepa",
+   "name": "Dingus Nepa",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Dingus."
+  },
+  {
+   "id": "dinka-blista-1985",
+   "name": "Dinka Blista (1985)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Dinka. Ano do modelo: 1985."
+  },
+  {
+   "id": "dinka-chavos-xs",
+   "name": "Dinka Chavos XS",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Dinka."
+  },
+  {
+   "id": "dinka-double-t",
+   "name": "Dinka Double-T",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Dinka."
+  },
+  {
+   "id": "dinka-enduro-1972",
+   "name": "Dinka Enduro (1972)",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Dinka. Ano do modelo: 1972."
+  },
+  {
+   "id": "sp-dinka-flipside-enduro",
+   "name": "Dinka Flipside Enduro",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "West Kalaga, Condado de Lummox.",
+   "map": 2676
+  },
+  {
+   "id": "dinka-sugoi",
+   "name": "Dinka Sugoi",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Dinka."
+  },
+  {
+   "id": "dinka-verus",
+   "name": "Dinka Verus",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Dinka.",
+   "where": "Veículo raro. Há um neste ponto: A sudeste de Grayson, Condado de Lummox.",
+   "map": 410
+  },
+  {
+   "id": "dump",
+   "name": "Dump",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": ""
+  },
+  {
+   "id": "dundreary-arcturus-1993",
+   "name": "Dundreary Arcturus (1993)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Dundreary. Ano do modelo: 1993."
+  },
+  {
+   "id": "sp-dundreary-cherry-bomb-chino",
+   "name": "Dundreary Cherry Bomb Chino",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Little Cuba, Condado de Vice-Dale.",
+   "map": 452
+  },
+  {
+   "id": "dundreary-chino-1965",
+   "name": "Dundreary Chino (1965)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Dundreary. Ano do modelo: 1965."
+  },
+  {
+   "id": "dundreary-landstalker-xl",
+   "name": "Dundreary Landstalker XL",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Dundreary."
+  },
+  {
+   "id": "emperor-sultan",
+   "name": "Emperor Sultan",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Emperor."
+  },
+  {
+   "id": "emperor-vectre",
+   "name": "Emperor Vectre",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Emperor."
+  },
+  {
+   "id": "endurex-aerobike",
+   "name": "Endurex Aerobike",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Endurex."
+  },
+  {
+   "id": "fathom-fr36",
+   "name": "Fathom FR36",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Fathom."
+  },
+  {
+   "id": "sp-felipe-s-impaler",
+   "name": "Felipe's Impaler",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Carro do Felipe.",
+   "where": "Prêmio por poupar o Felipe na missão opcional \"Bad Driver!\". Dá para perder."
+  },
+  {
+   "id": "food-trailer",
+   "name": "Food Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "freight-car",
+   "name": "Freight Car",
+   "type": "Trem",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "freight-train",
+   "name": "Freight Train",
+   "type": "Trem",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "fuel-trailer",
+   "name": "Fuel Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "gallivanter-baller",
+   "name": "Gallivanter Baller",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Gallivanter."
+  },
+  {
+   "id": "gallivanter-baller-st-d",
+   "name": "Gallivanter Baller ST-D",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Gallivanter."
+  },
+  {
+   "id": "sp-gallivanter-big-shot-baller-std",
+   "name": "Gallivanter Big Shot Baller-STD",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Washington Beach, Condado de Vice-Dale.",
+   "map": 2553
+  },
+  {
+   "id": "sp-gallivanter-pink-sunset-baller",
+   "name": "Gallivanter Pink Sunset Baller",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Belville, Condado de Leonard.",
+   "map": 2663
+  },
+  {
+   "id": "generator-trailer",
+   "name": "Generator Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "gooseneck-trailer",
+   "name": "Gooseneck Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "grain-trailer",
+   "name": "Grain Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "sp-granforma-tsunami-zorrusso",
+   "name": "Granforma Tsunami Zorrusso",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Southside, Condado de Vice-Dale.",
+   "map": 448
+  },
+  {
+   "id": "granforma-zorrusso",
+   "name": "Granforma Zorrusso",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Granforma."
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "name": "Grotti Carbonizzare",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Grotti."
+  },
+  {
+   "id": "grotti-cheetah-1995",
+   "name": "Grotti Cheetah (1995)",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Grotti. Ano do modelo: 1995."
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "name": "Grotti Itali RSX",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Grotti."
+  },
+  {
+   "id": "sp-grotti-status-rsx",
+   "name": "Grotti Status RSX",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Port Gellhorn, Condado de Kelly.",
+   "map": 2675
+  },
+  {
+   "id": "hauners-apc",
+   "name": "Hauners APC",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Hauners."
+  },
+  {
+   "id": "hauners-brigade",
+   "name": "Hauners Brigade",
+   "type": "Emergência",
+   "icon": "emergency",
+   "text": "Marca: Hauners."
+  },
+  {
+   "id": "hauners-cargobob",
+   "name": "Hauners Cargobob",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Hauners."
+  },
+  {
+   "id": "hauners-p-996-lazer",
+   "name": "Hauners P-996 Lazer",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Hauners. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "hauners-rhino-tank",
+   "name": "Hauners Rhino Tank",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Hauners. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "hauners-ridgway",
+   "name": "Hauners Ridgway",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Hauners.",
+   "where": "Veículo raro. Há um neste ponto: Grassrivers, Condado de Mariana.",
+   "map": 426
+  },
+  {
+   "id": "hulls-flatdeck",
+   "name": "Hulls Flatdeck",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Hulls."
+  },
+  {
+   "id": "hulls-pontoon",
+   "name": "Hulls Pontoon",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Hulls."
+  },
+  {
+   "id": "hulls-sea-enchantress",
+   "name": "Hulls Sea Enchantress",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Hulls."
+  },
+  {
+   "id": "hulls-seacab",
+   "name": "Hulls Seacab",
+   "type": "Transporte",
+   "icon": "bus",
+   "text": "Marca: Hulls."
+  },
+  {
+   "id": "hvy-airtug",
+   "name": "HVY Airtug",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": "Marca: HVY."
+  },
+  {
+   "id": "hvy-bulldozer",
+   "name": "HVY Bulldozer",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Marca: HVY. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "hvy-wastelander",
+   "name": "HVY Wastelander",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: HVY."
+  },
+  {
+   "id": "immortal-bmx",
+   "name": "Immortal BMX",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Immortal."
+  },
+  {
+   "id": "sp-imponte-bloodbath-phoenix",
+   "name": "Imponte Bloodbath Phoenix",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Peacock Bay, Condado de Vice-Dale.",
+   "map": 450
+  },
+  {
+   "id": "imponte-phoenix-1977",
+   "name": "Imponte Phoenix (1977)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Imponte. Ano do modelo: 1977."
+  },
+  {
+   "id": "imponte-ruiner-1982",
+   "name": "Imponte Ruiner (1982)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Imponte. Ano do modelo: 1982."
+  },
+  {
+   "id": "sp-imponte-soaring-phoenix",
+   "name": "Imponte Soaring Phoenix",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Watson Bay, Condado de Mariana.",
+   "map": 2605
+  },
+  {
+   "id": "sp-imponte-turbo-ruiner",
+   "name": "Imponte Turbo Ruiner",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Key Lento, Condado de Mariana.",
+   "map": 2616
+  },
+  {
+   "id": "inflatable-flamingo",
+   "name": "Inflatable Flamingo",
+   "type": "Outros",
+   "icon": "other",
+   "text": "Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "inflatable-tow-ring",
+   "name": "Inflatable Tow Ring",
+   "type": "Outros",
+   "icon": "other",
+   "text": ""
+  },
+  {
+   "id": "interstate-ambulance",
+   "name": "Interstate Ambulance",
+   "type": "Emergência",
+   "icon": "emergency",
+   "text": "Marca: Interstate. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "interstate-benson-1997",
+   "name": "Interstate Benson (1997)",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: Interstate. Ano do modelo: 1997."
+  },
+  {
+   "id": "interstate-stockade-1999",
+   "name": "Interstate Stockade (1999)",
+   "type": "Emergência",
+   "icon": "emergency",
+   "text": "Marca: Interstate. Ano do modelo: 1999."
+  },
+  {
+   "id": "interstate-yankee-1980",
+   "name": "Interstate Yankee (1980)",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": "Marca: Interstate. Ano do modelo: 1980."
+  },
+  {
+   "id": "invetero-coquette",
+   "name": "Invetero Coquette",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Invetero."
+  },
+  {
+   "id": "invetero-coquette-1964",
+   "name": "Invetero Coquette (1964)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Invetero. Ano do modelo: 1964."
+  },
+  {
+   "id": "invetero-coquette-d10",
+   "name": "Invetero Coquette D10",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Invetero."
+  },
+  {
+   "id": "sp-invetero-dubliette-coquette",
+   "name": "Invetero Dubliette Coquette",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "La Perle, Condado de Vice-Dale.",
+   "map": 2665
+  },
+  {
+   "id": "sp-invetero-enforcer-coquette",
+   "name": "Invetero Enforcer Coquette",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Capri, Condado de Mariana.",
+   "map": 421
+  },
+  {
+   "id": "sp-invetero-spiderweb-coquette",
+   "name": "Invetero Spiderweb Coquette",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Key Lento, Condado de Mariana.",
+   "map": 2618
+  },
+  {
+   "id": "sp-invetero-vice-vinyl-coquette",
+   "name": "Invetero Vice Vinyl Coquette",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Waxman Island, Condado de Vice-Dale.",
+   "map": 2643
+  },
+  {
+   "id": "jack-sheepe-fieldmaster-1999",
+   "name": "Jack Sheepe Fieldmaster (1999)",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Marca: Jack Sheepe. Ano do modelo: 1999."
+  },
+  {
+   "id": "sp-jobuilt-1776-phantom",
+   "name": "Jobuilt 1776 Phantom",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Ambrosia, Condado de Kelly.",
+   "map": 2657
+  },
+  {
+   "id": "jobuilt-mb2-10",
+   "name": "JoBuilt MB2-10",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: JoBuilt."
+  },
+  {
+   "id": "jobuilt-phantom-custom-1981",
+   "name": "JoBuilt Phantom Custom (1981)",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: JoBuilt. Ano do modelo: 1981."
+  },
+  {
+   "id": "jobuilt-rubble",
+   "name": "JoBuilt Rubble",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: JoBuilt."
+  },
+  {
+   "id": "karin-allander",
+   "name": "Karin Allander",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Karin."
+  },
+  {
+   "id": "karin-asterope-gz",
+   "name": "Karin Asterope GZ",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Karin."
+  },
+  {
+   "id": "sp-karin-busted-cheater-rebel",
+   "name": "Karin Busted Cheater Rebel",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Port Gellhorn, Condado de Kelly.",
+   "map": 414
+  },
+  {
+   "id": "karin-contender",
+   "name": "Karin Contender",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Karin."
+  },
+  {
+   "id": "karin-feroci-1998",
+   "name": "Karin Feroci (1998)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Karin. Ano do modelo: 1998."
+  },
+  {
+   "id": "karin-futo-1985",
+   "name": "Karin Futo (1985)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Karin. Ano do modelo: 1985."
+  },
+  {
+   "id": "karin-intruder",
+   "name": "Karin Intruder",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Karin."
+  },
+  {
+   "id": "karin-rebel-1984",
+   "name": "Karin Rebel (1984)",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Karin. Ano do modelo: 1984."
+  },
+  {
+   "id": "sp-karin-trash-rebel",
+   "name": "Karin Trash Rebel",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 2656
+  },
+  {
+   "id": "karin-vivanite",
+   "name": "Karin Vivanite",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Karin."
+  },
+  {
+   "id": "kit-car",
+   "name": "Kit Car",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": ""
+  },
+  {
+   "id": "lapwing-300-h",
+   "name": "Lapwing 300-H",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Lapwing."
+  },
+  {
+   "id": "sp-lapwing-blazing-mallard",
+   "name": "Lapwing Blazing Mallard",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Grassrivers, Condado de Mariana.",
+   "map": 2678
+  },
+  {
+   "id": "sp-lapwing-booty-bang-nimbus",
+   "name": "Lapwing Booty Bang Nimbus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de VCIA, Condado de Vice-Dale.",
+   "map": 2628
+  },
+  {
+   "id": "lapwing-mallard",
+   "name": "Lapwing Mallard",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Lapwing. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "lapwing-mammatus",
+   "name": "Lapwing Mammatus",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Lapwing."
+  },
+  {
+   "id": "lapwing-nimbus",
+   "name": "Lapwing Nimbus",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Lapwing."
+  },
+  {
+   "id": "sp-lapwing-pussycat-mammatus",
+   "name": "Lapwing Pussycat Mammatus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Hamlet, Condado de Mariana.",
+   "map": 2619
+  },
+  {
+   "id": "sp-lapwing-silver-bullet-mallard",
+   "name": "Lapwing Silver Bullet Mallard",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Port Gellhorn, Condado de Kelly.",
+   "map": 2588
+  },
+  {
+   "id": "sp-lapwing-stolen-valor-300-h",
+   "name": "Lapwing Stolen Valor 300-H",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Grassrivers, Condado de Mariana.",
+   "map": 428
+  },
+  {
+   "id": "lapwing-streamer-216-c",
+   "name": "Lapwing Streamer 216-C",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Lapwing."
+  },
+  {
+   "id": "lcc-avarus",
+   "name": "LCC Avarus",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: LCC."
+  },
+  {
+   "id": "sp-lcc-final-chapter-avarus",
+   "name": "LCC Final Chapter Avarus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 2654
+  },
+  {
+   "id": "sp-lcc-hellraiser-avarus",
+   "name": "LCC Hellraiser Avarus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Millport, Condado de Lummox.",
+   "map": 2572
+  },
+  {
+   "id": "sp-lcc-midnight-sun-avarus",
+   "name": "LCC Midnight Sun Avarus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 445
+  },
+  {
+   "id": "sp-lcc-monarch-avarus",
+   "name": "LCC Monarch Avarus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Ambrosia, Condado de Leonard.",
+   "map": 460
+  },
+  {
+   "id": "lifta",
+   "name": "Lifta",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": ""
+  },
+  {
+   "id": "livestock-trailer",
+   "name": "Livestock Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "sp-lure-predator-cold-case-l35p",
+   "name": "Lure Predator Cold Case L35P",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Watson Bay, Condado de Mariana.",
+   "map": 2611
+  },
+  {
+   "id": "lure-predator-l20s",
+   "name": "Lure Predator L20S",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Lure."
+  },
+  {
+   "id": "lure-predator-l35p",
+   "name": "Lure Predator L35P",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Lure."
+  },
+  {
+   "id": "sp-lure-predator-rainbow-ripple-l20s",
+   "name": "Lure Predator Rainbow Ripple L20S",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Key Lento, Condado de Mariana.",
+   "map": 439
+  },
+  {
+   "id": "sp-maibatsu-blue-drake-penumbra",
+   "name": "Maibatsu Blue Drake Penumbra",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 2651
+  },
+  {
+   "id": "maibatsu-boomazoom",
+   "name": "Maibatsu Boomazoom",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Maibatsu. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "maibatsu-caddy",
+   "name": "Maibatsu Caddy",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": "Marca: Maibatsu."
+  },
+  {
+   "id": "maibatsu-caddy-1982",
+   "name": "Maibatsu Caddy (1982)",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": "Marca: Maibatsu. Ano do modelo: 1982."
+  },
+  {
+   "id": "sp-maibatsu-camo-caddy",
+   "name": "Maibatsu Camo Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Emerald Springs, Condado de Kelly.",
+   "map": 2669
+  },
+  {
+   "id": "sp-maibatsu-celebration-caddy",
+   "name": "Maibatsu Celebration Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Millport, Condado de Leonard.",
+   "map": 2570
+  },
+  {
+   "id": "sp-maibatsu-donk-boomazoom",
+   "name": "Maibatsu Donk Boomazoom",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waning Sands, Condado de Leonard.",
+   "map": 2561
+  },
+  {
+   "id": "sp-maibatsu-donk-caddy",
+   "name": "Maibatsu Donk Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waning Sands, Condado de Leonard.",
+   "map": 2562
+  },
+  {
+   "id": "sp-maibatsu-glamor-caddy",
+   "name": "Maibatsu Glamor Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Waning Sands, Condado de Leonard.",
+   "map": 2567
+  },
+  {
+   "id": "sp-maibatsu-independence-boomazoom",
+   "name": "Maibatsu Independence Boomazoom",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 2658
+  },
+  {
+   "id": "maibatsu-iota",
+   "name": "Maibatsu Iota",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: Maibatsu."
+  },
+  {
+   "id": "sp-maibatsu-jackals-sanchez",
+   "name": "Maibatsu Jackals Sanchez",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Waning Sands, Condado de Leonard.",
+   "map": 2568
+  },
+  {
+   "id": "sp-maibatsu-lowrider-boomazoom",
+   "name": "Maibatsu Lowrider Boomazoom",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waning Sands, Condado de Leonard.",
+   "map": 2563
+  },
+  {
+   "id": "sp-maibatsu-lowrider-caddy",
+   "name": "Maibatsu Lowrider Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waning Sands, Condado de Leonard.",
+   "map": 2560
+  },
+  {
+   "id": "maibatsu-manchez",
+   "name": "Maibatsu Manchez",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Maibatsu."
+  },
+  {
+   "id": "maibatsu-mule",
+   "name": "Maibatsu Mule",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: Maibatsu."
+  },
+  {
+   "id": "sp-maibatsu-myway-s-manchez",
+   "name": "Maibatsu Myway's Manchez",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "West Kalaga, Condado de Lummox.",
+   "map": 8
+  },
+  {
+   "id": "sp-maibatsu-nugget-boomazoom",
+   "name": "Maibatsu Nugget Boomazoom",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Bayside, Condado de Vice-Dale.",
+   "map": 2646
+  },
+  {
+   "id": "sp-maibatsu-pacific-manchez",
+   "name": "Maibatsu Pacific Manchez",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Condado de Kelly.",
+   "map": 2674
+  },
+  {
+   "id": "sp-maibatsu-party-girl-penumbra",
+   "name": "Maibatsu Party Girl Penumbra",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Capri, Condado de Mariana.",
+   "map": 2599
+  },
+  {
+   "id": "maibatsu-penumbra",
+   "name": "Maibatsu Penumbra",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Maibatsu."
+  },
+  {
+   "id": "maibatsu-penumbra-ff-1997",
+   "name": "Maibatsu Penumbra FF (1997)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Maibatsu. Ano do modelo: 1997."
+  },
+  {
+   "id": "sp-maibatsu-pharaoh-sanchez",
+   "name": "Maibatsu Pharaoh Sanchez",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Port Gellhorn, Condado de Kelly.",
+   "map": 2589
+  },
+  {
+   "id": "sp-maibatsu-pink-champagne-caddy",
+   "name": "Maibatsu Pink Champagne Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Waning Sands, Condado de Leonard.",
+   "map": 2565
+  },
+  {
+   "id": "sp-maibatsu-punk-putter-caddy",
+   "name": "Maibatsu Punk Putter Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Millport, Condado de Leonard.",
+   "map": 2569
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "name": "Maibatsu Sanchez",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Maibatsu. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "sp-maibatsu-spec-ops-boomazoom",
+   "name": "Maibatsu Spec Ops Boomazoom",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Grayson, Condado de Kelly.",
+   "map": 2586
+  },
+  {
+   "id": "sp-maibatsu-speedy-boomazoom",
+   "name": "Maibatsu Speedy Boomazoom",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Little Cuba, Condado de Vice-Dale.",
+   "map": 451
+  },
+  {
+   "id": "sp-maibatsu-sunset-sanchez",
+   "name": "Maibatsu Sunset Sanchez",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Grayson, Condado de Lummox.",
+   "map": 2580
+  },
+  {
+   "id": "sp-maibatsu-swampy-sal-s-caddy",
+   "name": "Maibatsu Swampy Sal's Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Balsero, Condado de Kelly.",
+   "map": 2670
+  },
+  {
+   "id": "sp-maibatsu-sweet-land-candy",
+   "name": "Maibatsu Sweet Land Candy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Ambrosia, Condado de Kelly.",
+   "map": 2659
+  },
+  {
+   "id": "sp-maibatsu-tactical-caddy",
+   "name": "Maibatsu Tactical Caddy",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "West Kalaga, Condado de Lummox.",
+   "map": 2579
+  },
+  {
+   "id": "sp-maibatsu-tropical-manchez",
+   "name": "Maibatsu Tropical Manchez",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Southside, Condado de Vice-Dale.",
+   "map": 449
+  },
+  {
+   "id": "mammoth-dodo",
+   "name": "Mammoth Dodo",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Mammoth."
+  },
+  {
+   "id": "mammoth-patriot-1992",
+   "name": "Mammoth Patriot (1992)",
+   "type": "Militar",
+   "icon": "military",
+   "text": "Marca: Mammoth. Ano do modelo: 1992."
+  },
+  {
+   "id": "mer-can-blast",
+   "name": "Mer-Can Blast",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: Mer-Can.",
+   "where": "Veículo raro. Há um neste ponto: A leste de Capri, Condado de Mariana.",
+   "map": 424
+  },
+  {
+   "id": "mer-can-outlaw",
+   "name": "Mer-Can Outlaw",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: Mer-Can."
+  },
+  {
+   "id": "meteor-duster",
+   "name": "Meteor Duster",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Meteor."
+  },
+  {
+   "id": "metrotrain",
+   "name": "Metrotrain",
+   "type": "Trem",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "motorcycle-trailer",
+   "name": "Motorcycle Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "mtl-cr5013",
+   "name": "MTL CR5013",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Marca: MTL."
+  },
+  {
+   "id": "mtl-packer",
+   "name": "MTL Packer",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: MTL."
+  },
+  {
+   "id": "mtl-pumper",
+   "name": "MTL Pumper",
+   "type": "Emergência",
+   "icon": "emergency",
+   "text": "Marca: MTL. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "sp-nagasaki-azalea-street-blazer",
+   "name": "Nagasaki Azalea Street Blazer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Watson Bay, Condado de Mariana.",
+   "map": 2608
+  },
+  {
+   "id": "sp-nagasaki-bogskimmer-sea-sparrow",
+   "name": "Nagasaki Bogskimmer Sea Sparrow",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Condado de Kelly.",
+   "map": 2668
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "name": "Nagasaki Carbon RS",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Nagasaki. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "sp-nagasaki-hung-carbos-rs",
+   "name": "Nagasaki Hung Carbos RS",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Ambrosia, Condado de Leonard.",
+   "map": 459
+  },
+  {
+   "id": "nagasaki-nimbe",
+   "name": "Nagasaki Nimbe",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Nagasaki."
+  },
+  {
+   "id": "sp-nagasaki-rudolph-tao",
+   "name": "Nagasaki Rudolph Tao",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Key Lento, Condado de Mariana.",
+   "map": 442
+  },
+  {
+   "id": "nagasaki-sea-sparrow",
+   "name": "Nagasaki Sea Sparrow",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Nagasaki. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "nagasaki-sfb-1000",
+   "name": "Nagasaki SFB 1000",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Nagasaki.",
+   "where": "Presente do Dre'Quan, em La Perle, depois da missão \"Disparos fotográficos\". Dá para perder.",
+   "missions": [
+    "photo-shoot"
+   ]
+  },
+  {
+   "id": "nagasaki-street-blazer",
+   "name": "Nagasaki Street Blazer",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Nagasaki."
+  },
+  {
+   "id": "nagasaki-tao",
+   "name": "Nagasaki Tao",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Nagasaki."
+  },
+  {
+   "id": "sp-nagasaki-tormentor-street-blazer",
+   "name": "Nagasaki Tormentor Street Blazer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Bonanza, Condado de Lummox.",
+   "map": 2578
+  },
+  {
+   "id": "obey-8f-drafter",
+   "name": "Obey 8F Drafter",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Obey."
+  },
+  {
+   "id": "obey-animus",
+   "name": "Obey Animus",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Obey."
+  },
+  {
+   "id": "obey-tailgater-s",
+   "name": "Obey Tailgater S",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Obey."
+  },
+  {
+   "id": "sp-ocelot-bloodless-jugular",
+   "name": "Ocelot Bloodless Jugular",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Belville, Condado de Leonard.",
+   "map": 457
+  },
+  {
+   "id": "ocelot-jugular",
+   "name": "Ocelot Jugular",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Ocelot."
+  },
+  {
+   "id": "sp-osprey-driveshaft-journey",
+   "name": "Osprey Driveshaft Journey",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Watson Bay, Condado de Mariana.",
+   "map": 2607
+  },
+  {
+   "id": "sp-osprey-erotic-journey",
+   "name": "Osprey Erotic Journey",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Watson Bay, Condado de Mariana.",
+   "map": 2609
+  },
+  {
+   "id": "osprey-journey-1978",
+   "name": "Osprey Journey (1978)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Osprey. Ano do modelo: 1978."
+  },
+  {
+   "id": "sp-pegassi-charred-toros",
+   "name": "Pegassi Charred Toros",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 455
+  },
+  {
+   "id": "sp-pegassi-dante-s-vitello",
+   "name": "Pegassi Dante's Vitello",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waxman Island, Condado de Vice-Dale.",
+   "map": 2543
+  },
+  {
+   "id": "sp-pegassi-gold-rope-infernus",
+   "name": "Pegassi Gold Rope Infernus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 462
+  },
+  {
+   "id": "sp-pegassi-gold-rush-tempesta",
+   "name": "Pegassi Gold Rush Tempesta",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Ocean Beach, Condado de Vice-Dale ou a norte de Washington Beach, Condado de Vice-Dale.",
+   "map": 2548
+  },
+  {
+   "id": "pegassi-infernus-1996",
+   "name": "Pegassi Infernus (1996)",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Pegassi. Ano do modelo: 1996."
+  },
+  {
+   "id": "sp-pegassi-lipgloss-vitello",
+   "name": "Pegassi Lipgloss Vitello",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Crosstown, Condado de Vice-Dale.",
+   "map": 2632
+  },
+  {
+   "id": "sp-pegassi-lustrous-toros",
+   "name": "Pegassi Lustrous Toros",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Washington Beach, Condado de Vice-Dale.",
+   "map": 2644
+  },
+  {
+   "id": "sp-pegassi-mojito-tempesta",
+   "name": "Pegassi Mojito Tempesta",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Tequesta, Condado de Vice-Dale.",
+   "map": 2648
+  },
+  {
+   "id": "sp-pegassi-splattered-vitello",
+   "name": "Pegassi Splattered Vitello",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Capri, Condado de Mariana.",
+   "map": 2595
+  },
+  {
+   "id": "pegassi-tempesta",
+   "name": "Pegassi Tempesta",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Pegassi."
+  },
+  {
+   "id": "pegassi-toros",
+   "name": "Pegassi Toros",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Pegassi."
+  },
+  {
+   "id": "sp-pegassi-valiant-tempesta",
+   "name": "Pegassi Valiant Tempesta",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Washington Beach, Condado de Vice-Dale.",
+   "map": 398
+  },
+  {
+   "id": "pegassi-vitello",
+   "name": "Pegassi Vitello",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Pegassi."
+  },
+  {
+   "id": "pfister-astron",
+   "name": "Pfister Astron",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Pfister."
+  },
+  {
+   "id": "sp-pfister-bubblegum-growler",
+   "name": "Pfister Bubblegum Growler",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Bayside, Condado de Vice-Dale.",
+   "map": 2642
+  },
+  {
+   "id": "sp-pfister-buttermilk-comet-retro",
+   "name": "Pfister Buttermilk Comet Retro",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Capri, Condado de Mariana.",
+   "map": 2596
+  },
+  {
+   "id": "sp-pfister-class-act-comet",
+   "name": "Pfister Class Act Comet",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waxman Island, Condado de Vice-Dale.",
+   "map": 470
+  },
+  {
+   "id": "pfister-comet-1988",
+   "name": "Pfister Comet (1988)",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Pfister. Ano do modelo: 1988."
+  },
+  {
+   "id": "pfister-comet-s2",
+   "name": "Pfister Comet S2",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Pfister."
+  },
+  {
+   "id": "pfister-growler",
+   "name": "Pfister Growler",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Pfister."
+  },
+  {
+   "id": "sp-pfister-hornet-growler",
+   "name": "Pfister Hornet Growler",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Ocean Beach, Condado de Vice-Dale.",
+   "map": 2547
+  },
+  {
+   "id": "pfister-neon",
+   "name": "Pfister Neon",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Pfister."
+  },
+  {
+   "id": "sp-pfister-pink-licorice-astron",
+   "name": "Pfister Pink Licorice Astron",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Bayside, Condado de Vice-Dale.",
+   "map": 2641
+  },
+  {
+   "id": "sp-pfister-vanessa-s-growler",
+   "name": "Pfister Vanessa's Growler",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Na garagem Del Rio Boulevard, em La Perle. O código do portão é 92665.",
+   "map": 2666
+  },
+  {
+   "id": "sp-piccia-big-cat-furia",
+   "name": "Piccia Big Cat Furia",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Waxman Island, Condado de Vice-Dale.",
+   "map": 2546
+  },
+  {
+   "id": "piccia-furia",
+   "name": "Piccia Furia",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Piccia."
+  },
+  {
+   "id": "principe-alvino-v1",
+   "name": "Principe Alvino V1",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Principe."
+  },
+  {
+   "id": "sp-principe-emilio-s-lectro",
+   "name": "Principe Emilio's Lectro",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Rockridge, Condado de Vice-Dale.",
+   "map": 2631
+  },
+  {
+   "id": "principe-esskey",
+   "name": "Principe Esskey",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Principe."
+  },
+  {
+   "id": "principe-lectro",
+   "name": "Principe Lectro",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Principe."
+  },
+  {
+   "id": "sp-principe-thicc-esskey",
+   "name": "Principe Thicc Esskey",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A oeste de Peacock Bay, Condado de Vice-Dale.",
+   "map": 2624
+  },
+  {
+   "id": "progen-emerus",
+   "name": "Progen Emerus",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Progen. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "sp-progen-honeycomb-emerus",
+   "name": "Progen Honeycomb Emerus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Crosstown, Condado de Vice-Dale.",
+   "map": 2633
+  },
+  {
+   "id": "sp-progen-purple-drank-emerus",
+   "name": "Progen Purple Drank Emerus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Waxman Island, Condado de Vice-Dale.",
+   "map": 471
+  },
+  {
+   "id": "sp-progen-royal-ruby-emerus",
+   "name": "Progen Royal Ruby Emerus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Bayside, Condado de Vice-Dale.",
+   "map": 468
+  },
+  {
+   "id": "sp-progen-seaspray-emerus",
+   "name": "Progen Seaspray Emerus",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Capri, Condado de Mariana.",
+   "map": 2593
+  },
+  {
+   "id": "pussycat-mammatus",
+   "name": "Pussycat Mammatus",
+   "type": "Aeronave",
+   "icon": "plane",
+   "text": "Marca: Pussycat."
+  },
+  {
+   "id": "quad-trailer",
+   "name": "Quad Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "riata-1970",
+   "name": "Riata (1970)",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Ano do modelo: 1970."
+  },
+  {
+   "id": "rugger-cretacean",
+   "name": "Rugger Cretacean",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Rugger."
+  },
+  {
+   "id": "rugger-fortune",
+   "name": "Rugger Fortune",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Rugger."
+  },
+  {
+   "id": "rugger-hemming",
+   "name": "Rugger Hemming",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Rugger."
+  },
+  {
+   "id": "sp-rugger-henshaw-rhode",
+   "name": "Rugger Henshaw Rhode",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Ambrosia, Condado de Leonard.",
+   "map": 2660
+  },
+  {
+   "id": "rugger-rhode",
+   "name": "Rugger Rhode",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Rugger."
+  },
+  {
+   "id": "sp-schyster-flower-child-woodland",
+   "name": "Schyster Flower Child Woodland",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Key Lento, Condado de Mariana.",
+   "map": 2613
+  },
+  {
+   "id": "schyster-pmp-700",
+   "name": "Schyster PMP 700",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Schyster."
+  },
+  {
+   "id": "schyster-woodland-1985",
+   "name": "Schyster Woodland (1985)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Schyster. Ano do modelo: 1985."
+  },
+  {
+   "id": "seashark-azure",
+   "name": "Seashark Azure",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Seashark."
+  },
+  {
+   "id": "seashark-hydroblast",
+   "name": "Seashark Hydroblast",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Seashark.",
+   "where": "Veículo raro. Há um neste ponto: A sudeste de Watson Bay, Condado de Mariana.",
+   "map": 437
+  },
+  {
+   "id": "sp-seashark-revolutionary-azure",
+   "name": "Seashark Revolutionary Azure",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Key Lento, Condado de Mariana.",
+   "map": 2614
+  },
+  {
+   "id": "seashark-sedna",
+   "name": "Seashark Sedna",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Seashark."
+  },
+  {
+   "id": "sp-seashark-westbound-azure",
+   "name": "Seashark Westbound Azure",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Watson Bay, Condado de Mariana.",
+   "map": 435
+  },
+  {
+   "id": "shift-e-fan-e",
+   "name": "Shift-E FAN-E",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Shift-E."
+  },
+  {
+   "id": "shitzu-squalo",
+   "name": "Shitzu Squalo",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Shitzu."
+  },
+  {
+   "id": "sp-shitzu-street-art-squalo",
+   "name": "Shitzu Street Art Squalo",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Key Lento, Condado de Mariana.",
+   "map": 2615
+  },
+  {
+   "id": "sp-sirius-holdout-sungrazer",
+   "name": "Sirius Holdout Sungrazer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Ambrosia, Condado de Kelly.",
+   "map": 474
+  },
+  {
+   "id": "sp-sirius-springtime-sungrazer",
+   "name": "Sirius Springtime Sungrazer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Capri, Condado de Mariana.",
+   "map": 2598
+  },
+  {
+   "id": "sirius-sungrazer-1961",
+   "name": "Sirius Sungrazer (1961)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Sirius. Ano do modelo: 1961.",
+   "where": "Veículo raro. Há um neste ponto: Watson Bay, Condado de Mariana.",
+   "map": 430
+  },
+  {
+   "id": "smoker-trailer",
+   "name": "Smoker Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "speeder-700-gt",
+   "name": "Speeder 700 GT",
+   "type": "Barco",
+   "icon": "boat",
+   "text": "Marca: Speeder. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "stanier-1955",
+   "name": "Stanier (1955)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Ano do modelo: 1955."
+  },
+  {
+   "id": "stanley-furrow-tc-2350",
+   "name": "Stanley Furrow TC 2350",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Marca: Stanley."
+  },
+  {
+   "id": "taci-ragno",
+   "name": "Taci Ragno",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Taci.",
+   "where": "Veículo raro. Há um neste ponto: A nordeste de Waning Sands, Condado de Leonard.",
+   "map": 400
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi",
+   "type": "Transporte",
+   "icon": "bus",
+   "text": ""
+  },
+  {
+   "id": "th42-telehandler",
+   "name": "TH42 Telehandler",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": ""
+  },
+  {
+   "id": "tipper-trailer",
+   "name": "Tipper Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "tr5000",
+   "name": "TR5000",
+   "type": "Trem",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "transgressor-1967",
+   "name": "Transgressor (1967)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Ano do modelo: 1967."
+  },
+  {
+   "id": "sp-truffade-andrew-node-s-thrax",
+   "name": "Truffade Andrew Node's Thrax",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Waxman Island, Condado de Vice-Dale.",
+   "map": 469
+  },
+  {
+   "id": "truffade-thrax",
+   "name": "Truffade Thrax",
+   "type": "Supercarro",
+   "icon": "sport",
+   "text": "Marca: Truffade. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "sp-tuff-immortal-bmx",
+   "name": "Tuff Immortal BMX",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 444
+  },
+  {
+   "id": "sp-tuff-millionaire-bmx",
+   "name": "Tuff Millionaire BMX",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Rockridge, Condado de Vice-Dale.",
+   "map": 2630
+  },
+  {
+   "id": "ubermacht-apoc",
+   "name": "Übermacht APOC",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Übermacht."
+  },
+  {
+   "id": "sp-ubermacht-bareback-cypher",
+   "name": "Übermacht Bareback Cypher",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Crosstown, Condado de Vice-Dale.",
+   "map": 2634
+  },
+  {
+   "id": "sp-ubermacht-booty-fcr-1000",
+   "name": "Übermacht Booty FCR 1000",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Salton, Condado de Vice-Dale.",
+   "map": 2625
+  },
+  {
+   "id": "ubermacht-cypher",
+   "name": "Übermacht Cypher",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Übermacht."
+  },
+  {
+   "id": "ubermacht-fcr-1000",
+   "name": "Übermacht FCR 1000",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Übermacht."
+  },
+  {
+   "id": "sp-ubermacht-glitterbomb-apoc",
+   "name": "Übermacht Glitterbomb Apoc",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Belville, Condado de Leonard.",
+   "map": 2662
+  },
+  {
+   "id": "ubermacht-rebla-gts",
+   "name": "Übermacht Rebla GTS",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Übermacht."
+  },
+  {
+   "id": "ubermacht-sentinel-1985",
+   "name": "Übermacht Sentinel (1985)",
+   "type": "Esportivo",
+   "icon": "sport",
+   "text": "Marca: Übermacht. Ano do modelo: 1985."
+  },
+  {
+   "id": "utility-trailer",
+   "name": "Utility Trailer",
+   "type": "Reboque",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "vapid-aleutian",
+   "name": "Vapid Aleutian",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "sp-vapid-anarchist-dominator",
+   "name": "Vapid Anarchist Dominator",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 2635
+  },
+  {
+   "id": "sp-vapid-beer-monster-marshall",
+   "name": "Vapid Beer Monster Marshall",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Ambrosia, Condado de Kelly.",
+   "map": 464
+  },
+  {
+   "id": "sp-vapid-brimstone-golfer",
+   "name": "Vapid Brimstone Golfer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Washington Beach, Condado de Vice-Dale.",
+   "map": 399
+  },
+  {
+   "id": "vapid-caracara-4x4",
+   "name": "Vapid Caracara 4x4",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "sp-vapid-citrus-ganado",
+   "name": "Vapid Citrus Ganado",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Grassrivers, Condado de Mariana.",
+   "map": 2601
+  },
+  {
+   "id": "sp-vapid-cultivator-sandking",
+   "name": "Vapid Cultivator Sandking",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Grassrivers, Condado de Mariana.",
+   "map": 425
+  },
+  {
+   "id": "vapid-dominator",
+   "name": "Vapid Dominator",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-dominator-1965",
+   "name": "Vapid Dominator (1965)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Vapid. Ano do modelo: 1965. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "vapid-dominator-asp",
+   "name": "Vapid Dominator ASP",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-dominator-buggy-1967",
+   "name": "Vapid Dominator Buggy (1967)",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: Vapid. Ano do modelo: 1967."
+  },
+  {
+   "id": "vapid-dominator-gt",
+   "name": "Vapid Dominator GT",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "sp-vapid-driveshaft-hustler",
+   "name": "Vapid Driveshaft Hustler",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Key Lento, Condado de Mariana.",
+   "map": 2617
+  },
+  {
+   "id": "sp-vapid-finns-reclaimer",
+   "name": "Vapid Finns Reclaimer",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Millport, Condado de Lummox.",
+   "map": 403
+  },
+  {
+   "id": "sp-vapid-firebug-dominator",
+   "name": "Vapid Firebug Dominator",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Port Gellhorn, Condado de Kelly.",
+   "map": 413
+  },
+  {
+   "id": "vapid-ganado-1970",
+   "name": "Vapid Ganado (1970)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Vapid. Ano do modelo: 1970."
+  },
+  {
+   "id": "vapid-golfer-1932",
+   "name": "Vapid Golfer (1932)",
+   "type": "Utilitário",
+   "icon": "lorry",
+   "text": "Marca: Vapid. Ano do modelo: 1932."
+  },
+  {
+   "id": "sp-vapid-grady-s-slamvan",
+   "name": "Vapid Grady's Slamvan",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Bonanza, Condado de Lummox.",
+   "map": 409
+  },
+  {
+   "id": "vapid-guardian-tx2",
+   "name": "Vapid Guardian TX2",
+   "type": "Caminhão",
+   "icon": "lorry",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-hustler-1932",
+   "name": "Vapid Hustler (1932)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Vapid. Ano do modelo: 1932.",
+   "where": "Na missão \"Procedência duvidosa\", com o Halifax. Só dá para pegar antes do fim do capítulo 3.",
+   "missions": [
+    "dubious-provenance"
+   ]
+  },
+  {
+   "id": "sp-vapid-jackals-caracara",
+   "name": "Vapid Jackals Caracara",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudeste de Capri, Condado de Mariana.",
+   "map": 2600
+  },
+  {
+   "id": "vapid-lowline",
+   "name": "Vapid Lowline",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-marshall",
+   "name": "Vapid Marshall",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-montagne",
+   "name": "Vapid Montagne",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-montagne-pickup",
+   "name": "Vapid Montagne Pickup",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-montagne-xl",
+   "name": "Vapid Montagne XL",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "sp-vapid-murica-dominator",
+   "name": "Vapid Murica Dominator",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 2652
+  },
+  {
+   "id": "sp-vapid-peppermint-stanier",
+   "name": "Vapid Peppermint Stanier",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "La Perle, Condado de Vice-Dale.",
+   "map": 2664
+  },
+  {
+   "id": "vapid-reclaimer",
+   "name": "Vapid Reclaimer",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-reclaimer-1970",
+   "name": "Vapid Reclaimer (1970)",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Vapid. Ano do modelo: 1970."
+  },
+  {
+   "id": "sp-vapid-red-hot-hustler",
+   "name": "Vapid Red Hot Hustler",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Capri, Condado de Mariana.",
+   "map": 420
+  },
+  {
+   "id": "vapid-riata",
+   "name": "Vapid Riata",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "sp-vapid-rocket-slamvan",
+   "name": "Vapid Rocket Slamvan",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Watson Bay, Condado de Mariana.",
+   "map": 2606
+  },
+  {
+   "id": "vapid-rumpo",
+   "name": "Vapid Rumpo",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Vapid.",
+   "where": "Veículo raro. Há um neste ponto: A sul de Southside, Condado de Vice-Dale.",
+   "map": 447
+  },
+  {
+   "id": "vapid-sandking-xl",
+   "name": "Vapid Sandking XL",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-sandking-xt",
+   "name": "Vapid Sandking XT",
+   "type": "Picape",
+   "icon": "truck",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-shifter",
+   "name": "Vapid Shifter",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "sp-vapid-shrimp-and-save-shifter",
+   "name": "Vapid Shrimp and Save Shifter",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sudoeste de Key Lento, Condado de Mariana.",
+   "map": 441
+  },
+  {
+   "id": "vapid-shuttle",
+   "name": "Vapid Shuttle",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-slamvan-1956",
+   "name": "Vapid Slamvan (1956)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Marca: Vapid. Ano do modelo: 1956."
+  },
+  {
+   "id": "sp-vapid-smuggler-caracara",
+   "name": "Vapid Smuggler Caracara",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Port Gellhorn, Condado de Kelly.",
+   "map": 412
+  },
+  {
+   "id": "sp-vapid-smush-ganado",
+   "name": "Vapid Smush! Ganado",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A nordeste de Capri, Condado de Kelly.",
+   "map": 419
+  },
+  {
+   "id": "vapid-speedo",
+   "name": "Vapid Speedo",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "vapid-stanier-1998",
+   "name": "Vapid Stanier (1998)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Vapid. Ano do modelo: 1998."
+  },
+  {
+   "id": "vapid-stanier-g2",
+   "name": "Vapid Stanier G2",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Vapid."
+  },
+  {
+   "id": "sp-vapid-truth-justice-caracara",
+   "name": "Vapid Truth & Justice Caracara",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Port Gellhorn, Condado de Kelly.",
+   "map": 416
+  },
+  {
+   "id": "sp-vapid-venomous-marshall",
+   "name": "Vapid Venomous Marshall",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Tallaloko, Condado de Lummox ou a oeste de Hamlet, Condado de Vice-Dale.",
+   "map": 2575
+  },
+  {
+   "id": "walter-cruiser",
+   "name": "Walter Cruiser",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Walter."
+  },
+  {
+   "id": "walter-crusher",
+   "name": "Walter Crusher",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Walter."
+  },
+  {
+   "id": "sp-walter-ghost-cruiser",
+   "name": "Walter Ghost Cruiser",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A sul de Port Gellhorn, Condado de Kelly.",
+   "map": 417
+  },
+  {
+   "id": "walter-lombike",
+   "name": "Walter Lombike",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Walter."
+  },
+  {
+   "id": "sp-western-blood-fever-sovereign",
+   "name": "Western Blood Fever Sovereign",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 2637
+  },
+  {
+   "id": "western-cliffhanger-1972",
+   "name": "Western Cliffhanger (1972)",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Western. Ano do modelo: 1972."
+  },
+  {
+   "id": "sp-western-cultist-nightblade",
+   "name": "Western Cultist Nightblade",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Balsero, Condado de Vice-Dale.",
+   "map": 2629
+  },
+  {
+   "id": "sp-western-dirt-rocket-zombie-bobber",
+   "name": "Western Dirt Rocket Zombie Bobber",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de West Kalaga, Condado de Lummox.",
+   "map": 2677
+  },
+  {
+   "id": "sp-western-driveshaft-sovereign",
+   "name": "Western Driveshaft Sovereign",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Capri, Condado de Kelly.",
+   "map": 2591
+  },
+  {
+   "id": "sp-western-emerald-zombie-bobber",
+   "name": "Western Emerald Zombie Bobber",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Grayson, Condado de Lummox.",
+   "map": 2583
+  },
+  {
+   "id": "sp-western-magma-cliffhanger",
+   "name": "Western Magma Cliffhanger",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Watson Bay, Condado de Mariana.",
+   "map": 429
+  },
+  {
+   "id": "western-nightblade",
+   "name": "Western Nightblade",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Western."
+  },
+  {
+   "id": "sp-western-oxygen-zombie-bobber",
+   "name": "Western Oxygen Zombie Bobber",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Washington Beach, Condado de Vice-Dale.",
+   "map": 2552
+  },
+  {
+   "id": "sp-western-peacock-sovereign",
+   "name": "Western Peacock Sovereign",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A noroeste de Grassrivers, Condado de Mariana.",
+   "map": 2603
+  },
+  {
+   "id": "sp-western-searing-zombie-bobber",
+   "name": "Western Searing Zombie Bobber",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A norte de Belville, Condado de Leonard.",
+   "map": 458
+  },
+  {
+   "id": "western-sovereign-107",
+   "name": "Western Sovereign 107",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Western."
+  },
+  {
+   "id": "western-zombie-bobber",
+   "name": "Western Zombie Bobber",
+   "type": "Duas rodas e quadriciclos",
+   "icon": "bike",
+   "text": "Marca: Western. Dá para fazer aparecer com um cheat."
+  },
+  {
+   "id": "wheelchair",
+   "name": "Wheelchair",
+   "type": "Outros",
+   "icon": "other",
+   "text": ""
+  },
+  {
+   "id": "whiffler-airport-bus",
+   "name": "Whiffler Airport Bus",
+   "type": "Transporte",
+   "icon": "bus",
+   "text": "Marca: Whiffler."
+  },
+  {
+   "id": "whiffler-bus",
+   "name": "Whiffler Bus",
+   "type": "Transporte",
+   "icon": "bus",
+   "text": "Marca: Whiffler."
+  },
+  {
+   "id": "whiffler-dashound",
+   "name": "Whiffler Dashound",
+   "type": "Transporte",
+   "icon": "bus",
+   "text": "Marca: Whiffler."
+  },
+  {
+   "id": "sp-willard-getaway-grouse",
+   "name": "Willard Getaway Grouse",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 2653
+  },
+  {
+   "id": "willard-grouse-1992",
+   "name": "Willard Grouse (1992)",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Willard. Ano do modelo: 1992."
+  },
+  {
+   "id": "willard-lasso-1990",
+   "name": "Willard Lasso (1990)",
+   "type": "Cupê",
+   "icon": "car",
+   "text": "Marca: Willard. Ano do modelo: 1990."
+  },
+  {
+   "id": "willard-moocher-1983",
+   "name": "Willard Moocher (1983)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Willard. Ano do modelo: 1983."
+  },
+  {
+   "id": "sp-willard-preacher-s-moocher",
+   "name": "Willard Preacher's Moocher",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "Bonanza, Condado de Lummox.",
+   "map": 2577
+  },
+  {
+   "id": "sp-willard-thirsty-grouse",
+   "name": "Willard Thirsty Grouse",
+   "type": "Veículo especial",
+   "icon": "star",
+   "text": "Versão com visual próprio.",
+   "where": "A leste de Bonanza, Condado de Lummox.",
+   "map": 2576
+  },
+  {
+   "id": "willard-transient",
+   "name": "Willard Transient",
+   "type": "Sedã",
+   "icon": "car",
+   "text": "Marca: Willard."
+  },
+  {
+   "id": "willard-trotter-1995",
+   "name": "Willard Trotter (1995)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Marca: Willard. Ano do modelo: 1995."
+  }
+ ],
+ "weapons": [
+  {
+   "id": "adb-fra",
+   "name": "AdB FRA",
+   "type": "Fuzil de assalto",
+   "icon": "gun",
+   "text": "Marca: AdB."
+  },
+  {
+   "id": "adb-m350",
+   "name": "AdB M350",
+   "type": "Metralhadora",
+   "icon": "gun",
+   "text": "Marca: AdB."
+  },
+  {
+   "id": "adb-pd-90",
+   "name": "AdB PD-90",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: AdB."
+  },
+  {
+   "id": "arras-bullhead",
+   "name": "Arras Bullhead",
+   "type": "Lançador",
+   "icon": "launcher",
+   "text": "Arpão, para usar debaixo d'água. Marca: Arras."
+  },
+  {
+   "id": "arras-flasher",
+   "name": "Arras Flasher",
+   "type": "Lançador",
+   "icon": "launcher",
+   "text": "Pistola sinalizadora. Marca: Arras."
+  },
+  {
+   "id": "sp-assassin-nipper-38",
+   "name": "Assassin Nipper .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A leste de Southwind, Condado de Mariana.",
+   "map": 3020
+  },
+  {
+   "id": "sp-backdoor-hobo",
+   "name": "Backdoor Hobo",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "La Perle, Condado de Vice-Dale.",
+   "map": 3071
+  },
+  {
+   "id": "sp-basher-gorse-425",
+   "name": "Basher Gorse 425",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Port Gellhorn, Condado de Kelly.",
+   "map": 3087
+  },
+  {
+   "id": "sp-black-eagle-import-kalinga-50",
+   "name": "Black Eagle Import Kalinga .50",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A norte de Balsero, Condado de Leonard.",
+   "map": 3039
+  },
+  {
+   "id": "sp-black-eagle-import-m306-tmr",
+   "name": "Black Eagle Import M306 TMR",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "A norte de Balsero, Condado de Leonard.",
+   "map": 3040
+  },
+  {
+   "id": "sticky-bomb",
+   "name": "Bomba adesiva",
+   "type": "Explosivo",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "sp-brainwasher-1922",
+   "name": "Brainwasher 1922",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Grassrivers, Condado de Mariana.",
+   "map": 3033
+  },
+  {
+   "id": "sp-bruiser-super400",
+   "name": "Bruiser Super400",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Rockridge, Condado de Vice-Dale.",
+   "map": 3074
+  },
+  {
+   "id": "sp-buntosaurus-bat",
+   "name": "Buntosaurus Bat",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Corpo a corpo com acabamento único.",
+   "where": "A noroeste de Emerald Springs, Condado de Kelly.",
+   "map": 3085
+  },
+  {
+   "id": "bzi-vatra",
+   "name": "BZI Vatra",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: BZI."
+  },
+  {
+   "id": "switchblade",
+   "name": "Canivete automático",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "edc-knife",
+   "name": "Canivete de bolso",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "pipe",
+   "name": "Cano",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-cargo-h-l-38",
+   "name": "Cargo H&L .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "Em um contêiner trancado no porto de Vice City. A serra de corte que abre a trava vem na missão \"Uma saída com os Heders\".",
+   "map": 3058,
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "baton",
+   "name": "Cassetete",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "pipe-wrench",
+   "name": "Chave de cano",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "wrench",
+   "name": "Chave inglesa",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-chromium-w-10",
+   "name": "Chromium W-10",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 3070
+  },
+  {
+   "id": "sp-chronic-vatra",
+   "name": "Chronic Vatra",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "A leste de Grassrivers, Condado de Mariana.",
+   "map": 3035
+  },
+  {
+   "id": "sp-clunker-556",
+   "name": "Clunker 556",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "A norte de Port Gellhorn, Condado de Kelly.",
+   "map": 3092
+  },
+  {
+   "id": "sp-cockroach-xtreme-556",
+   "name": "Cockroach Xtreme 556",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "Tequesta, Condado de Vice-Dale.",
+   "map": 3048
+  },
+  {
+   "id": "coil-shocker",
+   "name": "Coil Shocker",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Arma de choque: derruba sem matar. Marca: Coil."
+  },
+  {
+   "id": "sp-cold-war-556",
+   "name": "Cold War 556",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "No bunker secreto de Grassrivers.",
+   "map": 3032
+  },
+  {
+   "id": "sp-conspiracist-type-9",
+   "name": "Conspiracist Type 9",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "A norte de Balsero, Condado de Leonard.",
+   "map": 3043
+  },
+  {
+   "id": "sp-convict-kalinga-50",
+   "name": "Convict Kalinga .50",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A sudoeste de Emerald Springs, Condado de Kelly.",
+   "map": 3037
+  },
+  {
+   "id": "molotov",
+   "name": "Coquetel molotov",
+   "type": "Explosivo",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "sp-couch-potato-mustang-357",
+   "name": "Couch Potato Mustang .357",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "Port Gellhorn, Condado de Kelly.",
+   "map": 3089
+  },
+  {
+   "id": "sp-cpd-moreland-850",
+   "name": "CPD Moreland 850",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta única, com nome próprio.",
+   "where": "Na traseira de uma van da polícia de Capri. É preciso ser preso em Capri e abrir a van."
+  },
+  {
+   "id": "sp-crabshack-vf5",
+   "name": "Crabshack VF5",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "A sudeste de Watson Bay, Condado de Mariana.",
+   "map": 3027
+  },
+  {
+   "id": "sp-cruel-huntsman-s-sm-69",
+   "name": "Cruel Huntsman's SM-69",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "A sudoeste de Hamlet, Condado de Mariana.",
+   "map": 3026
+  },
+  {
+   "id": "sp-cursed-knife",
+   "name": "Cursed Knife",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Corpo a corpo com acabamento único.",
+   "where": "Condado de Leonard.",
+   "map": 3096
+  },
+  {
+   "id": "cleaver",
+   "name": "Cutelo",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-darknite-drifter",
+   "name": "Darknite Drifter",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "A noroeste de Port Gellhorn, Condado de Kelly.",
+   "map": 3091
+  },
+  {
+   "id": "sp-dazzler-dw-9",
+   "name": "Dazzler DW-9",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 3068
+  },
+  {
+   "id": "sp-deadringer-1922",
+   "name": "Deadringer 1922",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A norte de Tallaloko, Condado de Lummox.",
+   "map": 3107
+  },
+  {
+   "id": "deever-tech-dsg",
+   "name": "Deever Tech DSG",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: Deever Tech."
+  },
+  {
+   "id": "deever-tech-glr40",
+   "name": "Deever Tech GLR40",
+   "type": "Lançador",
+   "icon": "launcher",
+   "text": "Lança-granadas. Marca: Deever Tech."
+  },
+  {
+   "id": "sp-dirty-drifter",
+   "name": "Dirty Drifter",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Bonanza, Condado de Lummox.",
+   "map": 3104
+  },
+  {
+   "id": "sp-donnie-s-h-l-38",
+   "name": "Donnie's H&L .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver único, com nome próprio.",
+   "where": "No porta-malas do carro do Donnie, durante a missão \"Don sumiu\". Dá para perder: pegue antes de terminar a missão.",
+   "missions": [
+    "don-gone"
+   ]
+  },
+  {
+   "id": "sp-double-cross-vatra",
+   "name": "Double Cross Vatra",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Condado de Mariana.",
+   "map": 3111
+  },
+  {
+   "id": "sp-drug-mule-kz-59",
+   "name": "Drug Mule KZ-59",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "A noroeste de Southwind, Condado de Mariana.",
+   "map": 3017
+  },
+  {
+   "id": "duke-1922",
+   "name": "Duke 1922",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Duke."
+  },
+  {
+   "id": "duke-556",
+   "name": "Duke 556",
+   "type": "Fuzil de assalto",
+   "icon": "gun",
+   "text": "Marca: Duke."
+  },
+  {
+   "id": "duke-mustang-357",
+   "name": "Duke Mustang .357",
+   "type": "Revólver",
+   "icon": "gun",
+   "text": "Marca: Duke."
+  },
+  {
+   "id": "duke-raul-s-heist-556",
+   "name": "Duke Raul's Heist 556",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Versão do fuzil Duke 556 ligada a Raul Bautista.",
+   "where": "Um guia de fãs indica a missão \"Tarde\". Ainda sem confirmação em outra fonte.",
+   "missions": [
+    "sunset"
+   ]
+  },
+  {
+   "id": "duke-russo-s-1922",
+   "name": "Duke Russo's 1922",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Versão da pistola Duke 1922 com o nome Russo."
+  },
+  {
+   "id": "sp-dwnply-s-k17",
+   "name": "DWNPLY's K17",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola única, com nome próprio.",
+   "where": "No depósito atrás da cabine do DJ no Club VYB, durante a missão \"Atrações principais\". Dá para perder.",
+   "missions": [
+    "headliners"
+   ]
+  },
+  {
+   "id": "sp-ej-s-k17",
+   "name": "EJ's K17",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Condado de Kelly.",
+   "map": 3095
+  },
+  {
+   "id": "sp-eris-fresh-dsg",
+   "name": "ERIS Fresh DSG",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "A oeste de Peacock Bay, Condado de Vice-Dale.",
+   "map": 3050
+  },
+  {
+   "id": "sp-explorer-s-knife",
+   "name": "Explorer's Knife",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Corpo a corpo com acabamento único.",
+   "where": "A oeste de Emerald Springs, Condado de Kelly.",
+   "map": 3038
+  },
+  {
+   "id": "knife",
+   "name": "Faca",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "hunting-knife",
+   "name": "Faca de caça",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "chef-s-knife",
+   "name": "Faca de chef",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "combat-knife",
+   "name": "Faca de combate",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "fillet-knife",
+   "name": "Faca de filé",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "vegetable-knife",
+   "name": "Faca de legumes",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "bushcraft-knife",
+   "name": "Faca de mateiro",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "diving-knife",
+   "name": "Faca de mergulho",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "survival-knife",
+   "name": "Faca de sobrevivência",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "machete",
+   "name": "Facão",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "fairview-ff-50",
+   "name": "Fairview FF-50",
+   "type": "Fuzil de precisão",
+   "icon": "scope",
+   "text": "Marca: Fairview."
+  },
+  {
+   "id": "fairview-ff-sr",
+   "name": "Fairview FF-SR",
+   "type": "Fuzil de precisão",
+   "icon": "scope",
+   "text": "Marca: Fairview."
+  },
+  {
+   "id": "fairview-kalinga-50",
+   "name": "Fairview Kalinga .50",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Fairview."
+  },
+  {
+   "id": "sp-fib-sm-69",
+   "name": "FIB SM-69",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "A norte de Washington Beach, Condado de Vice-Dale.",
+   "map": 3062
+  },
+  {
+   "id": "sp-final-chapter-kvga-12",
+   "name": "Final Chapter KVGA-12",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 3082
+  },
+  {
+   "id": "sp-final-chapter-shortstraw",
+   "name": "Final Chapter Shortstraw",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 3081
+  },
+  {
+   "id": "sp-fincredible-laird-350",
+   "name": "Fincredible Laird 350",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil com acabamento único.",
+   "where": "Watson Bay, Condado de Mariana.",
+   "map": 3029
+  },
+  {
+   "id": "sp-firebreak-sm-69",
+   "name": "Firebreak SM-69",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "A oeste de Tallaloko, Condado de Lummox.",
+   "map": 3101
+  },
+  {
+   "id": "fortune-son-gorse-425",
+   "name": "Fortune & Son Gorse 425",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Fortune & Son."
+  },
+  {
+   "id": "fortune-son-laird-350",
+   "name": "Fortune & Son Laird 350",
+   "type": "Fuzil de precisão",
+   "icon": "scope",
+   "text": "Marca: Fortune & Son."
+  },
+  {
+   "id": "fortune-son-moreland-850",
+   "name": "Fortune & Son Moreland 850",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Fortune & Son."
+  },
+  {
+   "id": "sp-francisco-s-lmg-6",
+   "name": "Francisco's LMG 6",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Metralhadora única, com nome próprio.",
+   "where": "No chão, perto do caminhão batido, durante a missão \"Turbulência no Aeroporto de Vice City\". Pegue antes de entrar na van. Dá para perder.",
+   "missions": [
+    "vcia-takedown"
+   ]
+  },
+  {
+   "id": "sp-gil-s-kalinga-50",
+   "name": "Gil's Kalinga .50",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola única, com nome próprio.",
+   "where": "Dentro do cofre da mansão do Gil, durante a missão \"Palavra de segurança\". O cofre tem três etapas. Dá para perder.",
+   "missions": [
+    "safe-word"
+   ]
+  },
+  {
+   "id": "girardi-az1200",
+   "name": "Girardi AZ1200",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Girardi."
+  },
+  {
+   "id": "girardi-duval-signature-es9",
+   "name": "Girardi Duval Signature ES9",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Versão personalizada da Girardi ES9 com o nome de Jason Duval."
+  },
+  {
+   "id": "girardi-es18",
+   "name": "Girardi ES18",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Girardi."
+  },
+  {
+   "id": "girardi-es9",
+   "name": "Girardi ES9",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Girardi."
+  },
+  {
+   "id": "girardi-super400",
+   "name": "Girardi Super400",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Girardi."
+  },
+  {
+   "id": "girardi-verro",
+   "name": "Girardi Verro",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Girardi."
+  },
+  {
+   "id": "goodwin-comshot-12",
+   "name": "Goodwin Comshot 12",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Goodwin."
+  },
+  {
+   "id": "goodwin-lmg-6",
+   "name": "Goodwin LMG 6",
+   "type": "Metralhadora",
+   "icon": "gun",
+   "text": "Marca: Goodwin."
+  },
+  {
+   "id": "frag-grenade",
+   "name": "Granada de fragmentação",
+   "type": "Explosivo",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "flash-grenade",
+   "name": "Granada de luz",
+   "type": "Explosivo",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "sp-grx-556",
+   "name": "GRX 556",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "Balsero, Condado de Vice-Dale.",
+   "map": 3044
+  },
+  {
+   "id": "sp-guardia-brothers-fra",
+   "name": "Guardia Brothers FRA",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "Little Cuba, Condado de Vice-Dale.",
+   "map": 3075
+  },
+  {
+   "id": "sp-guardia-brothers-vf5",
+   "name": "Guardia Brothers VF5",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Rockridge, Condado de Vice-Dale.",
+   "map": 3045
+  },
+  {
+   "id": "sp-gutterball-moreland-850",
+   "name": "Gutterball Moreland 850",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Port Gellhorn, Condado de Kelly.",
+   "map": 3086
+  },
+  {
+   "id": "hauners-h-at",
+   "name": "Hauners H-AT",
+   "type": "Lançador",
+   "icon": "launcher",
+   "text": "Lança-foguetes. Dá para liberar com um cheat. Marca: Hauners."
+  },
+  {
+   "id": "hawk-little-38",
+   "name": "Hawk & Little .38",
+   "type": "Revólver",
+   "icon": "gun",
+   "text": "Marca: Hawk & Little."
+  },
+  {
+   "id": "hawk-little-mediator",
+   "name": "Hawk & Little Mediator",
+   "type": "Fuzil tático",
+   "icon": "gun",
+   "text": "Marca: Hawk & Little."
+  },
+  {
+   "id": "hawk-little-morgan",
+   "name": "Hawk & Little Morgan",
+   "type": "Revólver",
+   "icon": "gun",
+   "text": "Marca: Hawk & Little."
+  },
+  {
+   "id": "sp-hellspawn-comshot-12",
+   "name": "Hellspawn Comshot 12",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Condado de Kelly.",
+   "map": 3094
+  },
+  {
+   "id": "hillinger-boomer",
+   "name": "Hillinger Boomer",
+   "type": "Lançador",
+   "icon": "launcher",
+   "text": "Lança-granadas compacto. Marca: Hillinger."
+  },
+  {
+   "id": "hillinger-heathen",
+   "name": "Hillinger Heathen",
+   "type": "Fuzil de assalto",
+   "icon": "gun",
+   "text": "Marca: Hillinger."
+  },
+  {
+   "id": "hillinger-m306",
+   "name": "Hillinger M306",
+   "type": "Fuzil tático",
+   "icon": "gun",
+   "text": "Marca: Hillinger."
+  },
+  {
+   "id": "hillinger-m306-tmr",
+   "name": "Hillinger M306 TMR",
+   "type": "Fuzil tático",
+   "icon": "gun",
+   "text": "Marca: Hillinger."
+  },
+  {
+   "id": "sp-honky-tonk-mustang-357",
+   "name": "Honky Tonk Mustang .357",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "Southside, Condado de Vice-Dale.",
+   "map": 3052
+  },
+  {
+   "id": "sp-hostile-super400",
+   "name": "Hostile Super400",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "A norte de Watson Bay, Condado de Mariana.",
+   "map": 3113
+  },
+  {
+   "id": "sp-iaa-sms-01",
+   "name": "IAA SMS-01",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "A norte de Washington Beach, Condado de Vice-Dale.",
+   "map": 3064
+  },
+  {
+   "id": "sp-internal-affairs-ff-sr",
+   "name": "Internal Affairs FF-SR",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "A norte de Washington Beach, Condado de Vice-Dale.",
+   "map": 3063
+  },
+  {
+   "id": "sp-iron-oak-wcri",
+   "name": "Iron & Oak WCRI",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 3067
+  },
+  {
+   "id": "sp-jack-sheepe-h-l-38",
+   "name": "Jack Sheepe H&L .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "A oeste de Ambrosia, Condado de Kelly.",
+   "map": 3083
+  },
+  {
+   "id": "sp-kingfishers-akulus",
+   "name": "Kingfishers Akulus",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "A sudoeste de Hamlet, Condado de Mariana.",
+   "map": 3024
+  },
+  {
+   "id": "sp-kingfishers-laird-350",
+   "name": "Kingfishers Laird 350",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "A sudoeste de Hamlet, Condado de Mariana.",
+   "map": 3023
+  },
+  {
+   "id": "sp-kingfishers-w-22",
+   "name": "Kingfishers W-22",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil com acabamento único.",
+   "where": "A sudeste de Watson Bay, Condado de Mariana.",
+   "map": 3028
+  },
+  {
+   "id": "sp-kingpin-heathen",
+   "name": "Kingpin Heathen",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "A leste de Bayside, Condado de Vice-Dale.",
+   "map": 3066
+  },
+  {
+   "id": "klose-caminos-signature-k17",
+   "name": "Klose Caminos Signature K17",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Versão personalizada da Klose K17 com o nome de Lucia Caminos."
+  },
+  {
+   "id": "klose-k17",
+   "name": "Klose K17",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Klose."
+  },
+  {
+   "id": "klose-k17-mcd",
+   "name": "Klose K17 MCD",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Klose."
+  },
+  {
+   "id": "sp-kolt-associates-556",
+   "name": "Kolt & Associates 556",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "A norte de Port Gellhorn, Condado de Kelly.",
+   "map": 3093
+  },
+  {
+   "id": "sp-kolt-associates-vatra",
+   "name": "Kolt & Associates Vatra",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Port Gellhorn, Condado de Kelly.",
+   "map": 3088
+  },
+  {
+   "id": "kozlov-hind",
+   "name": "Kozlov Hind",
+   "type": "Fuzil de assalto",
+   "icon": "gun",
+   "text": "Marca: Kozlov."
+  },
+  {
+   "id": "kozlov-kvga-12",
+   "name": "Kozlov KVGA-12",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Kozlov."
+  },
+  {
+   "id": "kozlov-kz-59",
+   "name": "Kozlov KZ-59",
+   "type": "Fuzil de assalto",
+   "icon": "gun",
+   "text": "Marca: Kozlov."
+  },
+  {
+   "id": "sp-la-polilla-negra-kz-59",
+   "name": "La Polilla Negra KZ-59",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "A noroeste de Watson Bay, Condado de Mariana.",
+   "map": 3030
+  },
+  {
+   "id": "sp-la-polilla-negra-vf-g1",
+   "name": "La Polilla Negra VF-G1",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "A nordeste de Watson Bay, Condado de Mariana.",
+   "map": 3112
+  },
+  {
+   "id": "sp-little-cuba-hind",
+   "name": "Little Cuba Hind",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "Little Cuba, Condado de Vice-Dale.",
+   "map": 3076
+  },
+  {
+   "id": "sp-little-friend-w-10",
+   "name": "Little Friend W-10",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Ocean Beach, Condado de Vice-Dale.",
+   "map": 3059
+  },
+  {
+   "id": "sp-lyle-s-h-l-38",
+   "name": "Lyle's H&L .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "Bonanza, Condado de Lummox.",
+   "map": 3103
+  },
+  {
+   "id": "sp-mahi-nipper-38",
+   "name": "Mahi Nipper .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Key Lento, Condado de Mariana.",
+   "map": 3022
+  },
+  {
+   "id": "sp-marabunta-grande-kz-59",
+   "name": "Marabunta Grande KZ-59",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 3056
+  },
+  {
+   "id": "sp-marabunta-grande-type-9",
+   "name": "Marabunta Grande Type 9",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "A norte de Millport, Condado de Lummox.",
+   "map": 3097
+  },
+  {
+   "id": "sledgehammer",
+   "name": "Marreta",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "club-hammer",
+   "name": "Marreta curta",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "mallet",
+   "name": "Marreta de borracha",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "hammer",
+   "name": "Martelo",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-martha-s-1922",
+   "name": "Martha's 1922",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A leste de Bonanza, Condado de Lummox.",
+   "map": 3105
+  },
+  {
+   "id": "mason-keen-longshot",
+   "name": "Mason & Keen Longshot",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Mason & Keen."
+  },
+  {
+   "id": "mason-keen-shortstraw",
+   "name": "Mason & Keen Shortstraw",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Mason & Keen."
+  },
+  {
+   "id": "sp-mercenary-lmg-6",
+   "name": "Mercenary LMG 6",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Metralhadora com acabamento único.",
+   "where": "Em um contêiner trancado no porto de Vice City. A serra de corte que abre a trava vem na missão \"Uma saída com os Heders\".",
+   "map": 3057,
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "sp-money-bag-1922",
+   "name": "Money Bag 1922",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A norte de Tallaloko, Condado de Lummox.",
+   "map": 3106
+  },
+  {
+   "id": "sp-moneymaker-w-10",
+   "name": "Moneymaker W-10",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Tequesta, Condado de Vice-Dale.",
+   "map": 3049
+  },
+  {
+   "id": "sp-monty-s-1922",
+   "name": "Monty's 1922",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola única, com nome próprio.",
+   "where": "No chão da sala de fotos, durante a missão \"Elo perdido\". Dá para perder.",
+   "missions": [
+    "the-missing-link"
+   ]
+  },
+  {
+   "id": "sp-mossy-mediator",
+   "name": "Mossy Mediator",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil com acabamento único.",
+   "where": "Southwind, Condado de Mariana.",
+   "map": 3018
+  },
+  {
+   "id": "sp-neon-sunset-type-9",
+   "name": "Neon Sunset Type 9",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "Salton, Condado de Vice-Dale.",
+   "map": 3047
+  },
+  {
+   "id": "sp-nite-raptor-k17",
+   "name": "Nite Raptor K17",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A norte de Balsero, Condado de Leonard.",
+   "map": 3042
+  },
+  {
+   "id": "sp-nitepower-az1200",
+   "name": "Nitepower AZ1200",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "A norte de Balsero, Condado de Leonard.",
+   "map": 3041
+  },
+  {
+   "id": "shovel",
+   "name": "Pá",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "spade",
+   "name": "Pá de jardim",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "crowbar",
+   "name": "Pé de cabra",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-pilot-pete-s-kz-59",
+   "name": "Pilot Pete's KZ-59",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto único, com nome próprio.",
+   "where": "No hangar do aeródromo particular Sundown, na missão opcional \"The Last Mile\". O código da porta é 3718. Dá para perder."
+  },
+  {
+   "id": "sp-ptt-youngin-k17",
+   "name": "PTT Youngin$ K17",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Southside, Condado de Vice-Dale.",
+   "map": 3051
+  },
+  {
+   "id": "sp-quarter-mile-es9",
+   "name": "Quarter Mile ES9",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Waxman Island, Condado de Vice-Dale.",
+   "map": 3065
+  },
+  {
+   "id": "tennis-racket",
+   "name": "Raquete de tênis",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-redneck-w-22",
+   "name": "Redneck W-22",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil com acabamento único.",
+   "where": "A nordeste de West Kalaga, Condado de Lummox.",
+   "map": 3102
+  },
+  {
+   "id": "sp-ride-free-h-l-38",
+   "name": "Ride Free H&L .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "A leste de Ambrosia, Condado de Leonard.",
+   "map": 3080
+  },
+  {
+   "id": "sp-rogue-alpha-drx",
+   "name": "Rogue Alpha DRX",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Downtown, Condado de Vice-Dale.",
+   "map": 3077
+  },
+  {
+   "id": "sp-san4san-gorse-425",
+   "name": "San4San Gorse 425",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Rockridge, Condado de Vice-Dale.",
+   "map": 3073
+  },
+  {
+   "id": "sp-san4san-k17",
+   "name": "San4San K17",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Stockyard, Condado de Vice-Dale.",
+   "map": 3069
+  },
+  {
+   "id": "sp-san4san-kz-59",
+   "name": "San4San KZ-59",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "La Perle, Condado de Vice-Dale.",
+   "map": 3072
+  },
+  {
+   "id": "sp-sand-storm-es9",
+   "name": "Sand Storm ES9",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 3055
+  },
+  {
+   "id": "schlamm-drx",
+   "name": "Schlamm DRX",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Schlamm."
+  },
+  {
+   "id": "schlamm-dw-9",
+   "name": "Schlamm DW-9",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: Schlamm."
+  },
+  {
+   "id": "scorpio-akulus",
+   "name": "Scorpio Akulus",
+   "type": "Revólver",
+   "icon": "gun",
+   "text": "Marca: Scorpio."
+  },
+  {
+   "id": "scorpio-nipper-38",
+   "name": "Scorpio Nipper .38",
+   "type": "Pistola",
+   "icon": "gun",
+   "text": "Marca: Scorpio."
+  },
+  {
+   "id": "sp-scrapper-vf5c",
+   "name": "Scrapper VF5C",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "A noroeste de Port Gellhorn, Condado de Kelly.",
+   "map": 3090
+  },
+  {
+   "id": "sp-shack-attack-w-14",
+   "name": "Shack Attack W-14",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil com acabamento único.",
+   "where": "Grassrivers, Condado de Mariana.",
+   "map": 3034
+  },
+  {
+   "id": "sp-shark-knife",
+   "name": "Shark Knife",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Corpo a corpo com acabamento único.",
+   "where": "A nordeste de Bonanza, Condado de Lummox.",
+   "map": 3108
+  },
+  {
+   "id": "shrewsbury-drifter",
+   "name": "Shrewsbury Drifter",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Shrewsbury."
+  },
+  {
+   "id": "shrewsbury-hobo",
+   "name": "Shrewsbury Hobo",
+   "type": "Escopeta",
+   "icon": "gun",
+   "text": "Marca: Shrewsbury."
+  },
+  {
+   "id": "shrewsbury-sm-69",
+   "name": "Shrewsbury SM-69",
+   "type": "Fuzil de precisão",
+   "icon": "scope",
+   "text": "Marca: Shrewsbury."
+  },
+  {
+   "id": "shrewsbury-sms-01",
+   "name": "Shrewsbury SMS-01",
+   "type": "Fuzil de precisão",
+   "icon": "scope",
+   "text": "Marca: Shrewsbury."
+  },
+  {
+   "id": "sp-smuggler-gorse-425",
+   "name": "Smuggler Gorse 425",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "A nordeste de Southwind, Condado de Mariana.",
+   "map": 3019
+  },
+  {
+   "id": "brass-knuckles",
+   "name": "Soco inglês",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-soldier-s-combat-knife",
+   "name": "Soldier's Combat Knife",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Corpo a corpo com acabamento único.",
+   "where": "A sudoeste de Grassrivers, Condado de Mariana.",
+   "map": 3031
+  },
+  {
+   "id": "sp-spangled-vatra",
+   "name": "Spangled Vatra",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Submetralhadora com acabamento único.",
+   "where": "A sudoeste de Rockridge, Condado de Vice-Dale.",
+   "map": 3109
+  },
+  {
+   "id": "sp-star-spangled-556",
+   "name": "Star Spangled 556",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "Southside, Condado de Vice-Dale.",
+   "map": 3053
+  },
+  {
+   "id": "sp-stoner-k17-mcd",
+   "name": "Stoner K17 MCD",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Ambrosia, Condado de Kelly.",
+   "map": 3084
+  },
+  {
+   "id": "sp-swamp-bait-akulus",
+   "name": "Swamp Bait Akulus",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Revólver com acabamento único.",
+   "where": "A sudoeste de Hamlet, Condado de Mariana.",
+   "map": 3025
+  },
+  {
+   "id": "aluminum-bat",
+   "name": "Taco de alumínio",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "baseball-bat",
+   "name": "Taco de beisebol",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "golf-club",
+   "name": "Taco de golfe",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "pool-cue",
+   "name": "Taco de sinuca",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-tallaloko-knife",
+   "name": "Tallaloko Knife",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Corpo a corpo com acabamento único.",
+   "where": "A leste de Tallaloko, Condado de Lummox.",
+   "map": 3098
+  },
+  {
+   "id": "sp-the-guardian-es18",
+   "name": "The Guardian ES18",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Little Cuba, Condado de Vice-Dale.",
+   "map": 3046
+  },
+  {
+   "id": "sp-the-patriarch-drx",
+   "name": "The Patriarch DRX",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A sudoeste de Tallaloko, Condado de Lummox.",
+   "map": 3100
+  },
+  {
+   "id": "sp-the-silver-1922",
+   "name": "The Silver 1922",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Hamlet, Condado de Vice-Dale.",
+   "map": 3054
+  },
+  {
+   "id": "sp-throttler-verro",
+   "name": "Throttler Verro",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "A norte de Belville, Condado de Leonard.",
+   "map": 3079
+  },
+  {
+   "id": "torque-wrench",
+   "name": "Torquímetro",
+   "type": "Corpo a corpo",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-turnt-nipper-38",
+   "name": "Turnt Nipper .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "A sudoeste de Capri, Condado de Mariana.",
+   "map": 3110
+  },
+  {
+   "id": "sp-twin-s-laird-350",
+   "name": "Twin's Laird 350",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de precisão com acabamento único.",
+   "where": "Tallaloko, Condado de Lummox.",
+   "map": 3099
+  },
+  {
+   "id": "sp-unpacked-comshot-12",
+   "name": "Unpacked Comshot 12",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "A sudoeste de Key Lento, Condado de Mariana.",
+   "map": 3021
+  },
+  {
+   "id": "sp-vice-city-heathen",
+   "name": "Vice City Heathen",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Fuzil de assalto com acabamento único.",
+   "where": "Washington Beach, Condado de Vice-Dale.",
+   "map": 3061
+  },
+  {
+   "id": "vom-feuer-vf-g1",
+   "name": "Vom Feuer VF-G1",
+   "type": "Fuzil de assalto",
+   "icon": "gun",
+   "text": "Marca: Vom Feuer."
+  },
+  {
+   "id": "vom-feuer-vf5",
+   "name": "Vom Feuer VF5",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: Vom Feuer."
+  },
+  {
+   "id": "vom-feuer-vf5c",
+   "name": "Vom Feuer VF5C",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: Vom Feuer."
+  },
+  {
+   "id": "sp-watcher-pro-moreland-850",
+   "name": "Watcher Pro Moreland 850",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "A oeste de Belville, Condado de Leonard.",
+   "map": 3078
+  },
+  {
+   "id": "sp-woodhatch-longshot",
+   "name": "Woodhatch Longshot",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Escopeta com acabamento único.",
+   "where": "Capri, Condado de Mariana.",
+   "map": 3036
+  },
+  {
+   "id": "wortham-roxy-s-w-10",
+   "name": "Wortham Roxy's W-10",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Versão da Wortham W-10 ligada a Roxy, das Real Dimez.",
+   "where": "Um guia de fãs indica a missão \"Disparos fotográficos\". Ainda sem confirmação em outra fonte.",
+   "missions": [
+    "photo-shoot"
+   ]
+  },
+  {
+   "id": "wortham-w-10",
+   "name": "Wortham W-10",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: Wortham."
+  },
+  {
+   "id": "wortham-w-14",
+   "name": "Wortham W-14",
+   "type": "Fuzil tático",
+   "icon": "gun",
+   "text": "Marca: Wortham."
+  },
+  {
+   "id": "wortham-w-22",
+   "name": "Wortham W-22",
+   "type": "Fuzil tático",
+   "icon": "gun",
+   "text": "Marca: Wortham."
+  },
+  {
+   "id": "wortham-wcr1",
+   "name": "Wortham WCR1",
+   "type": "Revólver",
+   "icon": "gun",
+   "text": "Marca: Wortham."
+  },
+  {
+   "id": "zhang-wu-type-9",
+   "name": "Zhang Wu Type 9",
+   "type": "Submetralhadora",
+   "icon": "gun",
+   "text": "Marca: Zhang Wu."
+  },
+  {
+   "id": "sp-zodiac-nipper-38",
+   "name": "Zodiac Nipper .38",
+   "type": "Versão especial",
+   "icon": "star",
+   "text": "Pistola com acabamento único.",
+   "where": "Ocean Beach, Condado de Vice-Dale.",
+   "map": 3060
+  }
+ ],
+ "items": [
+  {
+   "id": "pry-bar",
+   "name": "Alavanca",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Abre caixas lacradas.",
+   "where": "Missão \"Uma saída com os Heders\".",
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "binoculars",
+   "name": "Binóculo",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Aproxima a imagem para observar inimigos, lugares de assalto e animais.",
+   "where": "Missão \"Tá nervoso? Vai pescar\".",
+   "missions": [
+    "gone-fishing"
+   ]
+  },
+  {
+   "id": "dye-pack-jammer",
+   "name": "Bloqueador de tinta",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Impede que as bolsas de tinta estraguem o dinheiro roubado dos bancos.",
+   "where": "Missão \"Análise de crédito\".",
+   "missions": [
+    "credit-check"
+   ]
+  },
+  {
+   "id": "duffel-bag",
+   "name": "Bolsa de viagem",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Serve para carregar dinheiro marcado, joias e drogas até o ponto de entrega.",
+   "where": "Missão \"Pendência química\".",
+   "missions": [
+    "lab-fees"
+   ]
+  },
+  {
+   "id": "cards",
+   "name": "Cartas colecionáveis",
+   "type": "Colecionável",
+   "icon": "star",
+   "text": "Vêm em conjuntos espalhados pelo mapa. As 24 cartas dos Vice City Flamingos liberam o cheat Chiclete."
+  },
+  {
+   "id": "key-cloner",
+   "name": "Clonador de chaves",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Permite levar carros de luxo que ligam sem chave.",
+   "where": "Missão \"Clonando chaves e fazendo grana\".",
+   "missions": [
+    "clonin-keys-makin-gs"
+   ]
+  },
+  {
+   "id": "body-armor",
+   "name": "Colete à prova de balas",
+   "type": "Acessório",
+   "icon": "gear",
+   "text": "Protege contra tiros. Também existe um cheat que dá um colete."
+  },
+  {
+   "id": "metal-detector",
+   "name": "Detector de metais",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Acha objetos de metal por perto, inclusive debaixo d'água.",
+   "where": "Missão \"Island Dreams\".",
+   "missions": [
+    "island-dreams"
+   ]
+  },
+  {
+   "id": "headphones",
+   "name": "Fones de ouvido",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Comprados em lojas de eletrônicos."
+  },
+  {
+   "id": "flashlight",
+   "name": "Lanterna",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Ilumina lugares escuros.",
+   "where": "Missão \"Tá nervoso? Vai pescar\".",
+   "missions": [
+    "gone-fishing"
+   ]
+  },
+  {
+   "id": "masks",
+   "name": "Máscaras",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Escondem o rosto durante os crimes. São vendidas na Ammu-Nation e em lojas de roupa."
+  },
+  {
+   "id": "parachute",
+   "name": "Paraquedas",
+   "type": "Acessório",
+   "icon": "gear",
+   "text": "Para saltar de aviões e prédios. Também existe um cheat que dá um paraquedas."
+  },
+  {
+   "id": "snap-gun",
+   "name": "Pistola de destravar",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Destranca portas sem disparar o alarme. Yasmani entrega durante os trabalhos nas joalherias."
+  },
+  {
+   "id": "watches",
+   "name": "Relógios colecionáveis",
+   "type": "Colecionável",
+   "icon": "star",
+   "text": "Com 10 e com 20 relógios você libera os cheats que controlam a hora do dia."
+  },
+  {
+   "id": "cut-off-tool",
+   "name": "Serra de corte",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Corta as travas dos contêineres amarelos da Scoop.",
+   "where": "Missão \"Uma saída com os Heders\".",
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "slim-jim",
+   "name": "Slim jim",
+   "type": "Equipamento",
+   "icon": "tool",
+   "text": "Abre portas de carros sem quebrar o vidro nem disparar o alarme.",
+   "where": "Missão \"Moses\".",
+   "missions": [
+    "moses"
+   ]
+  },
+  {
+   "id": "fishing-rod",
+   "name": "Vara de pescar",
+   "type": "Acessório",
+   "icon": "gear",
+   "text": "Usada para pescar em vários pontos de Leonida. Pescar 100 peixes libera o cheat Olho de peixe."
+  },
+  {
+   "id": "zombix",
+   "name": "Zombix",
+   "type": "Saúde",
+   "icon": "heal",
+   "text": "Remédio vendido em lojas de conveniência que recupera a saúde. Faz menos efeito se usado demais."
+  }
+ ]
+}

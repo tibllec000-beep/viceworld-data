@@ -1,0 +1,5844 @@
+{
+ "source": "GTA Wiki (Fandom, CC BY-SA 3.0), GTABase and fan guides",
+ "sourceUrl": "https://gta.fandom.com/wiki/Vehicles_in_GTA_VI",
+ "vehicles": [
+  {
+   "id": "sp-1010-cheetah",
+   "name": "1010 Cheetah",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Grotti Cheetah painted by the artist 1010.",
+   "where": "Photograph the 5 1010 murals, then use code 1010 at Southside Storage. Missable."
+  },
+  {
+   "id": "1776-phantom",
+   "name": "1776 Phantom",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": ""
+  },
+  {
+   "id": "advertising-trailer",
+   "name": "Advertising Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "airgator-airboat-09",
+   "name": "Airgator Airboat 09",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Airgator. Can be spawned with a cheat."
+  },
+  {
+   "id": "sp-airgator-big-game-airboat",
+   "name": "Airgator Big Game Airboat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Emerald Springs, Kelly County.",
+   "map": 2671
+  },
+  {
+   "id": "sp-airgator-dr-sheehan-s-airboat",
+   "name": "Airgator Dr Sheehan's Airboat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Watson Bay, Mariana County.",
+   "map": 436
+  },
+  {
+   "id": "sp-airgator-kowaachobee-airboat",
+   "name": "Airgator Kowaachobee Airboat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Emerald Springs, Kelly County.",
+   "map": 2672
+  },
+  {
+   "id": "sp-airgator-naughty-boy-airboat",
+   "name": "Airgator Naughty Boy Airboat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Emerald Springs, Kelly County.",
+   "map": 472
+  },
+  {
+   "id": "sp-airgator-will-o-the-wisp-airboat",
+   "name": "Airgator Will o' the Wisp Airboat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Emerald Springs, Kelly County.",
+   "map": 2673
+  },
+  {
+   "id": "sp-albany-booty-bang-cavalcade",
+   "name": "Albany Booty Bang Cavalcade",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Southside, Vice-Dale County.",
+   "map": 2623
+  },
+  {
+   "id": "albany-buccaneer-1965",
+   "name": "Albany Buccaneer (1965)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Albany. Model year: 1965."
+  },
+  {
+   "id": "albany-cavalcade-xl",
+   "name": "Albany Cavalcade XL",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Albany."
+  },
+  {
+   "id": "sp-albany-cotton-candy-devanity",
+   "name": "Albany Cotton Candy Devanity",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Waning Sands, Leonard County.",
+   "map": 2557
+  },
+  {
+   "id": "albany-devanity-1959",
+   "name": "Albany Devanity (1959)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Albany. Model year: 1959."
+  },
+  {
+   "id": "sp-albany-driveshaft-devanity",
+   "name": "Albany Driveshaft Devanity",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Tallaloko, Lummox County.",
+   "map": 466
+  },
+  {
+   "id": "albany-emperor-1985",
+   "name": "Albany Emperor (1985)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Albany. Model year: 1985."
+  },
+  {
+   "id": "albany-hermes-1950",
+   "name": "Albany Hermes (1950)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Albany. Model year: 1950."
+  },
+  {
+   "id": "albany-manana-1977",
+   "name": "Albany Manana (1977)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Albany. Model year: 1977."
+  },
+  {
+   "id": "sp-albany-narcos-cavalcade",
+   "name": "Albany Narcos Cavalcade",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Waxman Island, Vice-Dale County.",
+   "map": 2542
+  },
+  {
+   "id": "albany-primo",
+   "name": "Albany Primo",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Albany."
+  },
+  {
+   "id": "sp-albany-sunrise-emperor",
+   "name": "Albany Sunrise Emperor",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Stockyard, Vice-Dale County or Decor District, Vice-Dale County.",
+   "map": 2636
+  },
+  {
+   "id": "sp-albany-teniente-manana",
+   "name": "Albany Teniente Manana",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 446
+  },
+  {
+   "id": "albany-v-str",
+   "name": "Albany V-STR",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Albany."
+  },
+  {
+   "id": "sp-albany-verdant-buccaneer",
+   "name": "Albany Verdant Buccaneer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Millport, Lummox County.",
+   "map": 404
+  },
+  {
+   "id": "aml-205",
+   "name": "AML 205",
+   "type": "Train",
+   "icon": "train",
+   "text": "Make: AML."
+  },
+  {
+   "id": "aml-c2",
+   "name": "AML C2",
+   "type": "Train",
+   "icon": "train",
+   "text": "Make: AML."
+  },
+  {
+   "id": "sp-annis-chameleon-elegy",
+   "name": "Annis Chameleon Elegy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Washington Beach, Vice-Dale County.",
+   "map": 2550
+  },
+  {
+   "id": "annis-elegy-1990",
+   "name": "Annis Elegy (1990)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Annis. Model year: 1990."
+  },
+  {
+   "id": "annis-hellion-1995",
+   "name": "Annis Hellion (1995)",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Annis. Model year: 1995.",
+   "where": "Rare vehicle. There is one here: Northeast of Tallaloko, Lummox County.",
+   "map": 406
+  },
+  {
+   "id": "ascot-paragon",
+   "name": "Ascot Paragon",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Ascot."
+  },
+  {
+   "id": "sp-ascot-queen-bee-paragon",
+   "name": "Ascot Queen Bee Paragon",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Waning Sands, Leonard County.",
+   "map": 2558
+  },
+  {
+   "id": "b3000-excavator",
+   "name": "B3000 Excavator",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": ""
+  },
+  {
+   "id": "baggage-trailer",
+   "name": "Baggage Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "bale-trailer",
+   "name": "Bale Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "benefactor-dubsta",
+   "name": "Benefactor Dubsta",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Benefactor."
+  },
+  {
+   "id": "sp-benefactor-fatstaks-dubsta",
+   "name": "Benefactor Fatstaks Dubsta",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waxman Island, Vice-Dale County.",
+   "map": 2544
+  },
+  {
+   "id": "sp-benefactor-gilded-dubsta",
+   "name": "Benefactor Gilded Dubsta",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waxman Island, Vice-Dale County.",
+   "map": 2545
+  },
+  {
+   "id": "sp-benefactor-lagoon-schafter",
+   "name": "Benefactor Lagoon Schafter",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Washington Beach, Vice-Dale County.",
+   "map": 2549
+  },
+  {
+   "id": "sp-benefactor-nightlight-schafer",
+   "name": "Benefactor Nightlight Schafer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Little Cuba, Vice-Dale County.",
+   "map": 453
+  },
+  {
+   "id": "sp-benefactor-red-queen-dubsta",
+   "name": "Benefactor Red Queen Dubsta",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Decor District, Vice-Dale County.",
+   "map": 2555
+  },
+  {
+   "id": "benefactor-schafter-s",
+   "name": "Benefactor Schafter S",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Benefactor."
+  },
+  {
+   "id": "benefactor-schafter-v12",
+   "name": "Benefactor Schafter V12",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Benefactor."
+  },
+  {
+   "id": "benefactor-schutzen",
+   "name": "Benefactor Schutzen",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Benefactor."
+  },
+  {
+   "id": "benefactor-spritz",
+   "name": "Benefactor Spritz",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Benefactor."
+  },
+  {
+   "id": "benefactor-xls",
+   "name": "Benefactor XLS",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Benefactor."
+  },
+  {
+   "id": "bf-bandito-1977",
+   "name": "BF Bandito (1977)",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: BF. Model year: 1977."
+  },
+  {
+   "id": "sp-bf-beer-buggy-bandito",
+   "name": "BF Beer Buggy Bandito",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Port Gellhorn, Kelly County.",
+   "map": 2590
+  },
+  {
+   "id": "sp-bf-blood-moon-bandito",
+   "name": "BF Blood Moon Bandito",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Hamlet, Vice-Dale County.",
+   "map": 438
+  },
+  {
+   "id": "bf-greta",
+   "name": "BF Greta",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: BF."
+  },
+  {
+   "id": "bf-injection-1973",
+   "name": "BF Injection (1973)",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: BF. Model year: 1973."
+  },
+  {
+   "id": "sp-bf-muckspreader-bandito",
+   "name": "BF Muckspreader Bandito",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 2620
+  },
+  {
+   "id": "sp-bf-sludge-wraith-injection",
+   "name": "BF Sludge Wraith Injection",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Ambrosia, Kelly County.",
+   "map": 465
+  },
+  {
+   "id": "blade-500",
+   "name": "Blade 500",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Blade."
+  },
+  {
+   "id": "boat-trailer",
+   "name": "Boat Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "bombora",
+   "name": "Bombora",
+   "type": "Boat",
+   "icon": "boat",
+   "text": ""
+  },
+  {
+   "id": "bottcher-015a",
+   "name": "Bottcher 015A",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Bottcher."
+  },
+  {
+   "id": "bottcher-020",
+   "name": "Bottcher 020",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Bottcher."
+  },
+  {
+   "id": "bottcher-buzzard",
+   "name": "Bottcher Buzzard",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Bottcher."
+  },
+  {
+   "id": "sp-bottcher-meteor-duster",
+   "name": "Bottcher Meteor Duster",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of West Kalaga, Kelly County.",
+   "map": 2585
+  },
+  {
+   "id": "box-trailer",
+   "name": "Box Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "sp-bravado-acid-youga",
+   "name": "Bravado Acid Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Capri, Kelly County.",
+   "map": 2592
+  },
+  {
+   "id": "sp-bravado-allegiance-dorado",
+   "name": "Bravado Allegiance Dorado",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 2655
+  },
+  {
+   "id": "sp-bravado-alpha-bison",
+   "name": "Bravado Alpha Bison",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Tallaloko, Lummox County.",
+   "map": 408
+  },
+  {
+   "id": "bravado-aphid",
+   "name": "Bravado Aphid",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "bravado-banshee",
+   "name": "Bravado Banshee",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Bravado. Can be spawned with a cheat."
+  },
+  {
+   "id": "bravado-bison",
+   "name": "Bravado Bison",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "bravado-bison-1800",
+   "name": "Bravado Bison 1800",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "bravado-bison-3800",
+   "name": "Bravado Bison 3800",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "bravado-bison-900-1995",
+   "name": "Bravado Bison 900 (1995)",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Bravado. Model year: 1995."
+  },
+  {
+   "id": "bravado-bogan",
+   "name": "Bravado Bogan",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "bravado-buffalo-2007",
+   "name": "Bravado Buffalo (2007)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Bravado. Model year: 2007."
+  },
+  {
+   "id": "bravado-buffalo-2019",
+   "name": "Bravado Buffalo (2019)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Bravado. Model year: 2019."
+  },
+  {
+   "id": "sp-bravado-bullion-gauntlet",
+   "name": "Bravado Bullion Gauntlet",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Millport, Lummox County.",
+   "map": 2573
+  },
+  {
+   "id": "sp-bravado-circles-of-hell-youga",
+   "name": "Bravado Circles of Hell Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Port Gellhorn, Kelly County.",
+   "map": 411
+  },
+  {
+   "id": "sp-bravado-copperheads-gauntlet",
+   "name": "Bravado Copperheads Gauntlet",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 461
+  },
+  {
+   "id": "sp-bravado-devil-s-rope-gauntlet",
+   "name": "Bravado Devil's Rope Gauntlet",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 473
+  },
+  {
+   "id": "bravado-dorado",
+   "name": "Bravado Dorado",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "sp-bravado-driveshaft-banshee",
+   "name": "Bravado Driveshaft Banshee",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 2621
+  },
+  {
+   "id": "sp-bravado-driveshaft-gauntlet",
+   "name": "Bravado Driveshaft Gauntlet",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Grayson, Lummox County.",
+   "map": 2581
+  },
+  {
+   "id": "sp-bravado-driveshaft-youga",
+   "name": "Bravado Driveshaft Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Millport, Lummox County.",
+   "map": 2571
+  },
+  {
+   "id": "sp-bravado-elven-queen-youga",
+   "name": "Bravado Elven Queen Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Capri, Kelly County.",
+   "map": 418
+  },
+  {
+   "id": "sp-bravado-gator-shack-bison",
+   "name": "Bravado Gator Shack Bison",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Grassrivers, Mariana County.",
+   "map": 2604
+  },
+  {
+   "id": "bravado-gauntlet-custom-1969",
+   "name": "Bravado Gauntlet Custom (1969)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Bravado. Model year: 1969."
+  },
+  {
+   "id": "bravado-gauntlet-hellfire",
+   "name": "Bravado Gauntlet Hellfire",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "bravado-gresley-xt",
+   "name": "Bravado Gresley XT",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "sp-bravado-interdimensional-youga",
+   "name": "Bravado Interdimensional Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Grayson, Lummox County.",
+   "map": 2584
+  },
+  {
+   "id": "sp-bravado-king-of-swing-youga",
+   "name": "Bravado King of Swing Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Watson Bay, Mariana County.",
+   "map": 2610
+  },
+  {
+   "id": "bravado-sojourn",
+   "name": "Bravado Sojourn",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "bravado-swamp-blaster",
+   "name": "Bravado Swamp Blaster",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: Bravado."
+  },
+  {
+   "id": "sp-bravado-third-eye-youga",
+   "name": "Bravado Third Eye Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Grayson, Lummox County.",
+   "map": 20
+  },
+  {
+   "id": "sp-bravado-tropic-dawn-youga",
+   "name": "Bravado Tropic Dawn Youga",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Key Lento, Mariana County.",
+   "map": 443
+  },
+  {
+   "id": "bravado-youga-1974",
+   "name": "Bravado Youga (1974)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Bravado. Model year: 1974."
+  },
+  {
+   "id": "bravado-youga-xl-1979",
+   "name": "Bravado Youga XL (1979)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Bravado. Model year: 1979."
+  },
+  {
+   "id": "brute-boxville",
+   "name": "Brute Boxville",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Brute.",
+   "where": "Rare vehicle. There is one here: Northeast of Waning Sands, Leonard County.",
+   "map": 401
+  },
+  {
+   "id": "sp-brute-cherry-popper-boxville",
+   "name": "Brute Cherry Popper Boxville",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Watson Bay, Mariana County.",
+   "map": 433
+  },
+  {
+   "id": "brute-police-riot",
+   "name": "Brute Police Riot",
+   "type": "Emergency",
+   "icon": "emergency",
+   "text": "Make: Brute."
+  },
+  {
+   "id": "brute-rental-bus",
+   "name": "Brute Rental Bus",
+   "type": "Transport",
+   "icon": "bus",
+   "text": "Make: Brute."
+  },
+  {
+   "id": "brute-ripley",
+   "name": "Brute Ripley",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": "Make: Brute."
+  },
+  {
+   "id": "brute-taco-van",
+   "name": "Brute Taco Van",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": "Make: Brute."
+  },
+  {
+   "id": "sp-buckingham-atlantic-volatus",
+   "name": "Buckingham Atlantic Volatus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "VCIA, Vice-Dale County.",
+   "map": 2626
+  },
+  {
+   "id": "sp-buckingham-bourbon-windsor",
+   "name": "Buckingham Bourbon Windsor",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 456
+  },
+  {
+   "id": "sp-buckingham-cellerica-shamal",
+   "name": "Buckingham Cellerica Shamal",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Belville, Leonard County.",
+   "map": 2661
+  },
+  {
+   "id": "sp-buckingham-diamond-jubilee",
+   "name": "Buckingham Diamond Jubilee",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Decor District, Vice-Dale County or West of Capri, Mariana County.",
+   "map": 2556
+  },
+  {
+   "id": "sp-buckingham-dragonfly-volatus",
+   "name": "Buckingham Dragonfly Volatus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Downtown, Vice-Dale County.",
+   "map": 2627
+  },
+  {
+   "id": "sp-buckingham-gilf-windsor",
+   "name": "Buckingham Gilf Windsor",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Capri, Mariana County.",
+   "map": 2594
+  },
+  {
+   "id": "sp-buckingham-gold-scarab-windsor",
+   "name": "Buckingham Gold Scarab Windsor",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waning Sands, Leonard County.",
+   "map": 2559
+  },
+  {
+   "id": "buckingham-jubilee",
+   "name": "Buckingham Jubilee",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Buckingham."
+  },
+  {
+   "id": "buckingham-maverick",
+   "name": "Buckingham Maverick",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Buckingham."
+  },
+  {
+   "id": "sp-buckingham-princess-jubilee",
+   "name": "Buckingham Princess Jubilee",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Bayside, Vice-Dale County.",
+   "map": 2645
+  },
+  {
+   "id": "buckingham-shamal",
+   "name": "Buckingham Shamal",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Buckingham."
+  },
+  {
+   "id": "buckingham-supervolito",
+   "name": "Buckingham SuperVolito",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Buckingham."
+  },
+  {
+   "id": "buckingham-swift",
+   "name": "Buckingham Swift",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Buckingham."
+  },
+  {
+   "id": "buckingham-valkyrie",
+   "name": "Buckingham Valkyrie",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Buckingham."
+  },
+  {
+   "id": "buckingham-volatus",
+   "name": "Buckingham Volatus",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Buckingham.",
+   "where": "Rare vehicle. There is one here: East of Tallaloko, Lummox County.",
+   "map": 405
+  },
+  {
+   "id": "buckingham-windsor-drop",
+   "name": "Buckingham Windsor Drop",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Buckingham."
+  },
+  {
+   "id": "calder",
+   "name": "Calder",
+   "type": "Boat",
+   "icon": "boat",
+   "text": ""
+  },
+  {
+   "id": "sp-calder-ambergris-torlan",
+   "name": "Calder Ambergris Torlan",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Waning Sands, Leonard County.",
+   "map": 2564
+  },
+  {
+   "id": "calder-dibnah",
+   "name": "Calder Dibnah",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Calder."
+  },
+  {
+   "id": "sp-calder-dot-matrix-dibnah",
+   "name": "Calder Dot Matrix Dibnah",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Stockyard, Vice-Dale County.",
+   "map": 2640
+  },
+  {
+   "id": "calder-marquis",
+   "name": "Calder Marquis",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Calder."
+  },
+  {
+   "id": "sp-calder-mosaic-dibnah",
+   "name": "Calder Mosaic Dibnah",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Vice-Dale County.",
+   "map": 2647
+  },
+  {
+   "id": "sp-calder-ocean-pearl-cb69",
+   "name": "Calder Ocean Pearl CB69",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Tequesta, Vice-Dale County.",
+   "map": 2649
+  },
+  {
+   "id": "calder-shasa",
+   "name": "Calder Shasa",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Calder."
+  },
+  {
+   "id": "calder-torlan",
+   "name": "Calder Torlan",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Calder."
+  },
+  {
+   "id": "calder-yakuruna",
+   "name": "Calder Yakuruna",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Calder."
+  },
+  {
+   "id": "sp-camus-black-moth-kamacho",
+   "name": "Camus Black Moth Kamacho",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Watson Bay, Mariana County.",
+   "map": 431
+  },
+  {
+   "id": "canis-crawler-1982",
+   "name": "Canis Crawler (1982)",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Canis. Model year: 1982."
+  },
+  {
+   "id": "sp-canis-gunrunner-kamacho",
+   "name": "Canis Gunrunner Kamacho",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Balsero, Vice-Dale County.",
+   "map": 475
+  },
+  {
+   "id": "canis-kamacho",
+   "name": "Canis Kamacho",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Canis."
+  },
+  {
+   "id": "canis-mesa",
+   "name": "Canis Mesa",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Canis."
+  },
+  {
+   "id": "sp-canis-nancy-s-crawler",
+   "name": "Canis Nancy's Crawler",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of West Kalaga, Lummox County.",
+   "map": 7
+  },
+  {
+   "id": "car-trailer",
+   "name": "Car Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "cartright-biff",
+   "name": "Cartright Biff",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: Cartright."
+  },
+  {
+   "id": "cartright-hauler",
+   "name": "Cartright Hauler",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: Cartright."
+  },
+  {
+   "id": "clarion",
+   "name": "Clarion",
+   "type": "Boat",
+   "icon": "boat",
+   "text": ""
+  },
+  {
+   "id": "sp-classique-apocalypse-stallion",
+   "name": "Classique Apocalypse Stallion",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Tallaloko, Lummox County.",
+   "map": 2574
+  },
+  {
+   "id": "sp-classique-emancipator-stallion",
+   "name": "Classique Emancipator Stallion",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Ambrosia, Kelly County.",
+   "map": 463
+  },
+  {
+   "id": "sp-classique-rampant-stallion",
+   "name": "Classique Rampant Stallion",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Waning Sands, Leonard County.",
+   "map": 2566
+  },
+  {
+   "id": "classique-stallion-1968",
+   "name": "Classique Stallion (1968)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Classique. Model year: 1968."
+  },
+  {
+   "id": "coil-raiden",
+   "name": "Coil Raiden",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Coil."
+  },
+  {
+   "id": "container-trailer",
+   "name": "Container Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "crest-kayak",
+   "name": "Crest Kayak",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Crest."
+  },
+  {
+   "id": "decker-crake",
+   "name": "Decker Crake",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Decker."
+  },
+  {
+   "id": "declasse-akane",
+   "name": "Declasse Akane",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Declasse."
+  },
+  {
+   "id": "declasse-ambulance",
+   "name": "Declasse Ambulance",
+   "type": "Emergency",
+   "icon": "emergency",
+   "text": "Make: Declasse."
+  },
+  {
+   "id": "sp-declasse-applesauce-bobcat",
+   "name": "Declasse Applesauce Bobcat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Grayson, Kelly County.",
+   "map": 2587
+  },
+  {
+   "id": "sp-declasse-battler-picador",
+   "name": "Declasse Battler Picador",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Capri, Kelly County.",
+   "map": 2602
+  },
+  {
+   "id": "sp-declasse-beach-candy-bobcat",
+   "name": "Declasse Beach Candy Bobcat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Grassrivers, Mariana County.",
+   "map": 427
+  },
+  {
+   "id": "sp-declasse-blue-silk-walton",
+   "name": "Declasse Blue Silk Walton",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of La Perle, Vice-Dale County.",
+   "map": 2667
+  },
+  {
+   "id": "declasse-bobcat-500-1955",
+   "name": "Declasse Bobcat 500 (1955)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1955."
+  },
+  {
+   "id": "declasse-bobcat-xl-1984",
+   "name": "Declasse Bobcat XL (1984)",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Declasse. Model year: 1984."
+  },
+  {
+   "id": "sp-declasse-broken-oat-bobcat",
+   "name": "Declasse Broken Oat Bobcat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Millport, Leonard County.",
+   "map": 2650
+  },
+  {
+   "id": "sp-declasse-bugstars-burrito",
+   "name": "Declasse Bugstars Burrito",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Capri, Mariana County or Decor District, Vice-Dale County.",
+   "map": 423
+  },
+  {
+   "id": "declasse-burrito-1998",
+   "name": "Declasse Burrito (1998)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Declasse. Model year: 1998."
+  },
+  {
+   "id": "sp-declasse-caliente-picador",
+   "name": "Declasse Caliente Picador",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Watson Bay, Mariana County.",
+   "map": 434
+  },
+  {
+   "id": "sp-declasse-cousin-carlo-s-akane",
+   "name": "Declasse Cousin Carlo's Akane",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Key Lento, Mariana County.",
+   "map": 440
+  },
+  {
+   "id": "declasse-d7700",
+   "name": "Declasse D7700",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: Declasse."
+  },
+  {
+   "id": "sp-declasse-flamingo-bobcat",
+   "name": "Declasse Flamingo Bobcat",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Capri, Mariana County.",
+   "map": 2679
+  },
+  {
+   "id": "sp-declasse-flower-powered-rancher",
+   "name": "Declasse Flower Powered Rancher",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Tallaloko, Lummox County.",
+   "map": 467
+  },
+  {
+   "id": "sp-declasse-fruit-outlet-walton",
+   "name": "Declasse Fruit Outlet Walton",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Port Gellhorn, Kelly County.",
+   "map": 415
+  },
+  {
+   "id": "sp-declasse-ghosts-exposed-parkland",
+   "name": "Declasse Ghosts Exposed Parkland",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Capri, Mariana County.",
+   "map": 422
+  },
+  {
+   "id": "declasse-granger",
+   "name": "Declasse Granger",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Declasse."
+  },
+  {
+   "id": "declasse-granger-3600lx",
+   "name": "Declasse Granger 3600LX",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Declasse."
+  },
+  {
+   "id": "sp-declasse-gravekeeper-walton",
+   "name": "Declasse Gravekeeper Walton",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Grayson, Lummox County.",
+   "map": 2582
+  },
+  {
+   "id": "declasse-impaler-1980",
+   "name": "Declasse Impaler (1980)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1980."
+  },
+  {
+   "id": "declasse-impaler-2020",
+   "name": "Declasse Impaler (2020)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 2020."
+  },
+  {
+   "id": "declasse-impaler-sz-1995",
+   "name": "Declasse Impaler SZ (1995)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1995."
+  },
+  {
+   "id": "declasse-mamba-gt-1964",
+   "name": "Declasse Mamba GT (1964)",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Declasse. Model year: 1964."
+  },
+  {
+   "id": "sp-declasse-martha-s-vamos",
+   "name": "Declasse Martha's Vamos",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Bonanza, Lummox County.",
+   "map": 3
+  },
+  {
+   "id": "sp-declasse-mountain-yosemite",
+   "name": "Declasse Mountain Yosemite",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Watson Bay, Mariana County.",
+   "map": 432
+  },
+  {
+   "id": "declasse-parkland-1971",
+   "name": "Declasse Parkland (1971)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1971."
+  },
+  {
+   "id": "declasse-picador-1972",
+   "name": "Declasse Picador (1972)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1972."
+  },
+  {
+   "id": "sp-declasse-pink-gin-tulip",
+   "name": "Declasse Pink Gin Tulip",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "La Perle, Vice-Dale County.",
+   "map": 454
+  },
+  {
+   "id": "declasse-rancher-1986",
+   "name": "Declasse Rancher (1986)",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Declasse. Model year: 1986."
+  },
+  {
+   "id": "sp-declasse-red-apple-orchard-rancher",
+   "name": "Declasse Red Apple Orchard Rancher",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Grayson, Kelly County.",
+   "map": 31
+  },
+  {
+   "id": "sp-declasse-seaform-picador",
+   "name": "Declasse Seaform Picador",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Washington Beach, Vice-Dale County.",
+   "map": 2551
+  },
+  {
+   "id": "sp-declasse-truther-burrito",
+   "name": "Declasse Truther Burrito",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Millport, Lummox County.",
+   "map": 402
+  },
+  {
+   "id": "declasse-tulip-1972",
+   "name": "Declasse Tulip (1972)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1972."
+  },
+  {
+   "id": "declasse-tulip-m-100-1978",
+   "name": "Declasse Tulip M-100 (1978)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1978."
+  },
+  {
+   "id": "sp-declasse-twinstripe-vigero",
+   "name": "Declasse Twinstripe Vigero",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Key Lento, Mariana County.",
+   "map": 2612
+  },
+  {
+   "id": "declasse-vamos-1974",
+   "name": "Declasse Vamos (1974)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1974."
+  },
+  {
+   "id": "declasse-vigero-zx-convertible",
+   "name": "Declasse Vigero ZX Convertible",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Declasse."
+  },
+  {
+   "id": "declasse-walton-1981",
+   "name": "Declasse Walton (1981)",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Declasse. Model year: 1981."
+  },
+  {
+   "id": "declasse-yosemite-1967",
+   "name": "Declasse Yosemite (1967)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Declasse. Model year: 1967."
+  },
+  {
+   "id": "declasse-yosemite-1500",
+   "name": "Declasse Yosemite 1500",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Declasse."
+  },
+  {
+   "id": "del-perro-erode",
+   "name": "Del Perro Erode",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Del Perro."
+  },
+  {
+   "id": "sp-del-perro-midsummer-erode",
+   "name": "Del Perro Midsummer Erode",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Bonanza, Lummox County.",
+   "map": 5
+  },
+  {
+   "id": "del-perro-scorcher",
+   "name": "Del Perro Scorcher",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Del Perro.",
+   "where": "Rare vehicle. There is one here: Northeast of Tallaloko, Lummox County.",
+   "map": 407
+  },
+  {
+   "id": "deviant-1972",
+   "name": "Deviant (1972)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Model year: 1972."
+  },
+  {
+   "id": "dingus-como",
+   "name": "Dingus Como",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Dingus."
+  },
+  {
+   "id": "dingus-garda",
+   "name": "Dingus Garda",
+   "type": "Emergency",
+   "icon": "emergency",
+   "text": "Make: Dingus."
+  },
+  {
+   "id": "dingus-nepa",
+   "name": "Dingus Nepa",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Dingus."
+  },
+  {
+   "id": "dinka-blista-1985",
+   "name": "Dinka Blista (1985)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Dinka. Model year: 1985."
+  },
+  {
+   "id": "dinka-chavos-xs",
+   "name": "Dinka Chavos XS",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Dinka."
+  },
+  {
+   "id": "dinka-double-t",
+   "name": "Dinka Double-T",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Dinka."
+  },
+  {
+   "id": "dinka-enduro-1972",
+   "name": "Dinka Enduro (1972)",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Dinka. Model year: 1972."
+  },
+  {
+   "id": "sp-dinka-flipside-enduro",
+   "name": "Dinka Flipside Enduro",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West Kalaga, Lummox County.",
+   "map": 2676
+  },
+  {
+   "id": "dinka-sugoi",
+   "name": "Dinka Sugoi",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Dinka."
+  },
+  {
+   "id": "dinka-verus",
+   "name": "Dinka Verus",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Dinka.",
+   "where": "Rare vehicle. There is one here: Southeast of Grayson, Lummox County.",
+   "map": 410
+  },
+  {
+   "id": "dump",
+   "name": "Dump",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": ""
+  },
+  {
+   "id": "dundreary-arcturus-1993",
+   "name": "Dundreary Arcturus (1993)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Dundreary. Model year: 1993."
+  },
+  {
+   "id": "sp-dundreary-cherry-bomb-chino",
+   "name": "Dundreary Cherry Bomb Chino",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Little Cuba, Vice-Dale County.",
+   "map": 452
+  },
+  {
+   "id": "dundreary-chino-1965",
+   "name": "Dundreary Chino (1965)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Dundreary. Model year: 1965."
+  },
+  {
+   "id": "dundreary-landstalker-xl",
+   "name": "Dundreary Landstalker XL",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Dundreary."
+  },
+  {
+   "id": "emperor-sultan",
+   "name": "Emperor Sultan",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Emperor."
+  },
+  {
+   "id": "emperor-vectre",
+   "name": "Emperor Vectre",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Emperor."
+  },
+  {
+   "id": "endurex-aerobike",
+   "name": "Endurex Aerobike",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Endurex."
+  },
+  {
+   "id": "fathom-fr36",
+   "name": "Fathom FR36",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Fathom."
+  },
+  {
+   "id": "sp-felipe-s-impaler",
+   "name": "Felipe's Impaler",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Felipe's car.",
+   "where": "Reward for sparing Felipe in the optional mission \"Bad Driver!\". Missable."
+  },
+  {
+   "id": "food-trailer",
+   "name": "Food Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "freight-car",
+   "name": "Freight Car",
+   "type": "Train",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "freight-train",
+   "name": "Freight Train",
+   "type": "Train",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "fuel-trailer",
+   "name": "Fuel Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "gallivanter-baller",
+   "name": "Gallivanter Baller",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Gallivanter."
+  },
+  {
+   "id": "gallivanter-baller-st-d",
+   "name": "Gallivanter Baller ST-D",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Gallivanter."
+  },
+  {
+   "id": "sp-gallivanter-big-shot-baller-std",
+   "name": "Gallivanter Big Shot Baller-STD",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Washington Beach, Vice-Dale County.",
+   "map": 2553
+  },
+  {
+   "id": "sp-gallivanter-pink-sunset-baller",
+   "name": "Gallivanter Pink Sunset Baller",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Belville, Leonard County.",
+   "map": 2663
+  },
+  {
+   "id": "generator-trailer",
+   "name": "Generator Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "gooseneck-trailer",
+   "name": "Gooseneck Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "grain-trailer",
+   "name": "Grain Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "sp-granforma-tsunami-zorrusso",
+   "name": "Granforma Tsunami Zorrusso",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Southside, Vice-Dale County.",
+   "map": 448
+  },
+  {
+   "id": "granforma-zorrusso",
+   "name": "Granforma Zorrusso",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Granforma."
+  },
+  {
+   "id": "grotti-carbonizzare",
+   "name": "Grotti Carbonizzare",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Grotti."
+  },
+  {
+   "id": "grotti-cheetah-1995",
+   "name": "Grotti Cheetah (1995)",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Grotti. Model year: 1995."
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "name": "Grotti Itali RSX",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Grotti."
+  },
+  {
+   "id": "sp-grotti-status-rsx",
+   "name": "Grotti Status RSX",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Port Gellhorn, Kelly County.",
+   "map": 2675
+  },
+  {
+   "id": "hauners-apc",
+   "name": "Hauners APC",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Hauners."
+  },
+  {
+   "id": "hauners-brigade",
+   "name": "Hauners Brigade",
+   "type": "Emergency",
+   "icon": "emergency",
+   "text": "Make: Hauners."
+  },
+  {
+   "id": "hauners-cargobob",
+   "name": "Hauners Cargobob",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Hauners."
+  },
+  {
+   "id": "hauners-p-996-lazer",
+   "name": "Hauners P-996 Lazer",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Hauners. Can be spawned with a cheat."
+  },
+  {
+   "id": "hauners-rhino-tank",
+   "name": "Hauners Rhino Tank",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Hauners. Can be spawned with a cheat."
+  },
+  {
+   "id": "hauners-ridgway",
+   "name": "Hauners Ridgway",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Hauners.",
+   "where": "Rare vehicle. There is one here: Grassrivers, Mariana County.",
+   "map": 426
+  },
+  {
+   "id": "hulls-flatdeck",
+   "name": "Hulls Flatdeck",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Hulls."
+  },
+  {
+   "id": "hulls-pontoon",
+   "name": "Hulls Pontoon",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Hulls."
+  },
+  {
+   "id": "hulls-sea-enchantress",
+   "name": "Hulls Sea Enchantress",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Hulls."
+  },
+  {
+   "id": "hulls-seacab",
+   "name": "Hulls Seacab",
+   "type": "Transport",
+   "icon": "bus",
+   "text": "Make: Hulls."
+  },
+  {
+   "id": "hvy-airtug",
+   "name": "HVY Airtug",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": "Make: HVY."
+  },
+  {
+   "id": "hvy-bulldozer",
+   "name": "HVY Bulldozer",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Make: HVY. Can be spawned with a cheat."
+  },
+  {
+   "id": "hvy-wastelander",
+   "name": "HVY Wastelander",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: HVY."
+  },
+  {
+   "id": "immortal-bmx",
+   "name": "Immortal BMX",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Immortal."
+  },
+  {
+   "id": "sp-imponte-bloodbath-phoenix",
+   "name": "Imponte Bloodbath Phoenix",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Peacock Bay, Vice-Dale County.",
+   "map": 450
+  },
+  {
+   "id": "imponte-phoenix-1977",
+   "name": "Imponte Phoenix (1977)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Imponte. Model year: 1977."
+  },
+  {
+   "id": "imponte-ruiner-1982",
+   "name": "Imponte Ruiner (1982)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Imponte. Model year: 1982."
+  },
+  {
+   "id": "sp-imponte-soaring-phoenix",
+   "name": "Imponte Soaring Phoenix",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Watson Bay, Mariana County.",
+   "map": 2605
+  },
+  {
+   "id": "sp-imponte-turbo-ruiner",
+   "name": "Imponte Turbo Ruiner",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Key Lento, Mariana County.",
+   "map": 2616
+  },
+  {
+   "id": "inflatable-flamingo",
+   "name": "Inflatable Flamingo",
+   "type": "Other",
+   "icon": "other",
+   "text": "Can be spawned with a cheat."
+  },
+  {
+   "id": "inflatable-tow-ring",
+   "name": "Inflatable Tow Ring",
+   "type": "Other",
+   "icon": "other",
+   "text": ""
+  },
+  {
+   "id": "interstate-ambulance",
+   "name": "Interstate Ambulance",
+   "type": "Emergency",
+   "icon": "emergency",
+   "text": "Make: Interstate. Can be spawned with a cheat."
+  },
+  {
+   "id": "interstate-benson-1997",
+   "name": "Interstate Benson (1997)",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: Interstate. Model year: 1997."
+  },
+  {
+   "id": "interstate-stockade-1999",
+   "name": "Interstate Stockade (1999)",
+   "type": "Emergency",
+   "icon": "emergency",
+   "text": "Make: Interstate. Model year: 1999."
+  },
+  {
+   "id": "interstate-yankee-1980",
+   "name": "Interstate Yankee (1980)",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": "Make: Interstate. Model year: 1980."
+  },
+  {
+   "id": "invetero-coquette",
+   "name": "Invetero Coquette",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Invetero."
+  },
+  {
+   "id": "invetero-coquette-1964",
+   "name": "Invetero Coquette (1964)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Invetero. Model year: 1964."
+  },
+  {
+   "id": "invetero-coquette-d10",
+   "name": "Invetero Coquette D10",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Invetero."
+  },
+  {
+   "id": "sp-invetero-dubliette-coquette",
+   "name": "Invetero Dubliette Coquette",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "La Perle, Vice-Dale County.",
+   "map": 2665
+  },
+  {
+   "id": "sp-invetero-enforcer-coquette",
+   "name": "Invetero Enforcer Coquette",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Capri, Mariana County.",
+   "map": 421
+  },
+  {
+   "id": "sp-invetero-spiderweb-coquette",
+   "name": "Invetero Spiderweb Coquette",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Key Lento, Mariana County.",
+   "map": 2618
+  },
+  {
+   "id": "sp-invetero-vice-vinyl-coquette",
+   "name": "Invetero Vice Vinyl Coquette",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Waxman Island, Vice-Dale County.",
+   "map": 2643
+  },
+  {
+   "id": "jack-sheepe-fieldmaster-1999",
+   "name": "Jack Sheepe Fieldmaster (1999)",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Make: Jack Sheepe. Model year: 1999."
+  },
+  {
+   "id": "sp-jobuilt-1776-phantom",
+   "name": "Jobuilt 1776 Phantom",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Ambrosia, Kelly County.",
+   "map": 2657
+  },
+  {
+   "id": "jobuilt-mb2-10",
+   "name": "JoBuilt MB2-10",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: JoBuilt."
+  },
+  {
+   "id": "jobuilt-phantom-custom-1981",
+   "name": "JoBuilt Phantom Custom (1981)",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: JoBuilt. Model year: 1981."
+  },
+  {
+   "id": "jobuilt-rubble",
+   "name": "JoBuilt Rubble",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: JoBuilt."
+  },
+  {
+   "id": "karin-allander",
+   "name": "Karin Allander",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Karin."
+  },
+  {
+   "id": "karin-asterope-gz",
+   "name": "Karin Asterope GZ",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Karin."
+  },
+  {
+   "id": "sp-karin-busted-cheater-rebel",
+   "name": "Karin Busted Cheater Rebel",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Port Gellhorn, Kelly County.",
+   "map": 414
+  },
+  {
+   "id": "karin-contender",
+   "name": "Karin Contender",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Karin."
+  },
+  {
+   "id": "karin-feroci-1998",
+   "name": "Karin Feroci (1998)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Karin. Model year: 1998."
+  },
+  {
+   "id": "karin-futo-1985",
+   "name": "Karin Futo (1985)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Karin. Model year: 1985."
+  },
+  {
+   "id": "karin-intruder",
+   "name": "Karin Intruder",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Karin."
+  },
+  {
+   "id": "karin-rebel-1984",
+   "name": "Karin Rebel (1984)",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Karin. Model year: 1984."
+  },
+  {
+   "id": "sp-karin-trash-rebel",
+   "name": "Karin Trash Rebel",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 2656
+  },
+  {
+   "id": "karin-vivanite",
+   "name": "Karin Vivanite",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Karin."
+  },
+  {
+   "id": "kit-car",
+   "name": "Kit Car",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": ""
+  },
+  {
+   "id": "lapwing-300-h",
+   "name": "Lapwing 300-H",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Lapwing."
+  },
+  {
+   "id": "sp-lapwing-blazing-mallard",
+   "name": "Lapwing Blazing Mallard",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Grassrivers, Mariana County.",
+   "map": 2678
+  },
+  {
+   "id": "sp-lapwing-booty-bang-nimbus",
+   "name": "Lapwing Booty Bang Nimbus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of VCIA, Vice-Dale County.",
+   "map": 2628
+  },
+  {
+   "id": "lapwing-mallard",
+   "name": "Lapwing Mallard",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Lapwing. Can be spawned with a cheat."
+  },
+  {
+   "id": "lapwing-mammatus",
+   "name": "Lapwing Mammatus",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Lapwing."
+  },
+  {
+   "id": "lapwing-nimbus",
+   "name": "Lapwing Nimbus",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Lapwing."
+  },
+  {
+   "id": "sp-lapwing-pussycat-mammatus",
+   "name": "Lapwing Pussycat Mammatus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Hamlet, Mariana County.",
+   "map": 2619
+  },
+  {
+   "id": "sp-lapwing-silver-bullet-mallard",
+   "name": "Lapwing Silver Bullet Mallard",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Port Gellhorn, Kelly County.",
+   "map": 2588
+  },
+  {
+   "id": "sp-lapwing-stolen-valor-300-h",
+   "name": "Lapwing Stolen Valor 300-H",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Grassrivers, Mariana County.",
+   "map": 428
+  },
+  {
+   "id": "lapwing-streamer-216-c",
+   "name": "Lapwing Streamer 216-C",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Lapwing."
+  },
+  {
+   "id": "lcc-avarus",
+   "name": "LCC Avarus",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: LCC."
+  },
+  {
+   "id": "sp-lcc-final-chapter-avarus",
+   "name": "LCC Final Chapter Avarus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 2654
+  },
+  {
+   "id": "sp-lcc-hellraiser-avarus",
+   "name": "LCC Hellraiser Avarus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Millport, Lummox County.",
+   "map": 2572
+  },
+  {
+   "id": "sp-lcc-midnight-sun-avarus",
+   "name": "LCC Midnight Sun Avarus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 445
+  },
+  {
+   "id": "sp-lcc-monarch-avarus",
+   "name": "LCC Monarch Avarus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Ambrosia, Leonard County.",
+   "map": 460
+  },
+  {
+   "id": "lifta",
+   "name": "Lifta",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": ""
+  },
+  {
+   "id": "livestock-trailer",
+   "name": "Livestock Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "sp-lure-predator-cold-case-l35p",
+   "name": "Lure Predator Cold Case L35P",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Watson Bay, Mariana County.",
+   "map": 2611
+  },
+  {
+   "id": "lure-predator-l20s",
+   "name": "Lure Predator L20S",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Lure."
+  },
+  {
+   "id": "lure-predator-l35p",
+   "name": "Lure Predator L35P",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Lure."
+  },
+  {
+   "id": "sp-lure-predator-rainbow-ripple-l20s",
+   "name": "Lure Predator Rainbow Ripple L20S",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Key Lento, Mariana County.",
+   "map": 439
+  },
+  {
+   "id": "sp-maibatsu-blue-drake-penumbra",
+   "name": "Maibatsu Blue Drake Penumbra",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 2651
+  },
+  {
+   "id": "maibatsu-boomazoom",
+   "name": "Maibatsu Boomazoom",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Maibatsu. Can be spawned with a cheat."
+  },
+  {
+   "id": "maibatsu-caddy",
+   "name": "Maibatsu Caddy",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": "Make: Maibatsu."
+  },
+  {
+   "id": "maibatsu-caddy-1982",
+   "name": "Maibatsu Caddy (1982)",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": "Make: Maibatsu. Model year: 1982."
+  },
+  {
+   "id": "sp-maibatsu-camo-caddy",
+   "name": "Maibatsu Camo Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Emerald Springs, Kelly County.",
+   "map": 2669
+  },
+  {
+   "id": "sp-maibatsu-celebration-caddy",
+   "name": "Maibatsu Celebration Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Millport, Leonard County.",
+   "map": 2570
+  },
+  {
+   "id": "sp-maibatsu-donk-boomazoom",
+   "name": "Maibatsu Donk Boomazoom",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waning Sands, Leonard County.",
+   "map": 2561
+  },
+  {
+   "id": "sp-maibatsu-donk-caddy",
+   "name": "Maibatsu Donk Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waning Sands, Leonard County.",
+   "map": 2562
+  },
+  {
+   "id": "sp-maibatsu-glamor-caddy",
+   "name": "Maibatsu Glamor Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Waning Sands, Leonard County.",
+   "map": 2567
+  },
+  {
+   "id": "sp-maibatsu-independence-boomazoom",
+   "name": "Maibatsu Independence Boomazoom",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 2658
+  },
+  {
+   "id": "maibatsu-iota",
+   "name": "Maibatsu Iota",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: Maibatsu."
+  },
+  {
+   "id": "sp-maibatsu-jackals-sanchez",
+   "name": "Maibatsu Jackals Sanchez",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Waning Sands, Leonard County.",
+   "map": 2568
+  },
+  {
+   "id": "sp-maibatsu-lowrider-boomazoom",
+   "name": "Maibatsu Lowrider Boomazoom",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waning Sands, Leonard County.",
+   "map": 2563
+  },
+  {
+   "id": "sp-maibatsu-lowrider-caddy",
+   "name": "Maibatsu Lowrider Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waning Sands, Leonard County.",
+   "map": 2560
+  },
+  {
+   "id": "maibatsu-manchez",
+   "name": "Maibatsu Manchez",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Maibatsu."
+  },
+  {
+   "id": "maibatsu-mule",
+   "name": "Maibatsu Mule",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: Maibatsu."
+  },
+  {
+   "id": "sp-maibatsu-myway-s-manchez",
+   "name": "Maibatsu Myway's Manchez",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West Kalaga, Lummox County.",
+   "map": 8
+  },
+  {
+   "id": "sp-maibatsu-nugget-boomazoom",
+   "name": "Maibatsu Nugget Boomazoom",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Bayside, Vice-Dale County.",
+   "map": 2646
+  },
+  {
+   "id": "sp-maibatsu-pacific-manchez",
+   "name": "Maibatsu Pacific Manchez",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Kelly County.",
+   "map": 2674
+  },
+  {
+   "id": "sp-maibatsu-party-girl-penumbra",
+   "name": "Maibatsu Party Girl Penumbra",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Capri, Mariana County.",
+   "map": 2599
+  },
+  {
+   "id": "maibatsu-penumbra",
+   "name": "Maibatsu Penumbra",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Maibatsu."
+  },
+  {
+   "id": "maibatsu-penumbra-ff-1997",
+   "name": "Maibatsu Penumbra FF (1997)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Maibatsu. Model year: 1997."
+  },
+  {
+   "id": "sp-maibatsu-pharaoh-sanchez",
+   "name": "Maibatsu Pharaoh Sanchez",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Port Gellhorn, Kelly County.",
+   "map": 2589
+  },
+  {
+   "id": "sp-maibatsu-pink-champagne-caddy",
+   "name": "Maibatsu Pink Champagne Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Waning Sands, Leonard County.",
+   "map": 2565
+  },
+  {
+   "id": "sp-maibatsu-punk-putter-caddy",
+   "name": "Maibatsu Punk Putter Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Millport, Leonard County.",
+   "map": 2569
+  },
+  {
+   "id": "maibatsu-sanchez",
+   "name": "Maibatsu Sanchez",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Maibatsu. Can be spawned with a cheat."
+  },
+  {
+   "id": "sp-maibatsu-spec-ops-boomazoom",
+   "name": "Maibatsu Spec Ops Boomazoom",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Grayson, Kelly County.",
+   "map": 2586
+  },
+  {
+   "id": "sp-maibatsu-speedy-boomazoom",
+   "name": "Maibatsu Speedy Boomazoom",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Little Cuba, Vice-Dale County.",
+   "map": 451
+  },
+  {
+   "id": "sp-maibatsu-sunset-sanchez",
+   "name": "Maibatsu Sunset Sanchez",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Grayson, Lummox County.",
+   "map": 2580
+  },
+  {
+   "id": "sp-maibatsu-swampy-sal-s-caddy",
+   "name": "Maibatsu Swampy Sal's Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Balsero, Kelly County.",
+   "map": 2670
+  },
+  {
+   "id": "sp-maibatsu-sweet-land-candy",
+   "name": "Maibatsu Sweet Land Candy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Ambrosia, Kelly County.",
+   "map": 2659
+  },
+  {
+   "id": "sp-maibatsu-tactical-caddy",
+   "name": "Maibatsu Tactical Caddy",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West Kalaga, Lummox County.",
+   "map": 2579
+  },
+  {
+   "id": "sp-maibatsu-tropical-manchez",
+   "name": "Maibatsu Tropical Manchez",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Southside, Vice-Dale County.",
+   "map": 449
+  },
+  {
+   "id": "mammoth-dodo",
+   "name": "Mammoth Dodo",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Mammoth."
+  },
+  {
+   "id": "mammoth-patriot-1992",
+   "name": "Mammoth Patriot (1992)",
+   "type": "Military",
+   "icon": "military",
+   "text": "Make: Mammoth. Model year: 1992."
+  },
+  {
+   "id": "mer-can-blast",
+   "name": "Mer-Can Blast",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: Mer-Can.",
+   "where": "Rare vehicle. There is one here: East of Capri, Mariana County.",
+   "map": 424
+  },
+  {
+   "id": "mer-can-outlaw",
+   "name": "Mer-Can Outlaw",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: Mer-Can."
+  },
+  {
+   "id": "meteor-duster",
+   "name": "Meteor Duster",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Meteor."
+  },
+  {
+   "id": "metrotrain",
+   "name": "Metrotrain",
+   "type": "Train",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "motorcycle-trailer",
+   "name": "Motorcycle Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "mtl-cr5013",
+   "name": "MTL CR5013",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Make: MTL."
+  },
+  {
+   "id": "mtl-packer",
+   "name": "MTL Packer",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: MTL."
+  },
+  {
+   "id": "mtl-pumper",
+   "name": "MTL Pumper",
+   "type": "Emergency",
+   "icon": "emergency",
+   "text": "Make: MTL. Can be spawned with a cheat."
+  },
+  {
+   "id": "sp-nagasaki-azalea-street-blazer",
+   "name": "Nagasaki Azalea Street Blazer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Watson Bay, Mariana County.",
+   "map": 2608
+  },
+  {
+   "id": "sp-nagasaki-bogskimmer-sea-sparrow",
+   "name": "Nagasaki Bogskimmer Sea Sparrow",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Kelly County.",
+   "map": 2668
+  },
+  {
+   "id": "nagasaki-carbon-rs",
+   "name": "Nagasaki Carbon RS",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Nagasaki. Can be spawned with a cheat."
+  },
+  {
+   "id": "sp-nagasaki-hung-carbos-rs",
+   "name": "Nagasaki Hung Carbos RS",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Ambrosia, Leonard County.",
+   "map": 459
+  },
+  {
+   "id": "nagasaki-nimbe",
+   "name": "Nagasaki Nimbe",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Nagasaki."
+  },
+  {
+   "id": "sp-nagasaki-rudolph-tao",
+   "name": "Nagasaki Rudolph Tao",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Key Lento, Mariana County.",
+   "map": 442
+  },
+  {
+   "id": "nagasaki-sea-sparrow",
+   "name": "Nagasaki Sea Sparrow",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Nagasaki. Can be spawned with a cheat."
+  },
+  {
+   "id": "nagasaki-sfb-1000",
+   "name": "Nagasaki SFB 1000",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Nagasaki.",
+   "where": "A gift from Dre'Quan in La Perle after \"Photo/Shoot\". Missable.",
+   "missions": [
+    "photo-shoot"
+   ]
+  },
+  {
+   "id": "nagasaki-street-blazer",
+   "name": "Nagasaki Street Blazer",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Nagasaki."
+  },
+  {
+   "id": "nagasaki-tao",
+   "name": "Nagasaki Tao",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Nagasaki."
+  },
+  {
+   "id": "sp-nagasaki-tormentor-street-blazer",
+   "name": "Nagasaki Tormentor Street Blazer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Bonanza, Lummox County.",
+   "map": 2578
+  },
+  {
+   "id": "obey-8f-drafter",
+   "name": "Obey 8F Drafter",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Obey."
+  },
+  {
+   "id": "obey-animus",
+   "name": "Obey Animus",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Obey."
+  },
+  {
+   "id": "obey-tailgater-s",
+   "name": "Obey Tailgater S",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Obey."
+  },
+  {
+   "id": "sp-ocelot-bloodless-jugular",
+   "name": "Ocelot Bloodless Jugular",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Belville, Leonard County.",
+   "map": 457
+  },
+  {
+   "id": "ocelot-jugular",
+   "name": "Ocelot Jugular",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Ocelot."
+  },
+  {
+   "id": "sp-osprey-driveshaft-journey",
+   "name": "Osprey Driveshaft Journey",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Watson Bay, Mariana County.",
+   "map": 2607
+  },
+  {
+   "id": "sp-osprey-erotic-journey",
+   "name": "Osprey Erotic Journey",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Watson Bay, Mariana County.",
+   "map": 2609
+  },
+  {
+   "id": "osprey-journey-1978",
+   "name": "Osprey Journey (1978)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Osprey. Model year: 1978."
+  },
+  {
+   "id": "sp-pegassi-charred-toros",
+   "name": "Pegassi Charred Toros",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 455
+  },
+  {
+   "id": "sp-pegassi-dante-s-vitello",
+   "name": "Pegassi Dante's Vitello",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waxman Island, Vice-Dale County.",
+   "map": 2543
+  },
+  {
+   "id": "sp-pegassi-gold-rope-infernus",
+   "name": "Pegassi Gold Rope Infernus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 462
+  },
+  {
+   "id": "sp-pegassi-gold-rush-tempesta",
+   "name": "Pegassi Gold Rush Tempesta",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Ocean Beach, Vice-Dale County or North of Washington Beach, Vice-Dale County.",
+   "map": 2548
+  },
+  {
+   "id": "pegassi-infernus-1996",
+   "name": "Pegassi Infernus (1996)",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Pegassi. Model year: 1996."
+  },
+  {
+   "id": "sp-pegassi-lipgloss-vitello",
+   "name": "Pegassi Lipgloss Vitello",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Crosstown, Vice-Dale County.",
+   "map": 2632
+  },
+  {
+   "id": "sp-pegassi-lustrous-toros",
+   "name": "Pegassi Lustrous Toros",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Washington Beach, Vice-Dale County.",
+   "map": 2644
+  },
+  {
+   "id": "sp-pegassi-mojito-tempesta",
+   "name": "Pegassi Mojito Tempesta",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Tequesta, Vice-Dale County.",
+   "map": 2648
+  },
+  {
+   "id": "sp-pegassi-splattered-vitello",
+   "name": "Pegassi Splattered Vitello",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Capri, Mariana County.",
+   "map": 2595
+  },
+  {
+   "id": "pegassi-tempesta",
+   "name": "Pegassi Tempesta",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Pegassi."
+  },
+  {
+   "id": "pegassi-toros",
+   "name": "Pegassi Toros",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Pegassi."
+  },
+  {
+   "id": "sp-pegassi-valiant-tempesta",
+   "name": "Pegassi Valiant Tempesta",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Washington Beach, Vice-Dale County.",
+   "map": 398
+  },
+  {
+   "id": "pegassi-vitello",
+   "name": "Pegassi Vitello",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Pegassi."
+  },
+  {
+   "id": "pfister-astron",
+   "name": "Pfister Astron",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Pfister."
+  },
+  {
+   "id": "sp-pfister-bubblegum-growler",
+   "name": "Pfister Bubblegum Growler",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Bayside, Vice-Dale County.",
+   "map": 2642
+  },
+  {
+   "id": "sp-pfister-buttermilk-comet-retro",
+   "name": "Pfister Buttermilk Comet Retro",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Capri, Mariana County.",
+   "map": 2596
+  },
+  {
+   "id": "sp-pfister-class-act-comet",
+   "name": "Pfister Class Act Comet",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waxman Island, Vice-Dale County.",
+   "map": 470
+  },
+  {
+   "id": "pfister-comet-1988",
+   "name": "Pfister Comet (1988)",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Pfister. Model year: 1988."
+  },
+  {
+   "id": "pfister-comet-s2",
+   "name": "Pfister Comet S2",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Pfister."
+  },
+  {
+   "id": "pfister-growler",
+   "name": "Pfister Growler",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Pfister."
+  },
+  {
+   "id": "sp-pfister-hornet-growler",
+   "name": "Pfister Hornet Growler",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Ocean Beach, Vice-Dale County.",
+   "map": 2547
+  },
+  {
+   "id": "pfister-neon",
+   "name": "Pfister Neon",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Pfister."
+  },
+  {
+   "id": "sp-pfister-pink-licorice-astron",
+   "name": "Pfister Pink Licorice Astron",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Bayside, Vice-Dale County.",
+   "map": 2641
+  },
+  {
+   "id": "sp-pfister-vanessa-s-growler",
+   "name": "Pfister Vanessa's Growler",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "In the Del Rio Boulevard garage in La Perle. The gate code is 92665.",
+   "map": 2666
+  },
+  {
+   "id": "sp-piccia-big-cat-furia",
+   "name": "Piccia Big Cat Furia",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Waxman Island, Vice-Dale County.",
+   "map": 2546
+  },
+  {
+   "id": "piccia-furia",
+   "name": "Piccia Furia",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Piccia."
+  },
+  {
+   "id": "principe-alvino-v1",
+   "name": "Principe Alvino V1",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Principe."
+  },
+  {
+   "id": "sp-principe-emilio-s-lectro",
+   "name": "Principe Emilio's Lectro",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Rockridge, Vice-Dale County.",
+   "map": 2631
+  },
+  {
+   "id": "principe-esskey",
+   "name": "Principe Esskey",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Principe."
+  },
+  {
+   "id": "principe-lectro",
+   "name": "Principe Lectro",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Principe."
+  },
+  {
+   "id": "sp-principe-thicc-esskey",
+   "name": "Principe Thicc Esskey",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "West of Peacock Bay, Vice-Dale County.",
+   "map": 2624
+  },
+  {
+   "id": "progen-emerus",
+   "name": "Progen Emerus",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Progen. Can be spawned with a cheat."
+  },
+  {
+   "id": "sp-progen-honeycomb-emerus",
+   "name": "Progen Honeycomb Emerus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Crosstown, Vice-Dale County.",
+   "map": 2633
+  },
+  {
+   "id": "sp-progen-purple-drank-emerus",
+   "name": "Progen Purple Drank Emerus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Waxman Island, Vice-Dale County.",
+   "map": 471
+  },
+  {
+   "id": "sp-progen-royal-ruby-emerus",
+   "name": "Progen Royal Ruby Emerus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Bayside, Vice-Dale County.",
+   "map": 468
+  },
+  {
+   "id": "sp-progen-seaspray-emerus",
+   "name": "Progen Seaspray Emerus",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Capri, Mariana County.",
+   "map": 2593
+  },
+  {
+   "id": "pussycat-mammatus",
+   "name": "Pussycat Mammatus",
+   "type": "Aircraft",
+   "icon": "plane",
+   "text": "Make: Pussycat."
+  },
+  {
+   "id": "quad-trailer",
+   "name": "Quad Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "riata-1970",
+   "name": "Riata (1970)",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Model year: 1970."
+  },
+  {
+   "id": "rugger-cretacean",
+   "name": "Rugger Cretacean",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Rugger."
+  },
+  {
+   "id": "rugger-fortune",
+   "name": "Rugger Fortune",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Rugger."
+  },
+  {
+   "id": "rugger-hemming",
+   "name": "Rugger Hemming",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Rugger."
+  },
+  {
+   "id": "sp-rugger-henshaw-rhode",
+   "name": "Rugger Henshaw Rhode",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Ambrosia, Leonard County.",
+   "map": 2660
+  },
+  {
+   "id": "rugger-rhode",
+   "name": "Rugger Rhode",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Rugger."
+  },
+  {
+   "id": "sp-schyster-flower-child-woodland",
+   "name": "Schyster Flower Child Woodland",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Key Lento, Mariana County.",
+   "map": 2613
+  },
+  {
+   "id": "schyster-pmp-700",
+   "name": "Schyster PMP 700",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Schyster."
+  },
+  {
+   "id": "schyster-woodland-1985",
+   "name": "Schyster Woodland (1985)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Schyster. Model year: 1985."
+  },
+  {
+   "id": "seashark-azure",
+   "name": "Seashark Azure",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Seashark."
+  },
+  {
+   "id": "seashark-hydroblast",
+   "name": "Seashark Hydroblast",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Seashark.",
+   "where": "Rare vehicle. There is one here: Southeast of Watson Bay, Mariana County.",
+   "map": 437
+  },
+  {
+   "id": "sp-seashark-revolutionary-azure",
+   "name": "Seashark Revolutionary Azure",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Key Lento, Mariana County.",
+   "map": 2614
+  },
+  {
+   "id": "seashark-sedna",
+   "name": "Seashark Sedna",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Seashark."
+  },
+  {
+   "id": "sp-seashark-westbound-azure",
+   "name": "Seashark Westbound Azure",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Watson Bay, Mariana County.",
+   "map": 435
+  },
+  {
+   "id": "shift-e-fan-e",
+   "name": "Shift-E FAN-E",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Shift-E."
+  },
+  {
+   "id": "shitzu-squalo",
+   "name": "Shitzu Squalo",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Shitzu."
+  },
+  {
+   "id": "sp-shitzu-street-art-squalo",
+   "name": "Shitzu Street Art Squalo",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Key Lento, Mariana County.",
+   "map": 2615
+  },
+  {
+   "id": "sp-sirius-holdout-sungrazer",
+   "name": "Sirius Holdout Sungrazer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Ambrosia, Kelly County.",
+   "map": 474
+  },
+  {
+   "id": "sp-sirius-springtime-sungrazer",
+   "name": "Sirius Springtime Sungrazer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Capri, Mariana County.",
+   "map": 2598
+  },
+  {
+   "id": "sirius-sungrazer-1961",
+   "name": "Sirius Sungrazer (1961)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Sirius. Model year: 1961.",
+   "where": "Rare vehicle. There is one here: Watson Bay, Mariana County.",
+   "map": 430
+  },
+  {
+   "id": "smoker-trailer",
+   "name": "Smoker Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "speeder-700-gt",
+   "name": "Speeder 700 GT",
+   "type": "Boat",
+   "icon": "boat",
+   "text": "Make: Speeder. Can be spawned with a cheat."
+  },
+  {
+   "id": "stanier-1955",
+   "name": "Stanier (1955)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Model year: 1955."
+  },
+  {
+   "id": "stanley-furrow-tc-2350",
+   "name": "Stanley Furrow TC 2350",
+   "type": "Industrial",
+   "icon": "industrial",
+   "text": "Make: Stanley."
+  },
+  {
+   "id": "taci-ragno",
+   "name": "Taci Ragno",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Taci.",
+   "where": "Rare vehicle. There is one here: Northeast of Waning Sands, Leonard County.",
+   "map": 400
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi",
+   "type": "Transport",
+   "icon": "bus",
+   "text": ""
+  },
+  {
+   "id": "th42-telehandler",
+   "name": "TH42 Telehandler",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": ""
+  },
+  {
+   "id": "tipper-trailer",
+   "name": "Tipper Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "tr5000",
+   "name": "TR5000",
+   "type": "Train",
+   "icon": "train",
+   "text": ""
+  },
+  {
+   "id": "transgressor-1967",
+   "name": "Transgressor (1967)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Model year: 1967."
+  },
+  {
+   "id": "sp-truffade-andrew-node-s-thrax",
+   "name": "Truffade Andrew Node's Thrax",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Waxman Island, Vice-Dale County.",
+   "map": 469
+  },
+  {
+   "id": "truffade-thrax",
+   "name": "Truffade Thrax",
+   "type": "Supercar",
+   "icon": "sport",
+   "text": "Make: Truffade. Can be spawned with a cheat."
+  },
+  {
+   "id": "sp-tuff-immortal-bmx",
+   "name": "Tuff Immortal BMX",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 444
+  },
+  {
+   "id": "sp-tuff-millionaire-bmx",
+   "name": "Tuff Millionaire BMX",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Rockridge, Vice-Dale County.",
+   "map": 2630
+  },
+  {
+   "id": "ubermacht-apoc",
+   "name": "Übermacht APOC",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Übermacht."
+  },
+  {
+   "id": "sp-ubermacht-bareback-cypher",
+   "name": "Übermacht Bareback Cypher",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Crosstown, Vice-Dale County.",
+   "map": 2634
+  },
+  {
+   "id": "sp-ubermacht-booty-fcr-1000",
+   "name": "Übermacht Booty FCR 1000",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Salton, Vice-Dale County.",
+   "map": 2625
+  },
+  {
+   "id": "ubermacht-cypher",
+   "name": "Übermacht Cypher",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Übermacht."
+  },
+  {
+   "id": "ubermacht-fcr-1000",
+   "name": "Übermacht FCR 1000",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Übermacht."
+  },
+  {
+   "id": "sp-ubermacht-glitterbomb-apoc",
+   "name": "Übermacht Glitterbomb Apoc",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Belville, Leonard County.",
+   "map": 2662
+  },
+  {
+   "id": "ubermacht-rebla-gts",
+   "name": "Übermacht Rebla GTS",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Übermacht."
+  },
+  {
+   "id": "ubermacht-sentinel-1985",
+   "name": "Übermacht Sentinel (1985)",
+   "type": "Sports car",
+   "icon": "sport",
+   "text": "Make: Übermacht. Model year: 1985."
+  },
+  {
+   "id": "utility-trailer",
+   "name": "Utility Trailer",
+   "type": "Trailer",
+   "icon": "trailer",
+   "text": ""
+  },
+  {
+   "id": "vapid-aleutian",
+   "name": "Vapid Aleutian",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "sp-vapid-anarchist-dominator",
+   "name": "Vapid Anarchist Dominator",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 2635
+  },
+  {
+   "id": "sp-vapid-beer-monster-marshall",
+   "name": "Vapid Beer Monster Marshall",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Ambrosia, Kelly County.",
+   "map": 464
+  },
+  {
+   "id": "sp-vapid-brimstone-golfer",
+   "name": "Vapid Brimstone Golfer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Washington Beach, Vice-Dale County.",
+   "map": 399
+  },
+  {
+   "id": "vapid-caracara-4x4",
+   "name": "Vapid Caracara 4x4",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "sp-vapid-citrus-ganado",
+   "name": "Vapid Citrus Ganado",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Grassrivers, Mariana County.",
+   "map": 2601
+  },
+  {
+   "id": "sp-vapid-cultivator-sandking",
+   "name": "Vapid Cultivator Sandking",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Grassrivers, Mariana County.",
+   "map": 425
+  },
+  {
+   "id": "vapid-dominator",
+   "name": "Vapid Dominator",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-dominator-1965",
+   "name": "Vapid Dominator (1965)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Vapid. Model year: 1965. Can be spawned with a cheat."
+  },
+  {
+   "id": "vapid-dominator-asp",
+   "name": "Vapid Dominator ASP",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-dominator-buggy-1967",
+   "name": "Vapid Dominator Buggy (1967)",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: Vapid. Model year: 1967."
+  },
+  {
+   "id": "vapid-dominator-gt",
+   "name": "Vapid Dominator GT",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "sp-vapid-driveshaft-hustler",
+   "name": "Vapid Driveshaft Hustler",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Key Lento, Mariana County.",
+   "map": 2617
+  },
+  {
+   "id": "sp-vapid-finns-reclaimer",
+   "name": "Vapid Finns Reclaimer",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Millport, Lummox County.",
+   "map": 403
+  },
+  {
+   "id": "sp-vapid-firebug-dominator",
+   "name": "Vapid Firebug Dominator",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Port Gellhorn, Kelly County.",
+   "map": 413
+  },
+  {
+   "id": "vapid-ganado-1970",
+   "name": "Vapid Ganado (1970)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Vapid. Model year: 1970."
+  },
+  {
+   "id": "vapid-golfer-1932",
+   "name": "Vapid Golfer (1932)",
+   "type": "Utility",
+   "icon": "lorry",
+   "text": "Make: Vapid. Model year: 1932."
+  },
+  {
+   "id": "sp-vapid-grady-s-slamvan",
+   "name": "Vapid Grady's Slamvan",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Bonanza, Lummox County.",
+   "map": 409
+  },
+  {
+   "id": "vapid-guardian-tx2",
+   "name": "Vapid Guardian TX2",
+   "type": "Truck",
+   "icon": "lorry",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-hustler-1932",
+   "name": "Vapid Hustler (1932)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Vapid. Model year: 1932.",
+   "where": "In \"Dubious Provenance\", with Halifax. Only available before the end of Chapter 3.",
+   "missions": [
+    "dubious-provenance"
+   ]
+  },
+  {
+   "id": "sp-vapid-jackals-caracara",
+   "name": "Vapid Jackals Caracara",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southeast of Capri, Mariana County.",
+   "map": 2600
+  },
+  {
+   "id": "vapid-lowline",
+   "name": "Vapid Lowline",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-marshall",
+   "name": "Vapid Marshall",
+   "type": "Off-road",
+   "icon": "truck",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-montagne",
+   "name": "Vapid Montagne",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-montagne-pickup",
+   "name": "Vapid Montagne Pickup",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-montagne-xl",
+   "name": "Vapid Montagne XL",
+   "type": "SUV",
+   "icon": "suv",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "sp-vapid-murica-dominator",
+   "name": "Vapid Murica Dominator",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 2652
+  },
+  {
+   "id": "sp-vapid-peppermint-stanier",
+   "name": "Vapid Peppermint Stanier",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "La Perle, Vice-Dale County.",
+   "map": 2664
+  },
+  {
+   "id": "vapid-reclaimer",
+   "name": "Vapid Reclaimer",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-reclaimer-1970",
+   "name": "Vapid Reclaimer (1970)",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Vapid. Model year: 1970."
+  },
+  {
+   "id": "sp-vapid-red-hot-hustler",
+   "name": "Vapid Red Hot Hustler",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Capri, Mariana County.",
+   "map": 420
+  },
+  {
+   "id": "vapid-riata",
+   "name": "Vapid Riata",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "sp-vapid-rocket-slamvan",
+   "name": "Vapid Rocket Slamvan",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Watson Bay, Mariana County.",
+   "map": 2606
+  },
+  {
+   "id": "vapid-rumpo",
+   "name": "Vapid Rumpo",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Vapid.",
+   "where": "Rare vehicle. There is one here: South of Southside, Vice-Dale County.",
+   "map": 447
+  },
+  {
+   "id": "vapid-sandking-xl",
+   "name": "Vapid Sandking XL",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-sandking-xt",
+   "name": "Vapid Sandking XT",
+   "type": "Pickup",
+   "icon": "truck",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-shifter",
+   "name": "Vapid Shifter",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "sp-vapid-shrimp-and-save-shifter",
+   "name": "Vapid Shrimp and Save Shifter",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Southwest of Key Lento, Mariana County.",
+   "map": 441
+  },
+  {
+   "id": "vapid-shuttle",
+   "name": "Vapid Shuttle",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-slamvan-1956",
+   "name": "Vapid Slamvan (1956)",
+   "type": "Muscle car",
+   "icon": "car",
+   "text": "Make: Vapid. Model year: 1956."
+  },
+  {
+   "id": "sp-vapid-smuggler-caracara",
+   "name": "Vapid Smuggler Caracara",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Port Gellhorn, Kelly County.",
+   "map": 412
+  },
+  {
+   "id": "sp-vapid-smush-ganado",
+   "name": "Vapid Smush! Ganado",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northeast of Capri, Kelly County.",
+   "map": 419
+  },
+  {
+   "id": "vapid-speedo",
+   "name": "Vapid Speedo",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "vapid-stanier-1998",
+   "name": "Vapid Stanier (1998)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Vapid. Model year: 1998."
+  },
+  {
+   "id": "vapid-stanier-g2",
+   "name": "Vapid Stanier G2",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Vapid."
+  },
+  {
+   "id": "sp-vapid-truth-justice-caracara",
+   "name": "Vapid Truth & Justice Caracara",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Port Gellhorn, Kelly County.",
+   "map": 416
+  },
+  {
+   "id": "sp-vapid-venomous-marshall",
+   "name": "Vapid Venomous Marshall",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Tallaloko, Lummox County or West of Hamlet, Vice-Dale County.",
+   "map": 2575
+  },
+  {
+   "id": "walter-cruiser",
+   "name": "Walter Cruiser",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Walter."
+  },
+  {
+   "id": "walter-crusher",
+   "name": "Walter Crusher",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Walter."
+  },
+  {
+   "id": "sp-walter-ghost-cruiser",
+   "name": "Walter Ghost Cruiser",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "South of Port Gellhorn, Kelly County.",
+   "map": 417
+  },
+  {
+   "id": "walter-lombike",
+   "name": "Walter Lombike",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Walter."
+  },
+  {
+   "id": "sp-western-blood-fever-sovereign",
+   "name": "Western Blood Fever Sovereign",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 2637
+  },
+  {
+   "id": "western-cliffhanger-1972",
+   "name": "Western Cliffhanger (1972)",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Western. Model year: 1972."
+  },
+  {
+   "id": "sp-western-cultist-nightblade",
+   "name": "Western Cultist Nightblade",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Balsero, Vice-Dale County.",
+   "map": 2629
+  },
+  {
+   "id": "sp-western-dirt-rocket-zombie-bobber",
+   "name": "Western Dirt Rocket Zombie Bobber",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of West Kalaga, Lummox County.",
+   "map": 2677
+  },
+  {
+   "id": "sp-western-driveshaft-sovereign",
+   "name": "Western Driveshaft Sovereign",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Capri, Kelly County.",
+   "map": 2591
+  },
+  {
+   "id": "sp-western-emerald-zombie-bobber",
+   "name": "Western Emerald Zombie Bobber",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Grayson, Lummox County.",
+   "map": 2583
+  },
+  {
+   "id": "sp-western-magma-cliffhanger",
+   "name": "Western Magma Cliffhanger",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Watson Bay, Mariana County.",
+   "map": 429
+  },
+  {
+   "id": "western-nightblade",
+   "name": "Western Nightblade",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Western."
+  },
+  {
+   "id": "sp-western-oxygen-zombie-bobber",
+   "name": "Western Oxygen Zombie Bobber",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Washington Beach, Vice-Dale County.",
+   "map": 2552
+  },
+  {
+   "id": "sp-western-peacock-sovereign",
+   "name": "Western Peacock Sovereign",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Northwest of Grassrivers, Mariana County.",
+   "map": 2603
+  },
+  {
+   "id": "sp-western-searing-zombie-bobber",
+   "name": "Western Searing Zombie Bobber",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "North of Belville, Leonard County.",
+   "map": 458
+  },
+  {
+   "id": "western-sovereign-107",
+   "name": "Western Sovereign 107",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Western."
+  },
+  {
+   "id": "western-zombie-bobber",
+   "name": "Western Zombie Bobber",
+   "type": "Bikes and quads",
+   "icon": "bike",
+   "text": "Make: Western. Can be spawned with a cheat."
+  },
+  {
+   "id": "wheelchair",
+   "name": "Wheelchair",
+   "type": "Other",
+   "icon": "other",
+   "text": ""
+  },
+  {
+   "id": "whiffler-airport-bus",
+   "name": "Whiffler Airport Bus",
+   "type": "Transport",
+   "icon": "bus",
+   "text": "Make: Whiffler."
+  },
+  {
+   "id": "whiffler-bus",
+   "name": "Whiffler Bus",
+   "type": "Transport",
+   "icon": "bus",
+   "text": "Make: Whiffler."
+  },
+  {
+   "id": "whiffler-dashound",
+   "name": "Whiffler Dashound",
+   "type": "Transport",
+   "icon": "bus",
+   "text": "Make: Whiffler."
+  },
+  {
+   "id": "sp-willard-getaway-grouse",
+   "name": "Willard Getaway Grouse",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 2653
+  },
+  {
+   "id": "willard-grouse-1992",
+   "name": "Willard Grouse (1992)",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Willard. Model year: 1992."
+  },
+  {
+   "id": "willard-lasso-1990",
+   "name": "Willard Lasso (1990)",
+   "type": "Coupe",
+   "icon": "car",
+   "text": "Make: Willard. Model year: 1990."
+  },
+  {
+   "id": "willard-moocher-1983",
+   "name": "Willard Moocher (1983)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Willard. Model year: 1983."
+  },
+  {
+   "id": "sp-willard-preacher-s-moocher",
+   "name": "Willard Preacher's Moocher",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "Bonanza, Lummox County.",
+   "map": 2577
+  },
+  {
+   "id": "sp-willard-thirsty-grouse",
+   "name": "Willard Thirsty Grouse",
+   "type": "Special vehicle",
+   "icon": "star",
+   "text": "Version with its own look.",
+   "where": "East of Bonanza, Lummox County.",
+   "map": 2576
+  },
+  {
+   "id": "willard-transient",
+   "name": "Willard Transient",
+   "type": "Sedan",
+   "icon": "car",
+   "text": "Make: Willard."
+  },
+  {
+   "id": "willard-trotter-1995",
+   "name": "Willard Trotter (1995)",
+   "type": "Van",
+   "icon": "van",
+   "text": "Make: Willard. Model year: 1995."
+  }
+ ],
+ "weapons": [
+  {
+   "id": "adb-fra",
+   "name": "AdB FRA",
+   "type": "Assault rifle",
+   "icon": "gun",
+   "text": "Make: AdB."
+  },
+  {
+   "id": "adb-m350",
+   "name": "AdB M350",
+   "type": "Machine gun",
+   "icon": "gun",
+   "text": "Make: AdB."
+  },
+  {
+   "id": "adb-pd-90",
+   "name": "AdB PD-90",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: AdB."
+  },
+  {
+   "id": "aluminum-bat",
+   "name": "Aluminum Bat",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "arras-bullhead",
+   "name": "Arras Bullhead",
+   "type": "Launcher",
+   "icon": "launcher",
+   "text": "Speargun, made for underwater use. Make: Arras."
+  },
+  {
+   "id": "arras-flasher",
+   "name": "Arras Flasher",
+   "type": "Launcher",
+   "icon": "launcher",
+   "text": "Flare gun. Make: Arras."
+  },
+  {
+   "id": "sp-assassin-nipper-38",
+   "name": "Assassin Nipper .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "East of Southwind, Mariana County.",
+   "map": 3020
+  },
+  {
+   "id": "sp-backdoor-hobo",
+   "name": "Backdoor Hobo",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "La Perle, Vice-Dale County.",
+   "map": 3071
+  },
+  {
+   "id": "baseball-bat",
+   "name": "Baseball Bat",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-basher-gorse-425",
+   "name": "Basher Gorse 425",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Port Gellhorn, Kelly County.",
+   "map": 3087
+  },
+  {
+   "id": "baton",
+   "name": "Baton",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-black-eagle-import-kalinga-50",
+   "name": "Black Eagle Import Kalinga .50",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "North of Balsero, Leonard County.",
+   "map": 3039
+  },
+  {
+   "id": "sp-black-eagle-import-m306-tmr",
+   "name": "Black Eagle Import M306 TMR",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "North of Balsero, Leonard County.",
+   "map": 3040
+  },
+  {
+   "id": "sp-brainwasher-1922",
+   "name": "Brainwasher 1922",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Grassrivers, Mariana County.",
+   "map": 3033
+  },
+  {
+   "id": "brass-knuckles",
+   "name": "Brass Knuckles",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-bruiser-super400",
+   "name": "Bruiser Super400",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Rockridge, Vice-Dale County.",
+   "map": 3074
+  },
+  {
+   "id": "sp-buntosaurus-bat",
+   "name": "Buntosaurus Bat",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Melee with a unique finish.",
+   "where": "Northwest of Emerald Springs, Kelly County.",
+   "map": 3085
+  },
+  {
+   "id": "bushcraft-knife",
+   "name": "Bushcraft Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "bzi-vatra",
+   "name": "BZI Vatra",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: BZI."
+  },
+  {
+   "id": "sp-cargo-h-l-38",
+   "name": "Cargo H&L .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "In a locked container at Vice City's port. The cut-off tool that opens it comes from \"Meet the Heders\".",
+   "map": 3058,
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "chef-s-knife",
+   "name": "Chef's Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-chromium-w-10",
+   "name": "Chromium W-10",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 3070
+  },
+  {
+   "id": "sp-chronic-vatra",
+   "name": "Chronic Vatra",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "East of Grassrivers, Mariana County.",
+   "map": 3035
+  },
+  {
+   "id": "cleaver",
+   "name": "Cleaver",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "club-hammer",
+   "name": "Club Hammer",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-clunker-556",
+   "name": "Clunker 556",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "North of Port Gellhorn, Kelly County.",
+   "map": 3092
+  },
+  {
+   "id": "sp-cockroach-xtreme-556",
+   "name": "Cockroach Xtreme 556",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Tequesta, Vice-Dale County.",
+   "map": 3048
+  },
+  {
+   "id": "coil-shocker",
+   "name": "Coil Shocker",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Stun gun: takes people down without killing them. Make: Coil."
+  },
+  {
+   "id": "sp-cold-war-556",
+   "name": "Cold War 556",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "In the secret bunker in Grassrivers.",
+   "map": 3032
+  },
+  {
+   "id": "combat-knife",
+   "name": "Combat Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-conspiracist-type-9",
+   "name": "Conspiracist Type 9",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "North of Balsero, Leonard County.",
+   "map": 3043
+  },
+  {
+   "id": "sp-convict-kalinga-50",
+   "name": "Convict Kalinga .50",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Southwest of Emerald Springs, Kelly County.",
+   "map": 3037
+  },
+  {
+   "id": "sp-couch-potato-mustang-357",
+   "name": "Couch Potato Mustang .357",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "Port Gellhorn, Kelly County.",
+   "map": 3089
+  },
+  {
+   "id": "sp-cpd-moreland-850",
+   "name": "CPD Moreland 850",
+   "type": "Special version",
+   "icon": "star",
+   "text": "One-of-a-kind shotgun.",
+   "where": "In the back of a Capri police van. You need to get arrested in Capri and open the van."
+  },
+  {
+   "id": "sp-crabshack-vf5",
+   "name": "Crabshack VF5",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Southeast of Watson Bay, Mariana County.",
+   "map": 3027
+  },
+  {
+   "id": "crowbar",
+   "name": "Crowbar",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-cruel-huntsman-s-sm-69",
+   "name": "Cruel Huntsman's SM-69",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "Southwest of Hamlet, Mariana County.",
+   "map": 3026
+  },
+  {
+   "id": "sp-cursed-knife",
+   "name": "Cursed Knife",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Melee with a unique finish.",
+   "where": "Leonard County.",
+   "map": 3096
+  },
+  {
+   "id": "sp-darknite-drifter",
+   "name": "Darknite Drifter",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Northwest of Port Gellhorn, Kelly County.",
+   "map": 3091
+  },
+  {
+   "id": "sp-dazzler-dw-9",
+   "name": "Dazzler DW-9",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 3068
+  },
+  {
+   "id": "sp-deadringer-1922",
+   "name": "Deadringer 1922",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "North of Tallaloko, Lummox County.",
+   "map": 3107
+  },
+  {
+   "id": "deever-tech-dsg",
+   "name": "Deever Tech DSG",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: Deever Tech."
+  },
+  {
+   "id": "deever-tech-glr40",
+   "name": "Deever Tech GLR40",
+   "type": "Launcher",
+   "icon": "launcher",
+   "text": "Grenade launcher. Make: Deever Tech."
+  },
+  {
+   "id": "sp-dirty-drifter",
+   "name": "Dirty Drifter",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Bonanza, Lummox County.",
+   "map": 3104
+  },
+  {
+   "id": "diving-knife",
+   "name": "Diving Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-donnie-s-h-l-38",
+   "name": "Donnie's H&L .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "One-of-a-kind revolver.",
+   "where": "In the trunk of Donnie's car during \"Don Gone\". Missable: grab it before the mission ends.",
+   "missions": [
+    "don-gone"
+   ]
+  },
+  {
+   "id": "sp-double-cross-vatra",
+   "name": "Double Cross Vatra",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Mariana County.",
+   "map": 3111
+  },
+  {
+   "id": "sp-drug-mule-kz-59",
+   "name": "Drug Mule KZ-59",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Northwest of Southwind, Mariana County.",
+   "map": 3017
+  },
+  {
+   "id": "duke-1922",
+   "name": "Duke 1922",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Duke."
+  },
+  {
+   "id": "duke-556",
+   "name": "Duke 556",
+   "type": "Assault rifle",
+   "icon": "gun",
+   "text": "Make: Duke."
+  },
+  {
+   "id": "duke-mustang-357",
+   "name": "Duke Mustang .357",
+   "type": "Revolver",
+   "icon": "gun",
+   "text": "Make: Duke."
+  },
+  {
+   "id": "duke-raul-s-heist-556",
+   "name": "Duke Raul's Heist 556",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Version of the Duke 556 rifle tied to Raul Bautista.",
+   "where": "A fan guide points to \"Sunset\". Not yet confirmed by another source.",
+   "missions": [
+    "sunset"
+   ]
+  },
+  {
+   "id": "duke-russo-s-1922",
+   "name": "Duke Russo's 1922",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Version of the Duke 1922 pistol carrying the Russo name."
+  },
+  {
+   "id": "sp-dwnply-s-k17",
+   "name": "DWNPLY's K17",
+   "type": "Special version",
+   "icon": "star",
+   "text": "One-of-a-kind pistol.",
+   "where": "In the storage room behind the DJ booth at Club VYB during \"Headliners\". Missable.",
+   "missions": [
+    "headliners"
+   ]
+  },
+  {
+   "id": "edc-knife",
+   "name": "EDC Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-ej-s-k17",
+   "name": "EJ's K17",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Kelly County.",
+   "map": 3095
+  },
+  {
+   "id": "sp-eris-fresh-dsg",
+   "name": "ERIS Fresh DSG",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "West of Peacock Bay, Vice-Dale County.",
+   "map": 3050
+  },
+  {
+   "id": "sp-explorer-s-knife",
+   "name": "Explorer's Knife",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Melee with a unique finish.",
+   "where": "West of Emerald Springs, Kelly County.",
+   "map": 3038
+  },
+  {
+   "id": "fairview-ff-50",
+   "name": "Fairview FF-50",
+   "type": "Sniper rifle",
+   "icon": "scope",
+   "text": "Make: Fairview."
+  },
+  {
+   "id": "fairview-ff-sr",
+   "name": "Fairview FF-SR",
+   "type": "Sniper rifle",
+   "icon": "scope",
+   "text": "Make: Fairview."
+  },
+  {
+   "id": "fairview-kalinga-50",
+   "name": "Fairview Kalinga .50",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Fairview."
+  },
+  {
+   "id": "sp-fib-sm-69",
+   "name": "FIB SM-69",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "North of Washington Beach, Vice-Dale County.",
+   "map": 3062
+  },
+  {
+   "id": "fillet-knife",
+   "name": "Fillet Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-final-chapter-kvga-12",
+   "name": "Final Chapter KVGA-12",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 3082
+  },
+  {
+   "id": "sp-final-chapter-shortstraw",
+   "name": "Final Chapter Shortstraw",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 3081
+  },
+  {
+   "id": "sp-fincredible-laird-350",
+   "name": "Fincredible Laird 350",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Rifle with a unique finish.",
+   "where": "Watson Bay, Mariana County.",
+   "map": 3029
+  },
+  {
+   "id": "sp-firebreak-sm-69",
+   "name": "Firebreak SM-69",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "West of Tallaloko, Lummox County.",
+   "map": 3101
+  },
+  {
+   "id": "flash-grenade",
+   "name": "Flash Grenade",
+   "type": "Explosive",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "fortune-son-gorse-425",
+   "name": "Fortune & Son Gorse 425",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Fortune & Son."
+  },
+  {
+   "id": "fortune-son-laird-350",
+   "name": "Fortune & Son Laird 350",
+   "type": "Sniper rifle",
+   "icon": "scope",
+   "text": "Make: Fortune & Son."
+  },
+  {
+   "id": "fortune-son-moreland-850",
+   "name": "Fortune & Son Moreland 850",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Fortune & Son."
+  },
+  {
+   "id": "frag-grenade",
+   "name": "Frag Grenade",
+   "type": "Explosive",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "sp-francisco-s-lmg-6",
+   "name": "Francisco's LMG 6",
+   "type": "Special version",
+   "icon": "star",
+   "text": "One-of-a-kind machine gun.",
+   "where": "On the ground near the crashed truck during \"VCIA Takedown\". Grab it before getting in the van. Missable.",
+   "missions": [
+    "vcia-takedown"
+   ]
+  },
+  {
+   "id": "sp-gil-s-kalinga-50",
+   "name": "Gil's Kalinga .50",
+   "type": "Special version",
+   "icon": "star",
+   "text": "One-of-a-kind pistol.",
+   "where": "Inside the safe at Gil's mansion during \"Safe Word\". The safe has three stages. Missable.",
+   "missions": [
+    "safe-word"
+   ]
+  },
+  {
+   "id": "girardi-az1200",
+   "name": "Girardi AZ1200",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Girardi."
+  },
+  {
+   "id": "girardi-duval-signature-es9",
+   "name": "Girardi Duval Signature ES9",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Custom Girardi ES9 carrying Jason Duval's name."
+  },
+  {
+   "id": "girardi-es18",
+   "name": "Girardi ES18",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Girardi."
+  },
+  {
+   "id": "girardi-es9",
+   "name": "Girardi ES9",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Girardi."
+  },
+  {
+   "id": "girardi-super400",
+   "name": "Girardi Super400",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Girardi."
+  },
+  {
+   "id": "girardi-verro",
+   "name": "Girardi Verro",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Girardi."
+  },
+  {
+   "id": "golf-club",
+   "name": "Golf Club",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "goodwin-comshot-12",
+   "name": "Goodwin Comshot 12",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Goodwin."
+  },
+  {
+   "id": "goodwin-lmg-6",
+   "name": "Goodwin LMG 6",
+   "type": "Machine gun",
+   "icon": "gun",
+   "text": "Make: Goodwin."
+  },
+  {
+   "id": "sp-grx-556",
+   "name": "GRX 556",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Balsero, Vice-Dale County.",
+   "map": 3044
+  },
+  {
+   "id": "sp-guardia-brothers-fra",
+   "name": "Guardia Brothers FRA",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Little Cuba, Vice-Dale County.",
+   "map": 3075
+  },
+  {
+   "id": "sp-guardia-brothers-vf5",
+   "name": "Guardia Brothers VF5",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Rockridge, Vice-Dale County.",
+   "map": 3045
+  },
+  {
+   "id": "sp-gutterball-moreland-850",
+   "name": "Gutterball Moreland 850",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Port Gellhorn, Kelly County.",
+   "map": 3086
+  },
+  {
+   "id": "hammer",
+   "name": "Hammer",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "hauners-h-at",
+   "name": "Hauners H-AT",
+   "type": "Launcher",
+   "icon": "launcher",
+   "text": "Rocket launcher. Can be added with a cheat. Make: Hauners."
+  },
+  {
+   "id": "hawk-little-38",
+   "name": "Hawk & Little .38",
+   "type": "Revolver",
+   "icon": "gun",
+   "text": "Make: Hawk & Little."
+  },
+  {
+   "id": "hawk-little-mediator",
+   "name": "Hawk & Little Mediator",
+   "type": "Tactical rifle",
+   "icon": "gun",
+   "text": "Make: Hawk & Little."
+  },
+  {
+   "id": "hawk-little-morgan",
+   "name": "Hawk & Little Morgan",
+   "type": "Revolver",
+   "icon": "gun",
+   "text": "Make: Hawk & Little."
+  },
+  {
+   "id": "sp-hellspawn-comshot-12",
+   "name": "Hellspawn Comshot 12",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Kelly County.",
+   "map": 3094
+  },
+  {
+   "id": "hillinger-boomer",
+   "name": "Hillinger Boomer",
+   "type": "Launcher",
+   "icon": "launcher",
+   "text": "Compact grenade launcher. Make: Hillinger."
+  },
+  {
+   "id": "hillinger-heathen",
+   "name": "Hillinger Heathen",
+   "type": "Assault rifle",
+   "icon": "gun",
+   "text": "Make: Hillinger."
+  },
+  {
+   "id": "hillinger-m306",
+   "name": "Hillinger M306",
+   "type": "Tactical rifle",
+   "icon": "gun",
+   "text": "Make: Hillinger."
+  },
+  {
+   "id": "hillinger-m306-tmr",
+   "name": "Hillinger M306 TMR",
+   "type": "Tactical rifle",
+   "icon": "gun",
+   "text": "Make: Hillinger."
+  },
+  {
+   "id": "sp-honky-tonk-mustang-357",
+   "name": "Honky Tonk Mustang .357",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "Southside, Vice-Dale County.",
+   "map": 3052
+  },
+  {
+   "id": "sp-hostile-super400",
+   "name": "Hostile Super400",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "North of Watson Bay, Mariana County.",
+   "map": 3113
+  },
+  {
+   "id": "hunting-knife",
+   "name": "Hunting Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-iaa-sms-01",
+   "name": "IAA SMS-01",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "North of Washington Beach, Vice-Dale County.",
+   "map": 3064
+  },
+  {
+   "id": "sp-internal-affairs-ff-sr",
+   "name": "Internal Affairs FF-SR",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "North of Washington Beach, Vice-Dale County.",
+   "map": 3063
+  },
+  {
+   "id": "sp-iron-oak-wcri",
+   "name": "Iron & Oak WCRI",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 3067
+  },
+  {
+   "id": "sp-jack-sheepe-h-l-38",
+   "name": "Jack Sheepe H&L .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "West of Ambrosia, Kelly County.",
+   "map": 3083
+  },
+  {
+   "id": "sp-kingfishers-akulus",
+   "name": "Kingfishers Akulus",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "Southwest of Hamlet, Mariana County.",
+   "map": 3024
+  },
+  {
+   "id": "sp-kingfishers-laird-350",
+   "name": "Kingfishers Laird 350",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "Southwest of Hamlet, Mariana County.",
+   "map": 3023
+  },
+  {
+   "id": "sp-kingfishers-w-22",
+   "name": "Kingfishers W-22",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Rifle with a unique finish.",
+   "where": "Southeast of Watson Bay, Mariana County.",
+   "map": 3028
+  },
+  {
+   "id": "sp-kingpin-heathen",
+   "name": "Kingpin Heathen",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "East of Bayside, Vice-Dale County.",
+   "map": 3066
+  },
+  {
+   "id": "klose-caminos-signature-k17",
+   "name": "Klose Caminos Signature K17",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Custom Klose K17 carrying Lucia Caminos's name."
+  },
+  {
+   "id": "klose-k17",
+   "name": "Klose K17",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Klose."
+  },
+  {
+   "id": "klose-k17-mcd",
+   "name": "Klose K17 MCD",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Klose."
+  },
+  {
+   "id": "knife",
+   "name": "Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-kolt-associates-556",
+   "name": "Kolt & Associates 556",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "North of Port Gellhorn, Kelly County.",
+   "map": 3093
+  },
+  {
+   "id": "sp-kolt-associates-vatra",
+   "name": "Kolt & Associates Vatra",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Port Gellhorn, Kelly County.",
+   "map": 3088
+  },
+  {
+   "id": "kozlov-hind",
+   "name": "Kozlov Hind",
+   "type": "Assault rifle",
+   "icon": "gun",
+   "text": "Make: Kozlov."
+  },
+  {
+   "id": "kozlov-kvga-12",
+   "name": "Kozlov KVGA-12",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Kozlov."
+  },
+  {
+   "id": "kozlov-kz-59",
+   "name": "Kozlov KZ-59",
+   "type": "Assault rifle",
+   "icon": "gun",
+   "text": "Make: Kozlov."
+  },
+  {
+   "id": "sp-la-polilla-negra-kz-59",
+   "name": "La Polilla Negra KZ-59",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Northwest of Watson Bay, Mariana County.",
+   "map": 3030
+  },
+  {
+   "id": "sp-la-polilla-negra-vf-g1",
+   "name": "La Polilla Negra VF-G1",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Northeast of Watson Bay, Mariana County.",
+   "map": 3112
+  },
+  {
+   "id": "sp-little-cuba-hind",
+   "name": "Little Cuba Hind",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Little Cuba, Vice-Dale County.",
+   "map": 3076
+  },
+  {
+   "id": "sp-little-friend-w-10",
+   "name": "Little Friend W-10",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Ocean Beach, Vice-Dale County.",
+   "map": 3059
+  },
+  {
+   "id": "sp-lyle-s-h-l-38",
+   "name": "Lyle's H&L .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "Bonanza, Lummox County.",
+   "map": 3103
+  },
+  {
+   "id": "machete",
+   "name": "Machete",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-mahi-nipper-38",
+   "name": "Mahi Nipper .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Key Lento, Mariana County.",
+   "map": 3022
+  },
+  {
+   "id": "mallet",
+   "name": "Mallet",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-marabunta-grande-kz-59",
+   "name": "Marabunta Grande KZ-59",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 3056
+  },
+  {
+   "id": "sp-marabunta-grande-type-9",
+   "name": "Marabunta Grande Type 9",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "North of Millport, Lummox County.",
+   "map": 3097
+  },
+  {
+   "id": "sp-martha-s-1922",
+   "name": "Martha's 1922",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "East of Bonanza, Lummox County.",
+   "map": 3105
+  },
+  {
+   "id": "mason-keen-longshot",
+   "name": "Mason & Keen Longshot",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Mason & Keen."
+  },
+  {
+   "id": "mason-keen-shortstraw",
+   "name": "Mason & Keen Shortstraw",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Mason & Keen."
+  },
+  {
+   "id": "sp-mercenary-lmg-6",
+   "name": "Mercenary LMG 6",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Machine gun with a unique finish.",
+   "where": "In a locked container at Vice City's port. The cut-off tool that opens it comes from \"Meet the Heders\".",
+   "map": 3057,
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "molotov",
+   "name": "Molotov",
+   "type": "Explosive",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "sp-money-bag-1922",
+   "name": "Money Bag 1922",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "North of Tallaloko, Lummox County.",
+   "map": 3106
+  },
+  {
+   "id": "sp-moneymaker-w-10",
+   "name": "Moneymaker W-10",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Tequesta, Vice-Dale County.",
+   "map": 3049
+  },
+  {
+   "id": "sp-monty-s-1922",
+   "name": "Monty's 1922",
+   "type": "Special version",
+   "icon": "star",
+   "text": "One-of-a-kind pistol.",
+   "where": "On the floor of the photo room during \"The Missing Link\". Missable.",
+   "missions": [
+    "the-missing-link"
+   ]
+  },
+  {
+   "id": "sp-mossy-mediator",
+   "name": "Mossy Mediator",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Rifle with a unique finish.",
+   "where": "Southwind, Mariana County.",
+   "map": 3018
+  },
+  {
+   "id": "sp-neon-sunset-type-9",
+   "name": "Neon Sunset Type 9",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Salton, Vice-Dale County.",
+   "map": 3047
+  },
+  {
+   "id": "sp-nite-raptor-k17",
+   "name": "Nite Raptor K17",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "North of Balsero, Leonard County.",
+   "map": 3042
+  },
+  {
+   "id": "sp-nitepower-az1200",
+   "name": "Nitepower AZ1200",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "North of Balsero, Leonard County.",
+   "map": 3041
+  },
+  {
+   "id": "sp-pilot-pete-s-kz-59",
+   "name": "Pilot Pete's KZ-59",
+   "type": "Special version",
+   "icon": "star",
+   "text": "One-of-a-kind assault rifle.",
+   "where": "In the hangar at Sundown Private Airfield, in the optional mission \"The Last Mile\". The door code is 3718. Missable."
+  },
+  {
+   "id": "pipe",
+   "name": "Pipe",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "pipe-wrench",
+   "name": "Pipe Wrench",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "pool-cue",
+   "name": "Pool Cue",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-ptt-youngin-k17",
+   "name": "PTT Youngin$ K17",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Southside, Vice-Dale County.",
+   "map": 3051
+  },
+  {
+   "id": "sp-quarter-mile-es9",
+   "name": "Quarter Mile ES9",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Waxman Island, Vice-Dale County.",
+   "map": 3065
+  },
+  {
+   "id": "sp-redneck-w-22",
+   "name": "Redneck W-22",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Rifle with a unique finish.",
+   "where": "Northeast of West Kalaga, Lummox County.",
+   "map": 3102
+  },
+  {
+   "id": "sp-ride-free-h-l-38",
+   "name": "Ride Free H&L .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "East of Ambrosia, Leonard County.",
+   "map": 3080
+  },
+  {
+   "id": "sp-rogue-alpha-drx",
+   "name": "Rogue Alpha DRX",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Downtown, Vice-Dale County.",
+   "map": 3077
+  },
+  {
+   "id": "sp-san4san-gorse-425",
+   "name": "San4San Gorse 425",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Rockridge, Vice-Dale County.",
+   "map": 3073
+  },
+  {
+   "id": "sp-san4san-k17",
+   "name": "San4San K17",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Stockyard, Vice-Dale County.",
+   "map": 3069
+  },
+  {
+   "id": "sp-san4san-kz-59",
+   "name": "San4San KZ-59",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "La Perle, Vice-Dale County.",
+   "map": 3072
+  },
+  {
+   "id": "sp-sand-storm-es9",
+   "name": "Sand Storm ES9",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 3055
+  },
+  {
+   "id": "schlamm-drx",
+   "name": "Schlamm DRX",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Schlamm."
+  },
+  {
+   "id": "schlamm-dw-9",
+   "name": "Schlamm DW-9",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: Schlamm."
+  },
+  {
+   "id": "scorpio-akulus",
+   "name": "Scorpio Akulus",
+   "type": "Revolver",
+   "icon": "gun",
+   "text": "Make: Scorpio."
+  },
+  {
+   "id": "scorpio-nipper-38",
+   "name": "Scorpio Nipper .38",
+   "type": "Pistol",
+   "icon": "gun",
+   "text": "Make: Scorpio."
+  },
+  {
+   "id": "sp-scrapper-vf5c",
+   "name": "Scrapper VF5C",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Northwest of Port Gellhorn, Kelly County.",
+   "map": 3090
+  },
+  {
+   "id": "sp-shack-attack-w-14",
+   "name": "Shack Attack W-14",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Rifle with a unique finish.",
+   "where": "Grassrivers, Mariana County.",
+   "map": 3034
+  },
+  {
+   "id": "sp-shark-knife",
+   "name": "Shark Knife",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Melee with a unique finish.",
+   "where": "Northeast of Bonanza, Lummox County.",
+   "map": 3108
+  },
+  {
+   "id": "shovel",
+   "name": "Shovel",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "shrewsbury-drifter",
+   "name": "Shrewsbury Drifter",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Shrewsbury."
+  },
+  {
+   "id": "shrewsbury-hobo",
+   "name": "Shrewsbury Hobo",
+   "type": "Shotgun",
+   "icon": "gun",
+   "text": "Make: Shrewsbury."
+  },
+  {
+   "id": "shrewsbury-sm-69",
+   "name": "Shrewsbury SM-69",
+   "type": "Sniper rifle",
+   "icon": "scope",
+   "text": "Make: Shrewsbury."
+  },
+  {
+   "id": "shrewsbury-sms-01",
+   "name": "Shrewsbury SMS-01",
+   "type": "Sniper rifle",
+   "icon": "scope",
+   "text": "Make: Shrewsbury."
+  },
+  {
+   "id": "sledgehammer",
+   "name": "Sledgehammer",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-smuggler-gorse-425",
+   "name": "Smuggler Gorse 425",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Northeast of Southwind, Mariana County.",
+   "map": 3019
+  },
+  {
+   "id": "sp-soldier-s-combat-knife",
+   "name": "Soldier's Combat Knife",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Melee with a unique finish.",
+   "where": "Southwest of Grassrivers, Mariana County.",
+   "map": 3031
+  },
+  {
+   "id": "spade",
+   "name": "Spade",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-spangled-vatra",
+   "name": "Spangled Vatra",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Submachine gun with a unique finish.",
+   "where": "Southwest of Rockridge, Vice-Dale County.",
+   "map": 3109
+  },
+  {
+   "id": "sp-star-spangled-556",
+   "name": "Star Spangled 556",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Southside, Vice-Dale County.",
+   "map": 3053
+  },
+  {
+   "id": "sticky-bomb",
+   "name": "Sticky Bomb",
+   "type": "Explosive",
+   "icon": "bomb",
+   "text": ""
+  },
+  {
+   "id": "sp-stoner-k17-mcd",
+   "name": "Stoner K17 MCD",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Ambrosia, Kelly County.",
+   "map": 3084
+  },
+  {
+   "id": "survival-knife",
+   "name": "Survival Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-swamp-bait-akulus",
+   "name": "Swamp Bait Akulus",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Revolver with a unique finish.",
+   "where": "Southwest of Hamlet, Mariana County.",
+   "map": 3025
+  },
+  {
+   "id": "switchblade",
+   "name": "Switchblade",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-tallaloko-knife",
+   "name": "Tallaloko Knife",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Melee with a unique finish.",
+   "where": "East of Tallaloko, Lummox County.",
+   "map": 3098
+  },
+  {
+   "id": "tennis-racket",
+   "name": "Tennis Racket",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-the-guardian-es18",
+   "name": "The Guardian ES18",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Little Cuba, Vice-Dale County.",
+   "map": 3046
+  },
+  {
+   "id": "sp-the-patriarch-drx",
+   "name": "The Patriarch DRX",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Southwest of Tallaloko, Lummox County.",
+   "map": 3100
+  },
+  {
+   "id": "sp-the-silver-1922",
+   "name": "The Silver 1922",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Hamlet, Vice-Dale County.",
+   "map": 3054
+  },
+  {
+   "id": "sp-throttler-verro",
+   "name": "Throttler Verro",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "North of Belville, Leonard County.",
+   "map": 3079
+  },
+  {
+   "id": "torque-wrench",
+   "name": "Torque Wrench",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-turnt-nipper-38",
+   "name": "Turnt Nipper .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Southwest of Capri, Mariana County.",
+   "map": 3110
+  },
+  {
+   "id": "sp-twin-s-laird-350",
+   "name": "Twin's Laird 350",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Sniper rifle with a unique finish.",
+   "where": "Tallaloko, Lummox County.",
+   "map": 3099
+  },
+  {
+   "id": "sp-unpacked-comshot-12",
+   "name": "Unpacked Comshot 12",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Southwest of Key Lento, Mariana County.",
+   "map": 3021
+  },
+  {
+   "id": "vegetable-knife",
+   "name": "Vegetable Knife",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "sp-vice-city-heathen",
+   "name": "Vice City Heathen",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Assault rifle with a unique finish.",
+   "where": "Washington Beach, Vice-Dale County.",
+   "map": 3061
+  },
+  {
+   "id": "vom-feuer-vf-g1",
+   "name": "Vom Feuer VF-G1",
+   "type": "Assault rifle",
+   "icon": "gun",
+   "text": "Make: Vom Feuer."
+  },
+  {
+   "id": "vom-feuer-vf5",
+   "name": "Vom Feuer VF5",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: Vom Feuer."
+  },
+  {
+   "id": "vom-feuer-vf5c",
+   "name": "Vom Feuer VF5C",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: Vom Feuer."
+  },
+  {
+   "id": "sp-watcher-pro-moreland-850",
+   "name": "Watcher Pro Moreland 850",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "West of Belville, Leonard County.",
+   "map": 3078
+  },
+  {
+   "id": "sp-woodhatch-longshot",
+   "name": "Woodhatch Longshot",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Shotgun with a unique finish.",
+   "where": "Capri, Mariana County.",
+   "map": 3036
+  },
+  {
+   "id": "wortham-roxy-s-w-10",
+   "name": "Wortham Roxy's W-10",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Version of the Wortham W-10 tied to Roxy of Real Dimez.",
+   "where": "A fan guide points to \"Photo/Shoot\". Not yet confirmed by another source.",
+   "missions": [
+    "photo-shoot"
+   ]
+  },
+  {
+   "id": "wortham-w-10",
+   "name": "Wortham W-10",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: Wortham."
+  },
+  {
+   "id": "wortham-w-14",
+   "name": "Wortham W-14",
+   "type": "Tactical rifle",
+   "icon": "gun",
+   "text": "Make: Wortham."
+  },
+  {
+   "id": "wortham-w-22",
+   "name": "Wortham W-22",
+   "type": "Tactical rifle",
+   "icon": "gun",
+   "text": "Make: Wortham."
+  },
+  {
+   "id": "wortham-wcr1",
+   "name": "Wortham WCR1",
+   "type": "Revolver",
+   "icon": "gun",
+   "text": "Make: Wortham."
+  },
+  {
+   "id": "wrench",
+   "name": "Wrench",
+   "type": "Melee",
+   "icon": "melee",
+   "text": ""
+  },
+  {
+   "id": "zhang-wu-type-9",
+   "name": "Zhang Wu Type 9",
+   "type": "Submachine gun",
+   "icon": "gun",
+   "text": "Make: Zhang Wu."
+  },
+  {
+   "id": "sp-zodiac-nipper-38",
+   "name": "Zodiac Nipper .38",
+   "type": "Special version",
+   "icon": "star",
+   "text": "Pistol with a unique finish.",
+   "where": "Ocean Beach, Vice-Dale County.",
+   "map": 3060
+  }
+ ],
+ "items": [
+  {
+   "id": "binoculars",
+   "name": "Binoculars",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Zooms in on enemies, robbery spots and animals.",
+   "where": "Mission \"Gone Fishing\".",
+   "missions": [
+    "gone-fishing"
+   ]
+  },
+  {
+   "id": "body-armor",
+   "name": "Body Armor",
+   "type": "Gear",
+   "icon": "gear",
+   "text": "Protects you from gunfire. There is also a cheat that gives you one."
+  },
+  {
+   "id": "cards",
+   "name": "Collectible Cards",
+   "type": "Collectible",
+   "icon": "star",
+   "text": "They come in sets scattered around the map. All 24 Vice City Flamingos cards unlock the Bubblegum cheat."
+  },
+  {
+   "id": "watches",
+   "name": "Collectible Watches",
+   "type": "Collectible",
+   "icon": "star",
+   "text": "Finding 10 and then 20 watches unlocks the cheats that control the time of day."
+  },
+  {
+   "id": "cut-off-tool",
+   "name": "Cut-Off Tool",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Cuts the locks on the yellow Scoop containers.",
+   "where": "Mission \"Meet the Heders\".",
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "duffel-bag",
+   "name": "Duffel Bag",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Carries marked bills, jewelry and drugs to a drop-off.",
+   "where": "Mission \"Lab Fees\".",
+   "missions": [
+    "lab-fees"
+   ]
+  },
+  {
+   "id": "dye-pack-jammer",
+   "name": "Dye Pack Jammer",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Stops dye packs from ruining cash stolen from banks.",
+   "where": "Mission \"Credit Check\".",
+   "missions": [
+    "credit-check"
+   ]
+  },
+  {
+   "id": "fishing-rod",
+   "name": "Fishing Rod",
+   "type": "Gear",
+   "icon": "gear",
+   "text": "Used to fish all around Leonida. Catching 100 fish unlocks the Fisheye cheat."
+  },
+  {
+   "id": "flashlight",
+   "name": "Flashlight",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Lights up dark places.",
+   "where": "Mission \"Gone Fishing\".",
+   "missions": [
+    "gone-fishing"
+   ]
+  },
+  {
+   "id": "headphones",
+   "name": "Headphones",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Bought at electronics stores."
+  },
+  {
+   "id": "key-cloner",
+   "name": "Key Cloner",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Lets you take high-end keyless cars.",
+   "where": "Mission \"Clonin' Keys, Makin' Gs\".",
+   "missions": [
+    "clonin-keys-makin-gs"
+   ]
+  },
+  {
+   "id": "masks",
+   "name": "Masks",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Hide your face during crimes. Sold at Ammu-Nation and clothing stores."
+  },
+  {
+   "id": "metal-detector",
+   "name": "Metal Detector",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Finds metal objects nearby, even underwater.",
+   "where": "Mission \"Island Dreams\".",
+   "missions": [
+    "island-dreams"
+   ]
+  },
+  {
+   "id": "parachute",
+   "name": "Parachute",
+   "type": "Gear",
+   "icon": "gear",
+   "text": "For jumping from planes and buildings. There is also a cheat that gives you one."
+  },
+  {
+   "id": "pry-bar",
+   "name": "Pry Bar",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Opens sealed crates.",
+   "where": "Mission \"Meet the Heders\".",
+   "missions": [
+    "meet-the-heders"
+   ]
+  },
+  {
+   "id": "slim-jim",
+   "name": "Slim Jim",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Opens car doors without breaking the glass or setting off the alarm.",
+   "where": "Mission \"Moses\".",
+   "missions": [
+    "moses"
+   ]
+  },
+  {
+   "id": "snap-gun",
+   "name": "Snap Gun",
+   "type": "Equipment",
+   "icon": "tool",
+   "text": "Unlocks doors without triggering the alarm. Yasmani hands it over during his jewelry jobs."
+  },
+  {
+   "id": "zombix",
+   "name": "Zombix",
+   "type": "Health",
+   "icon": "heal",
+   "text": "Medication sold at convenience stores that restores health. It works less well if you use it too often."
+  }
+ ]
+}

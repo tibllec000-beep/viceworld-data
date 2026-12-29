@@ -95,6 +95,9 @@
       "de": "Nebenfigur", "ru": "Второстепенный персонаж", "pl": "Postać drugoplanowa", "tr": "Yan karakter", "ar": "شخصية ثانوية",
       "hi": "सहायक किरदार", "ja": "サブキャラクター", "ko": "조연", "zh": "配角", "id": "Karakter pendukung"
     },
+    "minor": {"en": "Minor character", "pt": "Participação", "es": "Personaje menor", "fr": "Personnage mineur", "it": "Personaggio minore", "de": "Kleinere Rolle", "ru": "Эпизодический персонаж", "pl": "Postać epizodyczna", "tr": "Küçük rol", "ar": "دور صغير", "hi": "छोटा किरदार", "ja": "脇役", "ko": "단역", "zh": "次要角色", "id": "Karakter kecil"},
+    "stranger": {"en": "Strangers & Freaks", "pt": "Estranhos e doidos", "es": "Extraños y locos", "fr": "Étrangers et originaux", "it": "Estranei e svitati", "de": "Fremde & Freaks", "ru": "Незнакомцы и чудаки", "pl": "Nieznajomi i dziwacy", "tr": "Yabancılar ve Tuhaflar", "ar": "غرباء وغريبو أطوار", "hi": "अजनबी और सनकी", "ja": "見知らぬ変人たち", "ko": "낯선 사람과 괴짜", "zh": "陌生人与怪胎", "id": "Orang Asing & Aneh"},
+    "animal": {"en": "Animal", "pt": "Animal", "es": "Animal", "fr": "Animal", "it": "Animale", "de": "Tier", "ru": "Животное", "pl": "Zwierzę", "tr": "Hayvan", "ar": "حيوان", "hi": "जानवर", "ja": "動物", "ko": "동물", "zh": "动物", "id": "Hewan"},
     "duo": {
       "en": "Rap duo", "pt": "Dupla de rap", "es": "Dúo de rap", "fr": "Duo de rap", "it": "Duo rap",
       "de": "Rap-Duo", "ru": "Рэп-дуэт", "pl": "Duet rapowy", "tr": "Rap ikilisi", "ar": "ثنائي راب",
@@ -114,14 +117,5 @@
       "extras": ["Trivia", "Influence", "Abilities", "Skills"]
     }
   },
-  "characters": [
-    { "id": "jason", "page": "Jason Duval", "color": "#00A3FF", "spoilers": ["missions"], "role": "protagonist" },
-    { "id": "lucia", "page": "Lucia Caminos", "color": "#FF2D95", "spoilers": ["missions"], "role": "protagonist" },
-    { "id": "cal", "page": "Cal Hampton", "color": "#22C55E", "spoilers": ["missions"], "role": "supporting" },
-    { "id": "boobie", "page": "Boobie Ike", "color": "#FACC15", "spoilers": ["missions"], "role": "supporting" },
-    { "id": "drequan", "page": "Dre'Quan Priest", "color": "#8B5CF6", "spoilers": ["missions"], "role": "supporting" },
-    { "id": "realdimez", "page": "Real Dimez", "color": "#F97316", "spoilers": ["missions"], "role": "duo" },
-    { "id": "raul", "page": "Raul Bautista", "color": "#EF4444", "spoilers": ["missions"], "role": "supporting" },
-    { "id": "brian", "page": "Brian Heder", "color": "#14B8A6", "spoilers": ["missions"], "role": "supporting" }
-  ]
+  "characters": []
 }

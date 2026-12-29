@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-09T01:58:03.508Z",
- "hash": "dceeba26cc0774c9",
+ "updatedAt": "2026-12-29T05:27:58.308Z",
+ "hash": "33f28737475d5c4b",
  "lang": "ja",
  "license": {
   "text": "CC BY-SA 3.0, GTA Wiki (Fandom)",
@@ -8,61 +8,354 @@
  },
  "characters": [
   {
-   "id": "jason",
-   "name": "Jason Duval",
-   "role": "主人公",
-   "age": null,
-   "image": null,
-   "color": "#00A3FF",
-   "spoilers": [
-    "missions"
-   ],
-   "sections": {
-    "story": "ジェイソンは『Grand Theft Auto VI』の2人の主人公の1人。小悪党や詐欺師に囲まれて育った。荒れた青春から抜け出そうと軍に入ったのち、Leonida Keysに流れ着き、地元の麻薬密売人のもとで得意な仕事をこなしている。",
-    "narrative": "ジェイソンは楽な暮らしを望んでいるが、状況は厳しくなる一方。ルシアとの相棒関係が物語の中心となる。",
-    "extras": "ジェイソンはRockstar Gamesが公開した2本の公式トレーラーの両方に登場している。"
-   },
-   "source": {
-    "title": "GTA Wiki: Jason Duval",
-    "url": "https://gta.fandom.com/wiki/Jason_Duval"
-   }
-  },
-  {
-   "id": "lucia",
-   "name": "Lucia Caminos",
-   "role": "主人公",
-   "age": null,
-   "image": null,
-   "color": "#FF2D95",
-   "spoilers": [
-    "missions"
-   ],
-   "sections": {
-    "story": "ルシアは『Grand Theft Auto VI』の2人の主人公の1人。幼い頃から父親に戦い方を教わり、それ以来、人生に打ちのめされ続けてきた。家族のために戦ったことで、レオニダの刑務所に入ることになった。",
-    "narrative": "出所したルシアは、より良い人生を築こうと決意し、ジェイソンと手を組む。",
-    "extras": "ルシアは3D時代のメインシリーズGTAで初めて操作可能な女性主人公である。"
-   },
-   "source": {
-    "title": "GTA Wiki: Lucia Caminos",
-    "url": "https://gta.fandom.com/wiki/Lucia_Caminos"
-   }
-  },
-  {
-   "id": "cal",
-   "name": "Cal Hampton",
+   "id": "abe",
+   "name": "Abe Gonzalez",
    "role": "サブキャラクター",
    "age": null,
    "image": null,
-   "color": "#22C55E",
+   "color": "#3B82F6",
    "spoilers": [
     "missions"
    ],
+   "missions": [
+    "lawyer-up"
+   ],
    "sections": {
-    "story": "ジェイソンの友人で、ブライアンの仲間。ビールを片手に沿岸警備隊の無線を盗み聞きし、陰謀論で頭をいっぱいにしながら家にこもっているのが一番落ち着く。底辺の暮らしに満足しているが、ジェイソンにはもっと大きな計画がある。"
+    "story": "Vice City lawyer and partner at the Lucretia Law Group. Jason and Lucia turn to Abe when they need help starting over with new identities.",
+    "missions": "Appears in these story missions:\n• Lawyer Up"
    },
    "source": {
-    "title": "GTA Wiki: Cal Hampton",
-    "url": "https://gta.fandom.com/wiki/Cal_Hampton"
+    "title": "GTA Wiki: Abe Gonzalez",
+    "url": "https://gta.fandom.com/wiki/Abe_Gonzalez"
+   }
+  },
+  {
+   "id": "abel",
+   "name": "Abel",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#A3A3A3",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Member of the San4San gang in Vice City."
+   },
+   "source": {
+    "title": "GTA Wiki: Abel",
+    "url": "https://gta.fandom.com/wiki/Abel"
+   }
+  },
+  {
+   "id": "mendez",
+   "name": "Aldo Méndez",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#64748B",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "tourist-trap",
+    "discharge-time",
+    "whats-in-the-bag",
+    "bricked-up",
+    "sunset",
+    "starting-from-zero",
+    "protective-custody",
+    "the-end-of-the-road"
+   ],
+   "sections": {
+    "story": "Vice City police captain in charge of a task force. A tough man with closely cropped hair, usually seen in tactical gear.",
+    "missions": "Spoiler: he is a corrupt cop and one of Jason and Lucia's main enemies.\n\nAppears in these story missions:\n• Tourist Trap\n• Discharge Time\n• What's in the Bag?\n• Bricked Up\n• Sunset\n• Starting From Zero\n• Protective Custody\n• The End of the Road"
+   },
+   "source": {
+    "title": "GTA Wiki: Aldo Méndez",
+    "url": "https://gta.fandom.com/wiki/Aldo_M%C3%A9ndez"
+   }
+  },
+  {
+   "id": "alvan",
+   "name": "Alvan West",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#84CC16",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Older man behind the Kelly County Tip Line, the number on the missing person posters around Port Gellhorn."
+   },
+   "source": {
+    "title": "GTA Wiki: Alvan West",
+    "url": "https://gta.fandom.com/wiki/Alvan_West"
+   }
+  },
+  {
+   "id": "andrea",
+   "name": "Andrea",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#F59E0B",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "the-missing-link",
+    "too-much-baggage"
+   ],
+   "sections": {
+    "story": "Member of Raul's crew. She handles communications and goes undercover ahead of the big jobs, using the alias Maria.",
+    "missions": "Appears in these story missions:\n• The Missing Link\n• Too Much Baggage"
+   },
+   "source": {
+    "title": "GTA Wiki: Andrea",
+    "url": "https://gta.fandom.com/wiki/Andrea"
+   }
+  },
+  {
+   "id": "andres",
+   "name": "Andrés de León",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#A855F7",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "party-hard",
+    "adventures-in-babysitting"
+   ],
+   "sections": {
+    "story": "Telenovela star and the face of Megamundo, the Spanish-language TV giant. He is married to Petra Navarro and is Rafa's father. Jason and Lucia work security for him.",
+    "missions": "Appears in these story missions:\n• Party Hard\n• Adventures in Babysitting"
+   },
+   "source": {
+    "title": "GTA Wiki: Andrés de León",
+    "url": "https://gta.fandom.com/wiki/Andr%C3%A9s_de_Le%C3%B3n"
+   }
+  },
+  {
+   "id": "andy",
+   "name": "Andy Lee-Scott",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#10B981",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "coming-home",
+    "home-sweet-home"
+   ],
+   "sections": {
+    "story": "Lucia's friend, who works at a bar in the Leonida Keys. She later gets involved with Cellerica, a company that sells vapes as wellness products.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Home Sweet Home"
+   },
+   "source": {
+    "title": "GTA Wiki: Andy Lee-Scott",
+    "url": "https://gta.fandom.com/wiki/Andy_Lee-Scott"
+   }
+  },
+  {
+   "id": "apex",
+   "name": "Apex",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#D6A35C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Wears a lioness suit. She stands with Chase in the fight for furry rights in Leonida."
+   },
+   "source": {
+    "title": "GTA Wiki: Apex",
+    "url": "https://gta.fandom.com/wiki/Apex"
+   }
+  },
+  {
+   "id": "arlo",
+   "name": "Arlo",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#B45309",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Contact of Kordell Grant who runs an underground fight club in Vice City."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "arnold",
+   "name": "Arnold Botero",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#CA8A04",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "hey-arnold"
+   ],
+   "sections": {
+    "story": "Broker who did business with Brian Heder for years and has now gone quiet. He is at the center of the mission \"Hey Arnold!\".",
+    "missions": "Appears in these story missions:\n• Hey Arnold!"
+   },
+   "source": {
+    "title": "GTA Wiki: Arnold Botero",
+    "url": "https://gta.fandom.com/wiki/Arnold_Botero"
+   }
+  },
+  {
+   "id": "auntee",
+   "name": "Aunt Tee",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#DB2777",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Resident of the Venture Apartments in Rockridge. She wears glasses, big curly hair and a floral top."
+   },
+   "source": {
+    "title": "GTA Wiki: Aunt Tee",
+    "url": "https://gta.fandom.com/wiki/Aunt_Tee"
+   }
+  },
+  {
+   "id": "baeluxe",
+   "name": "Bae-Luxe",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#D946EF",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "One half of the rap duo Real Dimez, alongside her school friend Roxy. Her real name is Shequilla Catchings. She is signed to Only Raw Records, run by Dre'Quan and Boobie."
+   },
+   "source": {
+    "title": "GTA Wiki: Bae-Luxe",
+    "url": "https://gta.fandom.com/wiki/Bae-Luxe"
+   }
+  },
+  {
+   "id": "bailey",
+   "name": "Bailey Mitchell",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#2DD4BF",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Andy's mentor, or \"Pillar\", inside Cellerica. She trains Andy and pushes her to recruit more people."
+   },
+   "source": {
+    "title": "GTA Wiki: Bailey Mitchell",
+    "url": "https://gta.fandom.com/wiki/Bailey_Mitchell"
+   }
+  },
+  {
+   "id": "halifax",
+   "name": "Benedict Halifax",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#1D4ED8",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Antiques expert with a British accent who works with Evelyn Andrews in Capri. He wears a navy blazer, round glasses and a red ascot."
+   },
+   "source": {
+    "title": "GTA Wiki: Benedict Halifax",
+    "url": "https://gta.fandom.com/wiki/Benedict_Halifax"
+   }
+  },
+  {
+   "id": "bigmike",
+   "name": "Big Mike",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#F97316",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Business contact of Boobie Ike who is involved in opening a new club."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "billy",
+   "name": "Billy",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#BE123C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Leader of the Thrillbillies, a biker crew that races at the Thrillbilly Mud Club in Kelly County. He offers optional missions."
+   },
+   "source": {
+    "title": "GTA Wiki: Billy (GTA VI)",
+    "url": "https://gta.fandom.com/wiki/Billy_(GTA_VI)"
+   }
+  },
+  {
+   "id": "bones",
+   "name": "Bones",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#78716C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "One of Terro's lieutenants in the M7 gang in Hamlet, along with Viper."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
    }
   },
   {
@@ -75,8 +368,14 @@
    "spoilers": [
     "missions"
    ],
+   "missions": [
+    "welcome-to-vice-city",
+    "boobie-time",
+    "bricked-up"
+   ],
    "sections": {
-    "story": "過去を合法的な帝国に変えたVice Cityのストリートの伝説。不動産、ストリップクラブ、レコーディングスタジオを持つ。商談になるまではずっと笑顔。最大の賭けは、ドレクワンと運営するレーベル「Only Raw Records」だ。"
+    "story": "過去を合法的な帝国に変えたVice Cityのストリートの伝説。不動産、ストリップクラブ、レコーディングスタジオを持つ。商談になるまではずっと笑顔。最大の賭けは、ドレクワンと運営するレーベル「Only Raw Records」だ。",
+    "missions": "Appears in these story missions:\n• Welcome to Vice City\n• Boobie Time\n• Bricked Up"
    },
    "source": {
     "title": "GTA Wiki: Boobie Ike",
@@ -84,57 +383,22 @@
    }
   },
   {
-   "id": "drequan",
-   "name": "Dre'Quan Priest",
-   "role": "サブキャラクター",
+   "id": "bret",
+   "name": "Bret Vogel",
+   "role": "見知らぬ変人たち",
    "age": null,
    "image": null,
-   "color": "#8B5CF6",
+   "color": "#65A30D",
    "spoilers": [
     "missions"
    ],
+   "missions": [],
    "sections": {
-    "story": "ギャングというよりは根っからのハスラー。生きるために路上で売人をしていたが、目標はずっと音楽で成功することだった。ブービーと「Only Raw Records」を運営し、Vice Cityのシーンを狙ってデュオ「Real Dimez」と契約したばかり。"
+    "story": "Jason's old Army buddy. He now runs Killtelligence, a hunting business, and hands out missions about rare animals."
    },
    "source": {
-    "title": "GTA Wiki: Dre'Quan Priest",
-    "url": "https://gta.fandom.com/wiki/Dre'Quan_Priest"
-   }
-  },
-  {
-   "id": "realdimez",
-   "name": "Real Dimez",
-   "role": "ラップデュオ",
-   "age": null,
-   "image": null,
-   "color": "#F97316",
-   "spoilers": [
-    "missions"
-   ],
-   "sections": {
-    "story": "高校時代からの友人ベイ・ラックスとロキシーは、バズった曲と途切れないSNS発信でラップデュオ「Real Dimez」になった。地元ラッパーDWNPLYとの初期のヒットで有名になり、5年後の今、再びヒットを狙って「Only Raw Records」と契約した。"
-   },
-   "source": {
-    "title": "GTA Wiki: Real Dimez",
-    "url": "https://gta.fandom.com/wiki/Real_Dimez"
-   }
-  },
-  {
-   "id": "raul",
-   "name": "Raul Bautista",
-   "role": "サブキャラクター",
-   "age": null,
-   "image": null,
-   "color": "#EF4444",
-   "spoilers": [
-    "missions"
-   ],
-   "sections": {
-    "story": "自信に満ちた魅力的なベテラン銀行強盗。大きなリスクを取れる新しい人材を常に探している。Vice Cityでジェイソンとルシアの師匠のような存在になるが、その無謀さが強盗のたびに危険を大きくしていく。"
-   },
-   "source": {
-    "title": "GTA Wiki: Raul Bautista",
-    "url": "https://gta.fandom.com/wiki/Raul_Bautista"
+    "title": "GTA Wiki: Bret Vogel",
+    "url": "https://gta.fandom.com/wiki/Bret_Vogel"
    }
   },
   {
@@ -147,12 +411,2375 @@
    "spoilers": [
     "missions"
    ],
+   "missions": [
+    "gone-fishing",
+    "lab-fees",
+    "unwanted-attention",
+    "pipework",
+    "hey-arnold",
+    "coming-home",
+    "down-to-earth",
+    "clear-skies",
+    "swamped",
+    "don-gone",
+    "meet-the-heders",
+    "company-property"
+   ],
    "sections": {
-    "story": "Keysの密輸黄金時代を知る昔気質の運び屋。今も3人目の妻ローリと一緒に、自分のボートヤードを通じてブツを流している。地元のゆすりを手伝う限り、ジェイソンを自分の物件に家賃なしで住まわせている。"
+    "story": "Keysの密輸黄金時代を知る昔気質の運び屋。今も3人目の妻ローリと一緒に、自分のボートヤードを通じてブツを流している。地元のゆすりを手伝う限り、ジェイソンを自分の物件に家賃なしで住まわせている。",
+    "missions": "Appears in these story missions:\n• Gone Fishing\n• Lab Fees\n• Unwanted Attention\n• Pipework\n• Hey Arnold!\n• Coming Home\n• Down to Earth\n• Clear Skies\n• Swamped\n• Don Gone\n• Meet the Heders\n• Company Property"
    },
    "source": {
     "title": "GTA Wiki: Brian Heder",
     "url": "https://gta.fandom.com/wiki/Brian_Heder"
+   }
+  },
+  {
+   "id": "briana",
+   "name": "Briana",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#EC4899",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Assistant to Royce Jones of the VYB nightclub."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "burim",
+   "name": "Burim",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#92400E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "day-release",
+    "home-sweet-home",
+    "starting-from-zero"
+   ],
+   "sections": {
+    "story": "Albanian mafia henchman who accompanies Mattia and Kat. He wears a striped polo shirt, sunglasses and an earring.",
+    "missions": "Appears in these story missions:\n• Day Release\n• Home Sweet Home\n• Starting From Zero"
+   },
+   "source": {
+    "title": "GTA Wiki: Burim",
+    "url": "https://gta.fandom.com/wiki/Burim"
+   }
+  },
+  {
+   "id": "cal",
+   "name": "Cal Hampton",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#22C55E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "gone-fishing",
+    "unwanted-attention",
+    "hey-arnold",
+    "feng-shui",
+    "coming-home",
+    "don-gone",
+    "recalibration",
+    "tourist-trap",
+    "discharge-time",
+    "dealers-choice"
+   ],
+   "sections": {
+    "story": "ジェイソンの友人で、ブライアンの仲間。ビールを片手に沿岸警備隊の無線を盗み聞きし、陰謀論で頭をいっぱいにしながら家にこもっているのが一番落ち着く。底辺の暮らしに満足しているが、ジェイソンにはもっと大きな計画がある。",
+    "missions": "Appears in these story missions:\n• Gone Fishing\n• Unwanted Attention\n• Hey Arnold!\n• Feng Shui\n• Coming Home\n• Don Gone\n• Recalibration\n• Tourist Trap\n• Discharge Time\n• Dealer's Choice"
+   },
+   "source": {
+    "title": "GTA Wiki: Cal Hampton",
+    "url": "https://gta.fandom.com/wiki/Cal_Hampton"
+   }
+  },
+  {
+   "id": "cameron",
+   "name": "Cameron",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#0EA5E9",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Sir Todd Bancroft's assistant on treasure hunts around the Keys. Every bit as smug as his boss."
+   },
+   "source": {
+    "title": "GTA Wiki: Cameron",
+    "url": "https://gta.fandom.com/wiki/Cameron"
+   }
+  },
+  {
+   "id": "camila",
+   "name": "Camila Fuentes",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#7C3AED",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "close-surveillance",
+    "operation-savage-glory"
+   ],
+   "sections": {
+    "story": "Leonida senator of Cuban descent, elected in 2025 after a successful singing career.",
+    "missions": "Appears in these story missions:\n• Close Surveillance\n• Operation Savage Glory"
+   },
+   "source": {
+    "title": "GTA Wiki: Camila Fuentes",
+    "url": "https://gta.fandom.com/wiki/Camila_Fuentes"
+   }
+  },
+  {
+   "id": "camilo",
+   "name": "Camilo",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#06B6D4",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Vice City influencer who livestreams everything. You may meet him in a very odd encounter, hiding in the trunk of a car."
+   },
+   "source": {
+    "title": "GTA Wiki: Camilo",
+    "url": "https://gta.fandom.com/wiki/Camilo"
+   }
+  },
+  {
+   "id": "cecilia",
+   "name": "Cecilia Richardson",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#5EEAD4",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Founder and head of Cellerica, a company that sells vapes with promises of health and success."
+   },
+   "source": {
+    "title": "GTA Wiki: Cecilia Richardson",
+    "url": "https://gta.fandom.com/wiki/Cecilia_Richardson"
+   }
+  },
+  {
+   "id": "cesar",
+   "name": "César Navarro",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#1E3A8A",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Head of Megamundo and Petra's father. He is opening the network's first United States headquarters in Vice City."
+   },
+   "source": {
+    "title": "GTA Wiki: César Navarro",
+    "url": "https://gta.fandom.com/wiki/C%C3%A9sar_Navarro"
+   }
+  },
+  {
+   "id": "chase",
+   "name": "Chase",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#F97316",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Furry rights advocate who lives in a fox suit. He is part of The Furverts, along with Apex and Spirit."
+   },
+   "source": {
+    "title": "GTA Wiki: Chase",
+    "url": "https://gta.fandom.com/wiki/Chase"
+   }
+  },
+  {
+   "id": "cisco",
+   "name": "Cisco Delgado",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#DC2626",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "heavy-lifting",
+    "making-gainz",
+    "amateur-hour",
+    "dirty-work",
+    "power-play",
+    "close-surveillance",
+    "vcia-takedown"
+   ],
+   "sections": {
+    "story": "Bodybuilder at Ajax Gym and one of the four members of Kordell Grant's crew. His full first name is Francisco.",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Amateur Hour\n• Dirty Work\n• Power Play\n• Close Surveillance\n• VCIA Takedown"
+   },
+   "source": {
+    "title": "GTA Wiki: Cisco Delgado",
+    "url": "https://gta.fandom.com/wiki/Cisco_Delgado"
+   }
+  },
+  {
+   "id": "dman",
+   "name": "D-Man",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#4D7C0F",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Rowdy naval aviator who picks a fight with Jason at The Rusty Anchor bar in the Keys."
+   },
+   "source": {
+    "title": "GTA Wiki: D-Man",
+    "url": "https://gta.fandom.com/wiki/D-Man"
+   }
+  },
+  {
+   "id": "danica",
+   "name": "Danica Howard",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#475569",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "State prosecutor in Leonida who appears in Chapter 5."
+   },
+   "source": {
+    "title": "GTA Wiki: Danica Howard",
+    "url": "https://gta.fandom.com/wiki/Danica_Howard"
+   }
+  },
+  {
+   "id": "dante",
+   "name": "Dante Fresh",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#E11D48",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "watch-it",
+    "fresh-evidence"
+   ],
+   "sections": {
+    "story": "Vice City rapper and music executive with a mansion on Starfish Island. He used to work with Royce Jones.",
+    "missions": "Appears in these story missions:\n• Watch It\n• Fresh Evidence"
+   },
+   "source": {
+    "title": "GTA Wiki: Dante Fresh",
+    "url": "https://gta.fandom.com/wiki/Dante_Fresh"
+   }
+  },
+  {
+   "id": "dardan",
+   "name": "Dardan",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#57534E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "coming-home",
+    "starting-from-zero",
+    "taking-liberties",
+    "doggie-bag",
+    "vc-baby",
+    "operation-savage-glory",
+    "protective-custody",
+    "the-end-of-the-road"
+   ],
+   "sections": {
+    "story": "Albanian mafia man who stays close to Giorgio Gallo at his Vice City penthouse.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Starting From Zero\n• Taking Liberties\n• Doggie Bag\n• VC Baby\n• Operation Savage Glory\n• Protective Custody\n• The End of the Road"
+   },
+   "source": {
+    "title": "GTA Wiki: Dardan (Grand Theft Auto VI)",
+    "url": "https://gta.fandom.com/wiki/Dardan_(Grand_Theft_Auto_VI)"
+   }
+  },
+  {
+   "id": "davy",
+   "name": "Davy",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#EA580C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Known on the game's social media for his mugshot, with an orange uniform and face tattoos."
+   },
+   "source": {
+    "title": "GTA Wiki: Davy",
+    "url": "https://gta.fandom.com/wiki/Davy"
+   }
+  },
+  {
+   "id": "jeff",
+   "name": "Dodo Jeff",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#0D9488",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Member of Dodos Rising, a radical animal rights group."
+   },
+   "source": {
+    "title": "GTA Wiki: Dodo Jeff",
+    "url": "https://gta.fandom.com/wiki/Dodo_Jeff"
+   }
+  },
+  {
+   "id": "noah",
+   "name": "Dodo Noah",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#15803D",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Member of Dodos Rising, a radical animal rights group."
+   },
+   "source": {
+    "title": "GTA Wiki: Dodo Noah",
+    "url": "https://gta.fandom.com/wiki/Dodo_Noah"
+   }
+  },
+  {
+   "id": "rosebud",
+   "name": "Dodo Rosebud",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#F43F5E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Marine animal activist and member of Dodos Rising. She calls herself an empath and is devoted to the group's leader, Yvonne."
+   },
+   "source": {
+    "title": "GTA Wiki: Dodo Rosebud",
+    "url": "https://gta.fandom.com/wiki/Dodo_Rosebud"
+   }
+  },
+  {
+   "id": "tyler",
+   "name": "Dodo Tyler",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#CA8A04",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Dodos Rising activist whose cause is stopping fracking."
+   },
+   "source": {
+    "title": "GTA Wiki: Dodo Tyler",
+    "url": "https://gta.fandom.com/wiki/Dodo_Tyler"
+   }
+  },
+  {
+   "id": "dolores",
+   "name": "Dolores",
+   "role": "動物",
+   "age": null,
+   "image": null,
+   "color": "#FB923C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "feng-shui",
+    "day-release"
+   ],
+   "sections": {
+    "story": "Corn snake that lives in a terrarium at Jason's house. She belongs to Brian, but Jason looks after her. Feeding her once a day boosts Focus.",
+    "missions": "Appears in these story missions:\n• Feng Shui\n• Day Release"
+   },
+   "source": {
+    "title": "GTA Wiki: Dolores",
+    "url": "https://gta.fandom.com/wiki/Dolores"
+   }
+  },
+  {
+   "id": "donatello",
+   "name": "Donatello Lambrini",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#6366F1",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Actor with a huge social media following."
+   },
+   "source": {
+    "title": "GTA Wiki: Donatello Lambrini",
+    "url": "https://gta.fandom.com/wiki/Donatello_Lambrini"
+   }
+  },
+  {
+   "id": "donnie",
+   "name": "Donnie Carter",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#8B5CF6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "prologue",
+    "gone-fishing",
+    "gear-up",
+    "hey-arnold",
+    "coming-home",
+    "clean-up-after-donnie",
+    "clear-skies",
+    "swamped",
+    "don-gone",
+    "protective-custody"
+   ],
+   "sections": {
+    "story": "Seaplane pilot who makes deliveries for Brian in the Keys and buys stolen goods. Trouble tends to find him.",
+    "missions": "Appears in these story missions:\n• Prologue\n• Gone Fishing\n• Gear Up\n• Hey Arnold!\n• Coming Home\n• Clean Up After Donnie\n• Clear Skies\n• Swamped\n• Don Gone\n• Protective Custody"
+   },
+   "source": {
+    "title": "GTA Wiki: Donnie Carter",
+    "url": "https://gta.fandom.com/wiki/Donnie_Carter"
+   }
+  },
+  {
+   "id": "drbill",
+   "name": "Dr. Bill",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#2563EB",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Retired doctor who used to supply Dunk with prescription drugs. His real name is William Howard."
+   },
+   "source": {
+    "title": "GTA Wiki: Dr. Bill",
+    "url": "https://gta.fandom.com/wiki/Dr._Bill"
+   }
+  },
+  {
+   "id": "merle",
+   "name": "Dr. Merle",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#0F766E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Merle O'Shaughnessy, a researcher chasing a grand conspiracy around the name \"Node\"."
+   },
+   "source": {
+    "title": "GTA Wiki: Merle O'Shaughnessy",
+    "url": "https://gta.fandom.com/wiki/Merle_O'Shaughnessy"
+   }
+  },
+  {
+   "id": "drequan",
+   "name": "Dre'Quan Priest",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#8B5CF6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "checking-out",
+    "welcome-to-vice-city",
+    "dealers-choice",
+    "top-billing",
+    "ride-or-die",
+    "cooties",
+    "photo-shoot",
+    "watch-it",
+    "fresh-evidence",
+    "headliners"
+   ],
+   "sections": {
+    "story": "ギャングというよりは根っからのハスラー。生きるために路上で売人をしていたが、目標はずっと音楽で成功することだった。ブービーと「Only Raw Records」を運営し、Vice Cityのシーンを狙ってデュオ「Real Dimez」と契約したばかり。",
+    "missions": "Appears in these story missions:\n• Checking Out\n• Welcome to Vice City\n• Dealer's Choice\n• Top Billing\n• Ride or Die\n• Cooties\n• Photo/Shoot\n• Watch It\n• Fresh Evidence\n• Headliners"
+   },
+   "source": {
+    "title": "GTA Wiki: Dre'Quan Priest",
+    "url": "https://gta.fandom.com/wiki/Dre'Quan_Priest"
+   }
+  },
+  {
+   "id": "dumpster",
+   "name": "Dumpster Lawyer",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#166534",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Attorney who lives in Vice City's dumpsters and may offer you a hiding place in one."
+   },
+   "source": {
+    "title": "GTA Wiki: Dumpster Lawyer",
+    "url": "https://gta.fandom.com/wiki/Dumpster_Lawyer"
+   }
+  },
+  {
+   "id": "dunk",
+   "name": "Dunk Porter",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#D97706",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "girls-trip",
+    "slam-dunk",
+    "dubious-provenance"
+   ],
+   "sections": {
+    "story": "Port Gellhorn pill dealer who lives in a trailer with his dog, Peaches. He meets Lucia through Vicki and later buys stolen goods.",
+    "missions": "Appears in these story missions:\n• Girl's Trip\n• Slam Dunk\n• Dubious Provenance"
+   },
+   "source": {
+    "title": "GTA Wiki: Dunk Porter",
+    "url": "https://gta.fandom.com/wiki/Dunk_Porter"
+   }
+  },
+  {
+   "id": "dwnply",
+   "name": "DWNPLY",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#EF4444",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "top-billing",
+    "ride-or-die",
+    "cooties",
+    "headliners"
+   ],
+   "sections": {
+    "story": "Famous Vice City rapper. Years ago he recorded the hit that launched Real Dimez. His real name is Gilbert Quinton Allen.",
+    "missions": "Appears in these story missions:\n• Top Billing\n• Ride or Die\n• Cooties\n• Headliners"
+   },
+   "source": {
+    "title": "GTA Wiki: DWNPLY",
+    "url": "https://gta.fandom.com/wiki/DWNPLY"
+   }
+  },
+  {
+   "id": "eddie",
+   "name": "Eddie Acosta",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#EAB308",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Crypto enthusiast Jason meets at the Y Hotel in Ocean Beach. He invites you to his party."
+   },
+   "source": {
+    "title": "GTA Wiki: Eddie Acosta",
+    "url": "https://gta.fandom.com/wiki/Eddie_Acosta"
+   }
+  },
+  {
+   "id": "elonzo",
+   "name": "Elonzo",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#C026D3",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Andrés de León's inseparable friend."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "emelda",
+   "name": "Emelda",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#94A3B8",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Maid at Andrés de León's Starfish Island mansion."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "evelyn",
+   "name": "Evelyn Andrews",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#0D9488",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "dubious-provenance"
+   ],
+   "sections": {
+    "story": "Owner of the Evelyn Andrews Antiques shop in Capri.",
+    "missions": "Appears in these story missions:\n• Dubious Provenance"
+   },
+   "source": {
+    "title": "GTA Wiki: Evelyn Andrews",
+    "url": "https://gta.fandom.com/wiki/Evelyn_Andrews"
+   }
+  },
+  {
+   "id": "felipe",
+   "name": "Felipe",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#F43F5E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Driver for Raul's crew. White T-shirt, mustache, goatee and sunglasses on top of his head."
+   },
+   "source": {
+    "title": "GTA Wiki: Felipe (GTA VI)",
+    "url": "https://gta.fandom.com/wiki/Felipe_(GTA_VI)"
+   }
+  },
+  {
+   "id": "felix",
+   "name": "Felix the Ten",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#99F6E4",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Cecilia Richardson's personal servant and a \"Ten\" in Cellerica."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "frankie",
+   "name": "Frankie Delight",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#E11D48",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Owner of the Delights club in Port Gellhorn and Vicki's boss."
+   },
+   "source": {
+    "title": "GTA Wiki: Frankie Delight",
+    "url": "https://gta.fandom.com/wiki/Frankie_Delight"
+   }
+  },
+  {
+   "id": "freddie",
+   "name": "Freddie",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#4B5563",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Doomsday prepper and podcaster who lives in a fortified compound in North Leonard County."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "gary",
+   "name": "Gary",
+   "role": "動物",
+   "age": null,
+   "image": null,
+   "color": "#16A34A",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Pet alligator who wears a cowboy hat. He shows up at a yard sale and you can pet him."
+   },
+   "source": {
+    "title": "GTA Wiki: Gary (alligator)",
+    "url": "https://gta.fandom.com/wiki/Gary_(alligator)"
+   }
+  },
+  {
+   "id": "gil",
+   "name": "Gil Reynolds",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#9F1239",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Adult film mogul and head of Booty Bang Entertainment."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "gallo",
+   "name": "Giorgio Gallo",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#F59E0B",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "starting-from-zero",
+    "bird-in-the-hand",
+    "taking-liberties",
+    "vc-baby",
+    "operation-savage-glory",
+    "protective-custody",
+    "the-end-of-the-road"
+   ],
+   "sections": {
+    "story": "Italian shipping magnate, heir and head of the Bilgeco company. He lives in luxury in a Vice City penthouse.",
+    "missions": "Appears in these story missions:\n• Starting From Zero\n• Bird in the Hand\n• Taking Liberties\n• VC Baby\n• Operation Savage Glory\n• Protective Custody\n• The End of the Road"
+   },
+   "source": {
+    "title": "GTA Wiki: Giorgio Gallo",
+    "url": "https://gta.fandom.com/wiki/Giorgio_Gallo"
+   }
+  },
+  {
+   "id": "gustavo",
+   "name": "Gustavo Herrera",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#312E81",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "party-hard",
+    "adventures-in-babysitting",
+    "childs-play"
+   ],
+   "sections": {
+    "story": "César Navarro's head of security. Bald, with a dark mustache and always in a black suit.",
+    "missions": "Appears in these story missions:\n• Party Hard\n• Adventures in Babysitting\n• Child's Play"
+   },
+   "source": {
+    "title": "GTA Wiki: Gustavo Herrera",
+    "url": "https://gta.fandom.com/wiki/Gustavo_Herrera"
+   }
+  },
+  {
+   "id": "hammerlady",
+   "name": "Hammer Lady",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#FBBF24",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Hamlet local who became famous in the game's first trailer with a hammer in each hand."
+   },
+   "source": {
+    "title": "GTA Wiki: Unnamed GTA VI Hamlet woman",
+    "url": "https://gta.fandom.com/wiki/Unnamed_GTA_VI_Hamlet_woman"
+   }
+  },
+  {
+   "id": "jalen",
+   "name": "Jalen Wang",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#10B981",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Manager at Ajax Gym. You will find him at the front desk."
+   },
+   "source": {
+    "title": "GTA Wiki: Jalen Wang",
+    "url": "https://gta.fandom.com/wiki/Jalen_Wang"
+   }
+  },
+  {
+   "id": "jason",
+   "name": "Jason Duval",
+   "role": "主人公",
+   "age": null,
+   "image": null,
+   "color": "#00A3FF",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "ジェイソンは『Grand Theft Auto VI』の2人の主人公の1人。小悪党や詐欺師に囲まれて育った。荒れた青春から抜け出そうと軍に入ったのち、Leonida Keysに流れ着き、地元の麻薬密売人のもとで得意な仕事をこなしている。",
+    "narrative": "ジェイソンは楽な暮らしを望んでいるが、状況は厳しくなる一方。ルシアとの相棒関係が物語の中心となる。",
+    "extras": "ジェイソンはRockstar Gamesが公開した2本の公式トレーラーの両方に登場している。"
+   },
+   "source": {
+    "title": "GTA Wiki: Jason Duval",
+    "url": "https://gta.fandom.com/wiki/Jason_Duval"
+   }
+  },
+  {
+   "id": "jimmy",
+   "name": "Jimmy De Santa",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#C026D3",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "headliners"
+   ],
+   "sections": {
+    "story": "Michael's son from GTA V. He makes a brief appearance, now into cryptocurrency.",
+    "missions": "Appears in these story missions:\n• Headliners"
+   },
+   "source": {
+    "title": "GTA Wiki: Jimmy De Santa",
+    "url": "https://gta.fandom.com/wiki/Jimmy_De_Santa"
+   }
+  },
+  {
+   "id": "joey",
+   "name": "Joey",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#0284C7",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Works at Coastal Auto Care, the garage in Key Lento."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "kamal",
+   "name": "Kamal",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#7E22CE",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "A man Lucia runs into at the Real Dimez party during the mission \"Top Billing\"."
+   },
+   "source": {
+    "title": "GTA Wiki: Kamal",
+    "url": "https://gta.fandom.com/wiki/Kamal"
+   }
+  },
+  {
+   "id": "karim",
+   "name": "Karim",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#0891B2",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "crosstown-traffic",
+    "hidden-charges",
+    "close-surveillance"
+   ],
+   "sections": {
+    "story": "The hacker on Raul's crew. He works from the Stockyard base and handles the technical side of the jobs.",
+    "missions": "Appears in these story missions:\n• Crosstown Traffic\n• Hidden Charges\n• Close Surveillance"
+   },
+   "source": {
+    "title": "GTA Wiki: Karim",
+    "url": "https://gta.fandom.com/wiki/Karim"
+   }
+  },
+  {
+   "id": "karkinos",
+   "name": "Karkinos",
+   "role": "動物",
+   "age": null,
+   "image": null,
+   "color": "#DC2626",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Giant crab created by an experiment, hiding in an abandoned research outpost in Pelican Valley."
+   },
+   "source": {
+    "title": "GTA Wiki: Karkinos",
+    "url": "https://gta.fandom.com/wiki/Karkinos"
+   }
+  },
+  {
+   "id": "kat",
+   "name": "Kat Rosselli",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#FB7185",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "coming-home",
+    "day-release",
+    "tourist-trap",
+    "vc-baby"
+   ],
+   "sections": {
+    "story": "Katerina was Lucia's cellmate in prison and is now Mattia Tauro's girlfriend. She brings Lucia into a world of luxury.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Day Release\n• Tourist Trap\n• VC Baby"
+   },
+   "source": {
+    "title": "GTA Wiki: Katerina Rosselli",
+    "url": "https://gta.fandom.com/wiki/Katerina_Rosselli"
+   }
+  },
+  {
+   "id": "kd",
+   "name": "KD",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#4ADE80",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Club promoter who tends to show up when the music scene heats up."
+   },
+   "source": {
+    "title": "GTA Wiki: KD",
+    "url": "https://gta.fandom.com/wiki/KD"
+   }
+  },
+  {
+   "id": "kentpaul",
+   "name": "Kent Paul",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#60A5FA",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Classic character from GTA: Vice City and San Andreas who makes a cameo in GTA 6."
+   },
+   "source": {
+    "title": "GTA Wiki: Kent Paul",
+    "url": "https://gta.fandom.com/wiki/Kent_Paul"
+   }
+  },
+  {
+   "id": "kenton",
+   "name": "Kenton Rees",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#FACC15",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "hey-arnold",
+    "island-dreams"
+   ],
+   "sections": {
+    "story": "Former criminal and old friend of Brian. Now a boat captain and diver, he runs Island Dreams in Key Lento and is always after treasure.",
+    "missions": "Appears in these story missions:\n• Hey Arnold!\n• Island Dreams"
+   },
+   "source": {
+    "title": "GTA Wiki: Kenton Rees",
+    "url": "https://gta.fandom.com/wiki/Kenton_Rees"
+   }
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin Kueh",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#EF4444",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "One of the three specialists who work for Giorgio Gallo, with Liz Jackson and Vinny Capsik."
+   },
+   "source": {
+    "title": "GTA Wiki: Kevin Kueh",
+    "url": "https://gta.fandom.com/wiki/Kevin_Kueh"
+   }
+  },
+  {
+   "id": "kirk",
+   "name": "Kirk",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#3F6212",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Eccentric hunter obsessed with finding the Skunk Ape, a hairy creature of the Leonida swamps."
+   },
+   "source": {
+    "title": "GTA Wiki: Kirk",
+    "url": "https://gta.fandom.com/wiki/Kirk"
+   }
+  },
+  {
+   "id": "kordell",
+   "name": "Kordell Grant",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#B91C1C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "heavy-lifting",
+    "making-gainz",
+    "dirty-work",
+    "power-play",
+    "team-building",
+    "vcia-takedown"
+   ],
+   "sections": {
+    "story": "Bodybuilder who leads a tight crew at Ajax Gym in Vice City. They train in a private area called the Trauma Floor.",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Dirty Work\n• Power Play\n• Team Building\n• VCIA Takedown"
+   },
+   "source": {
+    "title": "GTA Wiki: Kordell Grant",
+    "url": "https://gta.fandom.com/wiki/Kordell_Grant"
+   }
+  },
+  {
+   "id": "kyle",
+   "name": "Kyle McKittrick",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#EF4444",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Farmer trying to grow giant strawberries near the Starlet Motel. He is looking for a pilot for his crop duster."
+   },
+   "source": {
+    "title": "GTA Wiki: Kyle McKittrick",
+    "url": "https://gta.fandom.com/wiki/Kyle_McKittrick"
+   }
+  },
+  {
+   "id": "linda",
+   "name": "Linda Sykes",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#A16207",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "whats-in-the-bag",
+    "just-moved-in",
+    "checking-out"
+   ],
+   "sections": {
+    "story": "Manager of the Starlet Motel near Port Gellhorn. She does not forgive a late bill.",
+    "missions": "Appears in these story missions:\n• What's in the Bag?\n• Just Moved In\n• Checking Out"
+   },
+   "source": {
+    "title": "GTA Wiki: Linda Sykes",
+    "url": "https://gta.fandom.com/wiki/Linda_Sykes"
+   }
+  },
+  {
+   "id": "liz",
+   "name": "Liz Jackson",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#F43F5E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Navy veteran and Giorgio Gallo's MMA trainer. She is one of his three specialists."
+   },
+   "source": {
+    "title": "GTA Wiki: Liz Jackson",
+    "url": "https://gta.fandom.com/wiki/Liz_Jackson"
+   }
+  },
+  {
+   "id": "lorena",
+   "name": "Lorena Caminos",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#F472B6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Lucia's aunt and Mia's sister. She takes care of the family while Lucia is away."
+   },
+   "source": {
+    "title": "GTA Wiki: Lorena Caminos",
+    "url": "https://gta.fandom.com/wiki/Lorena_Caminos"
+   }
+  },
+  {
+   "id": "lori",
+   "name": "Lori Heder",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#5EEAD4",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "swamped",
+    "meet-the-heders"
+   ],
+   "sections": {
+    "story": "Brian's third wife and his partner at the boat yard in the Keys. She is a good shot, with a custom pink rifle.",
+    "missions": "Appears in these story missions:\n• Swamped\n• Meet the Heders"
+   },
+   "source": {
+    "title": "GTA Wiki: Lori Heder",
+    "url": "https://gta.fandom.com/wiki/Lori_Heder"
+   }
+  },
+  {
+   "id": "lucia",
+   "name": "Lucia Caminos",
+   "role": "主人公",
+   "age": null,
+   "image": null,
+   "color": "#FF2D95",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "ルシアは『Grand Theft Auto VI』の2人の主人公の1人。幼い頃から父親に戦い方を教わり、それ以来、人生に打ちのめされ続けてきた。家族のために戦ったことで、レオニダの刑務所に入ることになった。",
+    "narrative": "出所したルシアは、より良い人生を築こうと決意し、ジェイソンと手を組む。",
+    "extras": "ルシアは3D時代のメインシリーズGTAで初めて操作可能な女性主人公である。"
+   },
+   "source": {
+    "title": "GTA Wiki: Lucia Caminos",
+    "url": "https://gta.fandom.com/wiki/Lucia_Caminos"
+   }
+  },
+  {
+   "id": "mandy",
+   "name": "Mandy",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#F9A8D4",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "pipework"
+   ],
+   "sections": {
+    "story": "One of Brian's tenants in the Keys, with a crush on Jason. She keeps blocking her sink so he has to come back.",
+    "missions": "Appears in these story missions:\n• Pipework"
+   },
+   "source": {
+    "title": "GTA Wiki: Mandy (Grand Theft Auto VI)",
+    "url": "https://gta.fandom.com/wiki/Mandy_(Grand_Theft_Auto_VI)"
+   }
+  },
+  {
+   "id": "marissa",
+   "name": "Marissa Tercio",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#3B82F6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Weazel News reporter covering stories across Leonida."
+   },
+   "source": {
+    "title": "GTA Wiki: Marissa Tercio",
+    "url": "https://gta.fandom.com/wiki/Marissa_Tercio"
+   }
+  },
+  {
+   "id": "mattia",
+   "name": "Mattia Tauro",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#F59E0B",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "coming-home",
+    "day-release",
+    "tourist-trap",
+    "starting-from-zero",
+    "bird-in-the-hand",
+    "taking-liberties",
+    "vc-baby",
+    "the-end-of-the-road"
+   ],
+   "sections": {
+    "story": "Wealthy Italian and Kat's boyfriend. He invites Jason and Lucia out for a day of luxury and then comes up with a job offer.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Day Release\n• Tourist Trap\n• Starting From Zero\n• Bird in the Hand\n• Taking Liberties\n• VC Baby\n• The End of the Road"
+   },
+   "source": {
+    "title": "GTA Wiki: Mattia Tauro",
+    "url": "https://gta.fandom.com/wiki/Mattia_Tauro"
+   }
+  },
+  {
+   "id": "mia",
+   "name": "Mia Caminos",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#EC4899",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "mami-knows-best",
+    "south-leonida-real-estate"
+   ],
+   "sections": {
+    "story": "Lucia's mother. She has just opened her own real estate business in Vice City, Caminos Associates.",
+    "missions": "Appears in these story missions:\n• Mami Knows Best\n• South Leonida Real Estate"
+   },
+   "source": {
+    "title": "GTA Wiki: Mia Caminos",
+    "url": "https://gta.fandom.com/wiki/Mia_Caminos"
+   }
+  },
+  {
+   "id": "mario",
+   "name": "Mitico Mario",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#F97316",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Dancer at the Delights club in Port Gellhorn. He is played by the singer Bad Bunny."
+   },
+   "source": {
+    "title": "GTA Wiki: Mitico Mario",
+    "url": "https://gta.fandom.com/wiki/Mitico_Mario"
+   }
+  },
+  {
+   "id": "monterossa",
+   "name": "Monterossa",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#44403C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Better known as Monty, he is a high-ranking man in the La Polilla Negra cartel."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "moses",
+   "name": "Moses Watkins",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#0EA5E9",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "moses",
+    "daily-driver",
+    "breakfast-run"
+   ],
+   "sections": {
+    "story": "Port Gellhorn mechanic and owner of Watkins Auto Parts. He teaches you to open cars with a slim jim and registers and buys vehicles without trackers.",
+    "missions": "Appears in these story missions:\n• Moses\n• Daily Driver\n• Breakfast Run"
+   },
+   "source": {
+    "title": "GTA Wiki: Moses Watkins",
+    "url": "https://gta.fandom.com/wiki/Moses_Watkins"
+   }
+  },
+  {
+   "id": "yvonne",
+   "name": "Mother Dodo Yvonne",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#22C55E",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Leader of Dodos Rising, a radical animal rights group."
+   },
+   "source": {
+    "title": "GTA Wiki: Mother Dodo Yvonne",
+    "url": "https://gta.fandom.com/wiki/Mother_Dodo_Yvonne"
+   }
+  },
+  {
+   "id": "mangrove",
+   "name": "Mr. Mangrove",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#4D7C0F",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "The name hunter Kirk gives to the Skunk Ape, the hairy creature that haunts the Leonida swamps."
+   },
+   "source": {
+    "title": "GTA Wiki: Mr. Mangrove",
+    "url": "https://gta.fandom.com/wiki/Mr._Mangrove"
+   }
+  },
+  {
+   "id": "nate",
+   "name": "Nate Bozer",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#38BDF8",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "heavy-lifting",
+    "making-gainz",
+    "cash-injections",
+    "dirty-work",
+    "power-play",
+    "close-surveillance",
+    "vcia-takedown"
+   ],
+   "sections": {
+    "story": "Bodybuilder at Ajax Gym and member of Kordell's crew. He befriends Lucia. One of his tattoos reads \"memento mori\".",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Cash Injections\n• Dirty Work\n• Power Play\n• Close Surveillance\n• VCIA Takedown"
+   },
+   "source": {
+    "title": "GTA Wiki: Nate Bozer",
+    "url": "https://gta.fandom.com/wiki/Nate_Bozer"
+   }
+  },
+  {
+   "id": "nicole",
+   "name": "Nicole Park",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#14B8A6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "security-expert",
+    "safe-word"
+   ],
+   "sections": {
+    "story": "Security specialist who designed the vault systems at Sinfrontera National Bank.",
+    "missions": "Appears in these story missions:\n• Security Expert\n• Safe Word"
+   },
+   "source": {
+    "title": "GTA Wiki: Nicole Park",
+    "url": "https://gta.fandom.com/wiki/Nicole_Park"
+   }
+  },
+  {
+   "id": "omar",
+   "name": "Omar Dawoud",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#F97316",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "In charge of hiring baggage handlers at Vice City International Airport."
+   },
+   "source": {
+    "title": "GTA Wiki: Omar Dawoud",
+    "url": "https://gta.fandom.com/wiki/Omar_Dawoud"
+   }
+  },
+  {
+   "id": "paleobro",
+   "name": "Paleo Bro",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#A16207",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "A guy trying to live like a caveman. He taunts a panther and challenges you to a foot race."
+   },
+   "source": {
+    "title": "GTA Wiki: Paleo Bro",
+    "url": "https://gta.fandom.com/wiki/Paleo_Bro"
+   }
+  },
+  {
+   "id": "papaaudacity",
+   "name": "Papa Audacity",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#E11D48",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Stuntman and showman behind the AudaCity brand, complete with its own digital coin. He has a chain of stunt-filled missions."
+   },
+   "source": {
+    "title": "GTA Wiki: Papa Audacity",
+    "url": "https://gta.fandom.com/wiki/Papa_Audacity"
+   }
+  },
+  {
+   "id": "pete",
+   "name": "Pete Galeki",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#1E40AF",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Vice City police sergeant who questions Jason and Lucia in Chapter 1."
+   },
+   "source": {
+    "title": "GTA Wiki: Pete Galeki",
+    "url": "https://gta.fandom.com/wiki/Pete_Galeki"
+   }
+  },
+  {
+   "id": "petra",
+   "name": "Petra Navarro",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#C084FC",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Chief operating officer of Megamundo, César's daughter, Andrés's wife and Rafa's mother."
+   },
+   "source": {
+    "title": "GTA Wiki: Petra Navarro",
+    "url": "https://gta.fandom.com/wiki/Petra_Navarro"
+   }
+  },
+  {
+   "id": "phil",
+   "name": "Phil",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#EA580C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Owner of Phil's Ammu-Nation, one of the biggest gun stores in Leonida. He has a mullet, a big mustache and his own TV ad."
+   },
+   "source": {
+    "title": "GTA Wiki: Phil (GTA VI)",
+    "url": "https://gta.fandom.com/wiki/Phil_(GTA_VI)"
+   }
+  },
+  {
+   "id": "pilotpete",
+   "name": "Pilot Pete",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#0369A1",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "White-bearded smuggler pilot who lives in Colombia. He offers Jason airdrop deliveries around Leonida."
+   },
+   "source": {
+    "title": "GTA Wiki: Pilot Pete",
+    "url": "https://gta.fandom.com/wiki/Pilot_Pete"
+   }
+  },
+  {
+   "id": "rafa",
+   "name": "Rafa de León Navarro",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#38BDF8",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "childs-play"
+   ],
+   "sections": {
+    "story": "Young son of Andrés and Petra, and César Navarro's grandson.",
+    "missions": "Appears in these story missions:\n• Child's Play"
+   },
+   "source": {
+    "title": "GTA Wiki: Rafa de León Navarro",
+    "url": "https://gta.fandom.com/wiki/Rafa_de_Le%C3%B3n_Navarro"
+   }
+  },
+  {
+   "id": "raina",
+   "name": "Raina Koleva",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#A3E635",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "heavy-lifting",
+    "making-gainz",
+    "amateur-hour",
+    "dirty-work",
+    "vcia-takedown"
+   ],
+   "sections": {
+    "story": "Russian bodybuilder at Ajax Gym and member of Kordell's crew. She does not trust people easily.",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Amateur Hour\n• Dirty Work\n• VCIA Takedown"
+   },
+   "source": {
+    "title": "GTA Wiki: Raina Koleva",
+    "url": "https://gta.fandom.com/wiki/Raina_Koleva"
+   }
+  },
+  {
+   "id": "randy",
+   "name": "Randy Kozlov",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#EAB308",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "car-service",
+    "clonin-keys-makin-gs"
+   ],
+   "sections": {
+    "story": "Russian car dealer who runs Leonida Auto World. He buys stolen high-end cars and gives you a list of what he wants.",
+    "missions": "Appears in these story missions:\n• Car Service\n• Clonin' Keys, Makin' Gs"
+   },
+   "source": {
+    "title": "GTA Wiki: Randy Kozlov",
+    "url": "https://gta.fandom.com/wiki/Randy_Kozlov"
+   }
+  },
+  {
+   "id": "raul",
+   "name": "Raul Bautista",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#EF4444",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "car-service",
+    "first-impressions",
+    "crosstown-traffic",
+    "credit-check",
+    "sinfrontera-national-bank",
+    "the-missing-link",
+    "the-cartel-heist",
+    "heavy-lifting",
+    "making-gainz",
+    "fully-catered",
+    "vcia-takedown",
+    "sunset"
+   ],
+   "sections": {
+    "story": "自信に満ちた魅力的なベテラン銀行強盗。大きなリスクを取れる新しい人材を常に探している。Vice Cityでジェイソンとルシアの師匠のような存在になるが、その無謀さが強盗のたびに危険を大きくしていく。",
+    "missions": "Appears in these story missions:\n• Car Service\n• First Impressions\n• Crosstown Traffic\n• Credit Check\n• Sinfrontera National Bank\n• The Missing Link\n• The Cartel Heist\n• Heavy Lifting\n• Making Gainz\n• Fully Catered\n• VCIA Takedown\n• Sunset"
+   },
+   "source": {
+    "title": "GTA Wiki: Raul Bautista",
+    "url": "https://gta.fandom.com/wiki/Raul_Bautista"
+   }
+  },
+  {
+   "id": "raymond",
+   "name": "Raymond",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#F59E0B",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Senior member of the San4San gang. He runs a lab at the Venture Apartments and supplies Boobie."
+   },
+   "source": {
+    "title": "GTA Wiki: Raymond (GTA VI)",
+    "url": "https://gta.fandom.com/wiki/Raymond_(GTA_VI)"
+   }
+  },
+  {
+   "id": "reagan",
+   "name": "Reagan Carter",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#8B5CF6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Host of the true crime podcast Final Act. A former extra who now calls herself a truth seeker."
+   },
+   "source": {
+    "title": "GTA Wiki: Reagan Carter",
+    "url": "https://gta.fandom.com/wiki/Reagan_Carter"
+   }
+  },
+  {
+   "id": "realdimez",
+   "name": "Real Dimez",
+   "role": "ラップデュオ",
+   "age": null,
+   "image": null,
+   "color": "#F97316",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "top-billing",
+    "ride-or-die",
+    "cooties",
+    "photo-shoot",
+    "headliners"
+   ],
+   "sections": {
+    "story": "高校時代からの友人ベイ・ラックスとロキシーは、バズった曲と途切れないSNS発信でラップデュオ「Real Dimez」になった。地元ラッパーDWNPLYとの初期のヒットで有名になり、5年後の今、再びヒットを狙って「Only Raw Records」と契約した。",
+    "missions": "Appears in these story missions:\n• Top Billing\n• Ride or Die\n• Cooties\n• Photo/Shoot\n• Headliners"
+   },
+   "source": {
+    "title": "GTA Wiki: Real Dimez",
+    "url": "https://gta.fandom.com/wiki/Real_Dimez"
+   }
+  },
+  {
+   "id": "rita",
+   "name": "Rita",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#A855F7",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Psychic who works from a striking house in Grayson after 9 PM. She reads Jason's and Lucia's palms."
+   },
+   "source": {
+    "title": "GTA Wiki: Rita",
+    "url": "https://gta.fandom.com/wiki/Rita"
+   }
+  },
+  {
+   "id": "rocky",
+   "name": "Rocky Chavez",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#78716C",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Dealer tied to the Kitty Litter operation that comes up in Tyrone's missions."
+   },
+   "source": {
+    "title": "GTA Wiki: Rocky Chavez",
+    "url": "https://gta.fandom.com/wiki/Rocky_Chavez"
+   }
+  },
+  {
+   "id": "rolo",
+   "name": "Rolo Cristóbal",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#D946EF",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Megamundo game show host who attends the opening of the network's building."
+   },
+   "source": {
+    "title": "GTA Wiki: Rolo Cristóbal",
+    "url": "https://gta.fandom.com/wiki/Rolo_Crist%C3%B3bal"
+   }
+  },
+  {
+   "id": "roxy",
+   "name": "Roxy Rashad",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#A855F7",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "One half of the rap duo Real Dimez, with her friend Bae-Luxe. Hard to miss, with flashy clothes and plenty of gold."
+   },
+   "source": {
+    "title": "GTA Wiki: Roxy Rashad",
+    "url": "https://gta.fandom.com/wiki/Roxy_Rashad"
+   }
+  },
+  {
+   "id": "royce",
+   "name": "Royce Jones",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#6D28D9",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Runs the VYB nightclub in Vice City. Dre'Quan wants to impress him so Real Dimez can play there."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "santino",
+   "name": "Santino",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#0891B2",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Concierge at the Y Hotel in Ocean Beach."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "fitzroy",
+   "name": "Sarah Fitzroy",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#60A5FA",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "unwanted-attention",
+    "protective-custody"
+   ],
+   "sections": {
+    "story": "Hamlet police deputy who takes the badge seriously. She appears in Chapter 5.",
+    "missions": "Appears in these story missions:\n• Unwanted Attention\n• Protective Custody"
+   },
+   "source": {
+    "title": "GTA Wiki: Sarah Fitzroy",
+    "url": "https://gta.fandom.com/wiki/Sarah_Fitzroy"
+   }
+  },
+  {
+   "id": "scarlet",
+   "name": "Scarlet Sun",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#FDE047",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Self-proclaimed psychic who reads auras at a roadside stand."
+   },
+   "source": {
+    "title": "GTA Wiki: Scarlet Sun",
+    "url": "https://gta.fandom.com/wiki/Scarlet_Sun"
+   }
+  },
+  {
+   "id": "shayna",
+   "name": "Shayna",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#FB7185",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Lucia's old friend from her time in prison."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "shirley",
+   "name": "Shirley Baker",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#F472B6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Jason's neighbor in Key Lento. She lives in a pink house, has a little dog named Arugula and loves asking for favors."
+   },
+   "source": {
+    "title": "GTA Wiki: Shirley Baker",
+    "url": "https://gta.fandom.com/wiki/Shirley_Baker"
+   }
+  },
+  {
+   "id": "spirit",
+   "name": "Spirit",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#3B82F6",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Member of The Furverts, with Chase and Apex. He prefers goggles and a blue bandana to a full suit."
+   },
+   "source": {
+    "title": "GTA Wiki: Spirit",
+    "url": "https://gta.fandom.com/wiki/Spirit"
+   }
+  },
+  {
+   "id": "stefanie",
+   "name": "Stefanie Gates",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#84CC16",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Social worker in the Leonida prison system. She is the counselor who talks to Lucia in the prologue."
+   },
+   "source": {
+    "title": "GTA Wiki: Stefanie Gates",
+    "url": "https://gta.fandom.com/wiki/Stefanie_Gates"
+   }
+  },
+  {
+   "id": "terro",
+   "name": "Terro",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#7F1D1D",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Boss of the M7 gang in Hamlet."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "hitman",
+   "name": "The Hitman",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#71717A",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "taking-liberties",
+    "operation-savage-glory"
+   ],
+   "sections": {
+    "story": "A mysterious man of few words. Finding out who he is is part of the fun.",
+    "missions": "Spoiler: the hitman is Niko Bellic, the protagonist of GTA IV.\n\nAppears in these story missions:\n• Taking Liberties\n• Operation Savage Glory"
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "todd",
+   "name": "Todd Bancroft",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#B45309",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Wealthy Englishman who calls himself a master ocean explorer. He is Kenton Rees's rival in treasure hunting."
+   },
+   "source": {
+    "title": "GTA Wiki: Todd Bancroft",
+    "url": "https://gta.fandom.com/wiki/Todd_Bancroft"
+   }
+  },
+  {
+   "id": "tomas",
+   "name": "Tomás Caminos",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#4ADE80",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "another-life"
+   ],
+   "sections": {
+    "story": "Lucia's young son, also known as Tommy. He lives with relatives while she tries to start over.",
+    "missions": "Spoiler: Tomás is the son of Lucia and Jason.\n\nAppears in these story missions:\n• Another Life"
+   },
+   "source": {
+    "title": "GTA Wiki: Tomás Caminos",
+    "url": "https://gta.fandom.com/wiki/Tom%C3%A1s_Caminos"
+   }
+  },
+  {
+   "id": "tyrone",
+   "name": "Tyrone Russo",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#2563EB",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "tyrone",
+    "here-kitty-kitty"
+   ],
+   "sections": {
+    "story": "Leader of a drug crew in La Perle and Boobie's supplier. He is suspicious of Jason from the start.",
+    "missions": "Appears in these story missions:\n• Tyrone\n• Here, Kitty Kitty"
+   },
+   "source": {
+    "title": "GTA Wiki: Tyrone Russo",
+    "url": "https://gta.fandom.com/wiki/Tyrone_Russo"
+   }
+  },
+  {
+   "id": "valentina",
+   "name": "Valentina",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#F0ABFC",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "prologue",
+    "credit-check",
+    "ocean-beach",
+    "lawyer-up",
+    "party-hard",
+    "sunset"
+   ],
+   "sections": {
+    "story": "Banker for Raul's crew. Well connected, she handles the money and finds work for Jason and Lucia. She first appeared in GTA Online.",
+    "missions": "Appears in these story missions:\n• Prologue\n• Credit Check\n• Ocean Beach\n• Lawyer Up\n• Party Hard\n• Sunset"
+   },
+   "source": {
+    "title": "GTA Wiki: Valentina",
+    "url": "https://gta.fandom.com/wiki/Valentina"
+   }
+  },
+  {
+   "id": "vicki",
+   "name": "Vicki",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#E11D48",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "girls-trip",
+    "afternoon-delight"
+   ],
+   "sections": {
+    "story": "Lives in Room 10 at the Starlet Motel and works at the Delights club. She helps Lucia in Chapter 2 and has a score to settle with her boss.",
+    "missions": "Appears in these story missions:\n• Girl's Trip\n• Afternoon Delight"
+   },
+   "source": {
+    "title": "GTA Wiki: Vicki (GTA VI)",
+    "url": "https://gta.fandom.com/wiki/Vicki_(GTA_VI)"
+   }
+  },
+  {
+   "id": "vinny",
+   "name": "Vinny Capsik",
+   "role": "サブキャラクター",
+   "age": null,
+   "image": null,
+   "color": "#65A30D",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [
+    "doggie-bag"
+   ],
+   "sections": {
+    "story": "Navy veteran and one of Giorgio Gallo's three specialists, with Kevin and Liz.",
+    "missions": "Appears in these story missions:\n• Doggie Bag"
+   },
+   "source": {
+    "title": "GTA Wiki: Vinny Capsik",
+    "url": "https://gta.fandom.com/wiki/Vinny_Capsik"
+   }
+  },
+  {
+   "id": "viper",
+   "name": "Viper",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#16A34A",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "One of the leaders of the M7 gang in Hamlet, under Terro."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
+   }
+  },
+  {
+   "id": "wyman",
+   "name": "Wyman",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#B45309",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Mechanic and classic car restorer near Port Gellhorn who runs Wyman's World Auto Salvage. He has a conspiracy theory for everything."
+   },
+   "source": {
+    "title": "GTA Wiki: Wyman",
+    "url": "https://gta.fandom.com/wiki/Wyman"
+   }
+  },
+  {
+   "id": "yago",
+   "name": "Yago Jiménez",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#F97316",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Young street racer with the Hit 'n' Run VC crew. He works at a restaurant in Little Cuba and challenges Jason on the streets."
+   },
+   "source": {
+    "title": "GTA Wiki: Yago Jiménez",
+    "url": "https://gta.fandom.com/wiki/Yago_Jim%C3%A9nez"
+   }
+  },
+  {
+   "id": "yasmani",
+   "name": "Yasmani Cabrera",
+   "role": "見知らぬ変人たち",
+   "age": null,
+   "image": null,
+   "color": "#CA8A04",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "Owner of a smoke shop in Little Cuba. He buys stolen goods and hands out jewelry store jobs."
+   },
+   "source": {
+    "title": "GTA Wiki: Yasmani Cabrera",
+    "url": "https://gta.fandom.com/wiki/Yasmani_Cabrera"
+   }
+  },
+  {
+   "id": "zach",
+   "name": "Zach",
+   "role": "脇役",
+   "age": null,
+   "image": null,
+   "color": "#64748B",
+   "spoilers": [
+    "missions"
+   ],
+   "missions": [],
+   "sections": {
+    "story": "One of the residents of the Starlet Motel in Port Gellhorn."
+   },
+   "source": {
+    "title": "GTA Wiki: Characters in GTA VI",
+    "url": "https://gta.fandom.com/wiki/Characters_in_GTA_VI"
    }
   }
  ]

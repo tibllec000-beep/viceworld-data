@@ -1,0 +1,2820 @@
+[
+ {
+  "id": "abe",
+  "name": "Abe Gonzalez",
+  "page": "Abe Gonzalez",
+  "color": "#3B82F6",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "lawyer-up"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Advogado de Vice City, sócio do escritório Lucretia Law Group. Jason e Lucia procuram Abe quando precisam de ajuda para recomeçar com novas identidades.",
+    "missions": "Aparece nestas missões da história:\n• Assistência jurídica"
+   },
+   "en": {
+    "story": "Vice City lawyer and partner at the Lucretia Law Group. Jason and Lucia turn to Abe when they need help starting over with new identities.",
+    "missions": "Appears in these story missions:\n• Lawyer Up"
+   }
+  }
+ },
+ {
+  "id": "abel",
+  "name": "Abel",
+  "page": "Abel",
+  "color": "#A3A3A3",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Integrante da gangue San4San, de Vice City."
+   },
+   "en": {
+    "story": "Member of the San4San gang in Vice City."
+   }
+  }
+ },
+ {
+  "id": "mendez",
+  "name": "Aldo Méndez",
+  "page": "Aldo Méndez",
+  "color": "#64748B",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "tourist-trap",
+   "discharge-time",
+   "whats-in-the-bag",
+   "bricked-up",
+   "sunset",
+   "starting-from-zero",
+   "protective-custody",
+   "the-end-of-the-road"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Capitão da polícia de Vice City, à frente de uma força-tarefa. É um homem duro, de cabelo bem curto, quase sempre com equipamento tático.",
+    "missions": "Spoiler: é um policial corrupto e um dos grandes inimigos de Jason e Lucia.\n\nAparece nestas missões da história:\n• Armadilha de turista\n• Paciente impaciente\n• O que tem na bolsa?\n• Tijolo por tijolo\n• Tarde\n• Estaca zero\n• Sob custódia\n• Fim da estrada"
+   },
+   "en": {
+    "story": "Vice City police captain in charge of a task force. A tough man with closely cropped hair, usually seen in tactical gear.",
+    "missions": "Spoiler: he is a corrupt cop and one of Jason and Lucia's main enemies.\n\nAppears in these story missions:\n• Tourist Trap\n• Discharge Time\n• What's in the Bag?\n• Bricked Up\n• Sunset\n• Starting From Zero\n• Protective Custody\n• The End of the Road"
+   }
+  }
+ },
+ {
+  "id": "alvan",
+  "name": "Alvan West",
+  "page": "Alvan West",
+  "color": "#84CC16",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Homem de meia-idade que atende a linha de denúncias do condado de Kelly, a dos cartazes de pessoas desaparecidas perto de Port Gellhorn."
+   },
+   "en": {
+    "story": "Older man behind the Kelly County Tip Line, the number on the missing person posters around Port Gellhorn."
+   }
+  }
+ },
+ {
+  "id": "andrea",
+  "name": "Andrea",
+  "page": "Andrea",
+  "color": "#F59E0B",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "the-missing-link",
+   "too-much-baggage"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Integrante da equipe de Raul. Cuida da comunicação e se infiltra nos lugares antes dos grandes golpes, usando o nome falso Maria.",
+    "missions": "Aparece nestas missões da história:\n• Elo perdido\n• Mala sem alça"
+   },
+   "en": {
+    "story": "Member of Raul's crew. She handles communications and goes undercover ahead of the big jobs, using the alias Maria.",
+    "missions": "Appears in these story missions:\n• The Missing Link\n• Too Much Baggage"
+   }
+  }
+ },
+ {
+  "id": "andres",
+  "name": "Andrés de León",
+  "page": "Andrés de León",
+  "color": "#A855F7",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "party-hard",
+   "adventures-in-babysitting"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Astro de telenovelas e o rosto da Megamundo, gigante da TV em espanhol. É casado com Petra Navarro e pai de Rafa. Jason e Lucia trabalham na segurança dele.",
+    "missions": "Aparece nestas missões da história:\n• Duro de festejar\n• Babá de marmanjo"
+   },
+   "en": {
+    "story": "Telenovela star and the face of Megamundo, the Spanish-language TV giant. He is married to Petra Navarro and is Rafa's father. Jason and Lucia work security for him.",
+    "missions": "Appears in these story missions:\n• Party Hard\n• Adventures in Babysitting"
+   }
+  }
+ },
+ {
+  "id": "andy",
+  "name": "Andy Lee-Scott",
+  "page": "Andy Lee-Scott",
+  "color": "#10B981",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "coming-home",
+   "home-sweet-home"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Amiga de Lucia, trabalha num bar nas Leonida Keys. Mais tarde se envolve com a Cellerica, empresa que vende vaporizadores como se fossem bem-estar.",
+    "missions": "Aparece nestas missões da história:\n• De volta pra casa\n• Nossa casa, nossa vida"
+   },
+   "en": {
+    "story": "Lucia's friend, who works at a bar in the Leonida Keys. She later gets involved with Cellerica, a company that sells vapes as wellness products.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Home Sweet Home"
+   }
+  }
+ },
+ {
+  "id": "apex",
+  "name": "Apex",
+  "page": "Apex",
+  "color": "#D6A35C",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Aparece com uma fantasia de leoa. É companheira de Chase na luta pelos direitos dos furries em Leonida."
+   },
+   "en": {
+    "story": "Wears a lioness suit. She stands with Chase in the fight for furry rights in Leonida."
+   }
+  }
+ },
+ {
+  "id": "arlo",
+  "name": "Arlo",
+  "page": "Characters in GTA VI",
+  "color": "#B45309",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Contato de Kordell Grant que comanda um clube de luta clandestino em Vice City."
+   },
+   "en": {
+    "story": "Contact of Kordell Grant who runs an underground fight club in Vice City."
+   }
+  }
+ },
+ {
+  "id": "arnold",
+  "name": "Arnold Botero",
+  "page": "Arnold Botero",
+  "color": "#CA8A04",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "hey-arnold"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Intermediário que fez negócios com Brian Heder por muitos anos e que agora anda sumido. É o centro da missão \"Ei, Arnold!\".",
+    "missions": "Aparece nestas missões da história:\n• Ei, Arnold!"
+   },
+   "en": {
+    "story": "Broker who did business with Brian Heder for years and has now gone quiet. He is at the center of the mission \"Hey Arnold!\".",
+    "missions": "Appears in these story missions:\n• Hey Arnold!"
+   }
+  }
+ },
+ {
+  "id": "auntee",
+  "name": "Aunt Tee",
+  "page": "Aunt Tee",
+  "color": "#DB2777",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Moradora dos Venture Apartments, em Rockridge. Usa óculos, cabelo cacheado bem volumoso e blusa florida."
+   },
+   "en": {
+    "story": "Resident of the Venture Apartments in Rockridge. She wears glasses, big curly hair and a floral top."
+   }
+  }
+ },
+ {
+  "id": "baeluxe",
+  "name": "Bae-Luxe",
+  "page": "Bae-Luxe",
+  "color": "#D946EF",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Metade da dupla de rap Real Dimez, com a amiga de escola Roxy. O nome dela é Shequilla Catchings. Assinou com a Only Raw Records, de Dre'Quan e Boobie."
+   },
+   "en": {
+    "story": "One half of the rap duo Real Dimez, alongside her school friend Roxy. Her real name is Shequilla Catchings. She is signed to Only Raw Records, run by Dre'Quan and Boobie."
+   }
+  }
+ },
+ {
+  "id": "bailey",
+  "name": "Bailey Mitchell",
+  "page": "Bailey Mitchell",
+  "color": "#2DD4BF",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Mentora, ou \"Pilar\", de Andy dentro da Cellerica. É ela quem treina Andy e incentiva o recrutamento de mais gente."
+   },
+   "en": {
+    "story": "Andy's mentor, or \"Pillar\", inside Cellerica. She trains Andy and pushes her to recruit more people."
+   }
+  }
+ },
+ {
+  "id": "halifax",
+  "name": "Benedict Halifax",
+  "page": "Benedict Halifax",
+  "color": "#1D4ED8",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Especialista em antiguidades de sotaque britânico que trabalha com Evelyn Andrews em Capri. Usa blazer azul-marinho, óculos redondos e lenço vermelho no pescoço."
+   },
+   "en": {
+    "story": "Antiques expert with a British accent who works with Evelyn Andrews in Capri. He wears a navy blazer, round glasses and a red ascot."
+   }
+  }
+ },
+ {
+  "id": "bigmike",
+  "name": "Big Mike",
+  "page": "Characters in GTA VI",
+  "color": "#F97316",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Contato de negócios de Boobie Ike, envolvido na abertura de uma nova casa noturna."
+   },
+   "en": {
+    "story": "Business contact of Boobie Ike who is involved in opening a new club."
+   }
+  }
+ },
+ {
+  "id": "billy",
+  "name": "Billy",
+  "page": "Billy (GTA VI)",
+  "color": "#BE123C",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Líder dos Thrillbillies, turma de motociclistas que corre no Thrillbilly Mud Club, no condado de Kelly. Oferece missões opcionais."
+   },
+   "en": {
+    "story": "Leader of the Thrillbillies, a biker crew that races at the Thrillbilly Mud Club in Kelly County. He offers optional missions."
+   }
+  }
+ },
+ {
+  "id": "bones",
+  "name": "Bones",
+  "page": "Characters in GTA VI",
+  "color": "#78716C",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Braço direito de Terro na gangue M7, em Hamlet, junto com Viper."
+   },
+   "en": {
+    "story": "One of Terro's lieutenants in the M7 gang in Hamlet, along with Viper."
+   }
+  }
+ },
+ {
+  "id": "boobie",
+  "name": "Boobie Ike",
+  "page": "Boobie Ike",
+  "color": "#FACC15",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "welcome-to-vice-city",
+   "boobie-time",
+   "bricked-up"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Lenda das ruas de Vice City que virou empresário: tem imóveis, a boate Jack of Hearts e um estúdio. É sócio de Dre'Quan na gravadora Only Raw Records. É só sorrisos até a hora de falar de negócios.",
+    "missions": "Aparece nestas missões da história:\n• Boas-vindas a Vice City\n• Hora do Boobie\n• Tijolo por tijolo"
+   },
+   "en": {
+    "story": "Vice City street legend turned businessman, with real estate, the Jack of Hearts club and a recording studio. He is Dre'Quan's partner in Only Raw Records. All smiles until it is time to talk business.",
+    "missions": "Appears in these story missions:\n• Welcome to Vice City\n• Boobie Time\n• Bricked Up"
+   }
+  }
+ },
+ {
+  "id": "bret",
+  "name": "Bret Vogel",
+  "page": "Bret Vogel",
+  "color": "#65A30D",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Antigo colega de Exército de Jason. Hoje toca a Killtelligence, um negócio de caça, e passa missões sobre animais raros."
+   },
+   "en": {
+    "story": "Jason's old Army buddy. He now runs Killtelligence, a hunting business, and hands out missions about rare animals."
+   }
+  }
+ },
+ {
+  "id": "brian",
+  "name": "Brian Heder",
+  "page": "Brian Heder",
+  "color": "#14B8A6",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "gone-fishing",
+   "lab-fees",
+   "unwanted-attention",
+   "pipework",
+   "hey-arnold",
+   "coming-home",
+   "down-to-earth",
+   "clear-skies",
+   "swamped",
+   "don-gone",
+   "meet-the-heders",
+   "company-property"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Contrabandista das antigas, da era de ouro das Leonida Keys. Comanda um estaleiro com a esposa, Lori, e deixa Jason morar numa das casas dele em troca de serviços.",
+    "missions": "Aparece nestas missões da história:\n• Tá nervoso? Vai pescar\n• Pendência química\n• Atenção indesejada\n• Vê se desencana\n• Ei, Arnold!\n• De volta pra casa\n• Caindo na real\n• Tempo bom\n• Foi pro brejo\n• Don sumiu\n• Uma saída com os Heders\n• Propriedade privada"
+   },
+   "en": {
+    "story": "Old-school smuggler from the golden age of the Leonida Keys. He runs a boat yard with his wife, Lori, and lets Jason live in one of his houses in exchange for work.",
+    "missions": "Appears in these story missions:\n• Gone Fishing\n• Lab Fees\n• Unwanted Attention\n• Pipework\n• Hey Arnold!\n• Coming Home\n• Down to Earth\n• Clear Skies\n• Swamped\n• Don Gone\n• Meet the Heders\n• Company Property"
+   }
+  }
+ },
+ {
+  "id": "briana",
+  "name": "Briana",
+  "page": "Characters in GTA VI",
+  "color": "#EC4899",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Assistente de Royce Jones, da boate VYB."
+   },
+   "en": {
+    "story": "Assistant to Royce Jones of the VYB nightclub."
+   }
+  }
+ },
+ {
+  "id": "burim",
+  "name": "Burim",
+  "page": "Burim",
+  "color": "#92400E",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "day-release",
+   "home-sweet-home",
+   "starting-from-zero"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Capanga da máfia albanesa que acompanha Mattia e Kat. Usa camisa polo listrada, óculos escuros e brinco.",
+    "missions": "Aparece nestas missões da história:\n• Curtindo a liberdade\n• Nossa casa, nossa vida\n• Estaca zero"
+   },
+   "en": {
+    "story": "Albanian mafia henchman who accompanies Mattia and Kat. He wears a striped polo shirt, sunglasses and an earring.",
+    "missions": "Appears in these story missions:\n• Day Release\n• Home Sweet Home\n• Starting From Zero"
+   }
+  }
+ },
+ {
+  "id": "cal",
+  "name": "Cal Hampton",
+  "page": "Cal Hampton",
+  "color": "#22C55E",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "gone-fishing",
+   "unwanted-attention",
+   "hey-arnold",
+   "feng-shui",
+   "coming-home",
+   "don-gone",
+   "recalibration",
+   "tourist-trap",
+   "discharge-time",
+   "dealers-choice"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Melhor amigo de Jason e parceiro de Brian. Adora uma teoria da conspiração e passa o tempo ouvindo o rádio da Guarda Costeira. Leal, medroso e engraçado.",
+    "missions": "Aparece nestas missões da história:\n• Tá nervoso? Vai pescar\n• Atenção indesejada\n• Ei, Arnold!\n• Feng Shui\n• De volta pra casa\n• Don sumiu\n• Recalibrando\n• Armadilha de turista\n• Paciente impaciente\n• Farinha do mesmo saco"
+   },
+   "en": {
+    "story": "Jason's best friend and Brian's associate. He loves a conspiracy theory and spends his time listening in on the Coast Guard radio. Loyal, nervous and funny.",
+    "missions": "Appears in these story missions:\n• Gone Fishing\n• Unwanted Attention\n• Hey Arnold!\n• Feng Shui\n• Coming Home\n• Don Gone\n• Recalibration\n• Tourist Trap\n• Discharge Time\n• Dealer's Choice"
+   }
+  }
+ },
+ {
+  "id": "cameron",
+  "name": "Cameron",
+  "page": "Cameron",
+  "color": "#0EA5E9",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Assistente de Sir Todd Bancroft nas caças ao tesouro pelas Keys. Tão arrogante quanto o chefe."
+   },
+   "en": {
+    "story": "Sir Todd Bancroft's assistant on treasure hunts around the Keys. Every bit as smug as his boss."
+   }
+  }
+ },
+ {
+  "id": "camila",
+  "name": "Camila Fuentes",
+  "page": "Camila Fuentes",
+  "color": "#7C3AED",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "close-surveillance",
+   "operation-savage-glory"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Senadora de Leonida, de origem cubana, eleita em 2025 depois de uma carreira de sucesso como cantora.",
+    "missions": "Aparece nestas missões da história:\n• Circuito fechado\n• Operação glória brutal"
+   },
+   "en": {
+    "story": "Leonida senator of Cuban descent, elected in 2025 after a successful singing career.",
+    "missions": "Appears in these story missions:\n• Close Surveillance\n• Operation Savage Glory"
+   }
+  }
+ },
+ {
+  "id": "camilo",
+  "name": "Camilo",
+  "page": "Camilo",
+  "color": "#06B6D4",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Influenciador de Vice City que faz transmissões ao vivo. Pode aparecer num encontro bem inusitado, escondido no porta-malas de um carro."
+   },
+   "en": {
+    "story": "Vice City influencer who livestreams everything. You may meet him in a very odd encounter, hiding in the trunk of a car."
+   }
+  }
+ },
+ {
+  "id": "cecilia",
+  "name": "Cecilia Richardson",
+  "page": "Cecilia Richardson",
+  "color": "#5EEAD4",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Fundadora e chefe da Cellerica, empresa que vende vaporizadores prometendo saúde e sucesso."
+   },
+   "en": {
+    "story": "Founder and head of Cellerica, a company that sells vapes with promises of health and success."
+   }
+  }
+ },
+ {
+  "id": "cesar",
+  "name": "César Navarro",
+  "page": "César Navarro",
+  "color": "#1E3A8A",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Presidente da Megamundo e pai de Petra. Está abrindo a primeira sede da rede nos Estados Unidos, em Vice City."
+   },
+   "en": {
+    "story": "Head of Megamundo and Petra's father. He is opening the network's first United States headquarters in Vice City."
+   }
+  }
+ },
+ {
+  "id": "chase",
+  "name": "Chase",
+  "page": "Chase",
+  "color": "#F97316",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Defensor dos direitos dos furries que vive com uma fantasia de raposa. Faz parte dos Furverts, junto com Apex e Spirit."
+   },
+   "en": {
+    "story": "Furry rights advocate who lives in a fox suit. He is part of The Furverts, along with Apex and Spirit."
+   }
+  }
+ },
+ {
+  "id": "cisco",
+  "name": "Cisco Delgado",
+  "page": "Cisco Delgado",
+  "color": "#DC2626",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "heavy-lifting",
+   "making-gainz",
+   "amateur-hour",
+   "dirty-work",
+   "power-play",
+   "close-surveillance",
+   "vcia-takedown"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Fisiculturista da academia Ajax e um dos quatro integrantes da turma de Kordell Grant. O nome dele é Francisco.",
+    "missions": "Aparece nestas missões da história:\n• Carga pesada\n• Ganhando massa\n• Coisa de amador\n• Tá de sacanagem\n• Cabo de guerra\n• Circuito fechado\n• Turbulência no Aeroporto de Vice City"
+   },
+   "en": {
+    "story": "Bodybuilder at Ajax Gym and one of the four members of Kordell Grant's crew. His full first name is Francisco.",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Amateur Hour\n• Dirty Work\n• Power Play\n• Close Surveillance\n• VCIA Takedown"
+   }
+  }
+ },
+ {
+  "id": "dman",
+  "name": "D-Man",
+  "page": "D-Man",
+  "color": "#4D7C0F",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Aviador naval brigão que arruma confusão com Jason no bar The Rusty Anchor, nas Keys."
+   },
+   "en": {
+    "story": "Rowdy naval aviator who picks a fight with Jason at The Rusty Anchor bar in the Keys."
+   }
+  }
+ },
+ {
+  "id": "danica",
+  "name": "Danica Howard",
+  "page": "Danica Howard",
+  "color": "#475569",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Promotora de Leonida que aparece no capítulo 5."
+   },
+   "en": {
+    "story": "State prosecutor in Leonida who appears in Chapter 5."
+   }
+  }
+ },
+ {
+  "id": "dante",
+  "name": "Dante Fresh",
+  "page": "Dante Fresh",
+  "color": "#E11D48",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "watch-it",
+   "fresh-evidence"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Rapper e executivo da música de Vice City, dono de uma mansão em Starfish Island. Já foi parceiro de Royce Jones.",
+    "missions": "Aparece nestas missões da história:\n• Da hora\n• À prova de frescuras"
+   },
+   "en": {
+    "story": "Vice City rapper and music executive with a mansion on Starfish Island. He used to work with Royce Jones.",
+    "missions": "Appears in these story missions:\n• Watch It\n• Fresh Evidence"
+   }
+  }
+ },
+ {
+  "id": "dardan",
+  "name": "Dardan",
+  "page": "Dardan (Grand Theft Auto VI)",
+  "color": "#57534E",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "coming-home",
+   "starting-from-zero",
+   "taking-liberties",
+   "doggie-bag",
+   "vc-baby",
+   "operation-savage-glory",
+   "protective-custody",
+   "the-end-of-the-road"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Homem da máfia albanesa que não sai de perto de Giorgio Gallo na cobertura dele em Vice City.",
+    "missions": "Aparece nestas missões da história:\n• De volta pra casa\n• Estaca zero\n• O preço da liberdade\n• Dogado\n• Vice City, baby\n• Operação glória brutal\n• Sob custódia\n• Fim da estrada"
+   },
+   "en": {
+    "story": "Albanian mafia man who stays close to Giorgio Gallo at his Vice City penthouse.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Starting From Zero\n• Taking Liberties\n• Doggie Bag\n• VC Baby\n• Operation Savage Glory\n• Protective Custody\n• The End of the Road"
+   }
+  }
+ },
+ {
+  "id": "davy",
+  "name": "Davy",
+  "page": "Davy",
+  "color": "#EA580C",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Famoso nas redes sociais do jogo por aparecer preso, de uniforme laranja e com o rosto tatuado."
+   },
+   "en": {
+    "story": "Known on the game's social media for his mugshot, with an orange uniform and face tattoos."
+   }
+  }
+ },
+ {
+  "id": "jeff",
+  "name": "Dodo Jeff",
+  "page": "Dodo Jeff",
+  "color": "#0D9488",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Integrante do Dodos Rising, grupo radical de defesa dos animais."
+   },
+   "en": {
+    "story": "Member of Dodos Rising, a radical animal rights group."
+   }
+  }
+ },
+ {
+  "id": "noah",
+  "name": "Dodo Noah",
+  "page": "Dodo Noah",
+  "color": "#15803D",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Integrante do Dodos Rising, grupo radical de defesa dos animais."
+   },
+   "en": {
+    "story": "Member of Dodos Rising, a radical animal rights group."
+   }
+  }
+ },
+ {
+  "id": "rosebud",
+  "name": "Dodo Rosebud",
+  "page": "Dodo Rosebud",
+  "color": "#F43F5E",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Ativista dos animais marinhos e integrante do Dodos Rising. Ela se descreve como empata e é devota da líder, Yvonne."
+   },
+   "en": {
+    "story": "Marine animal activist and member of Dodos Rising. She calls herself an empath and is devoted to the group's leader, Yvonne."
+   }
+  }
+ },
+ {
+  "id": "tyler",
+  "name": "Dodo Tyler",
+  "page": "Dodo Tyler",
+  "color": "#CA8A04",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Ativista do Dodos Rising. A causa dele é acabar com a extração de gás por fraturamento."
+   },
+   "en": {
+    "story": "Dodos Rising activist whose cause is stopping fracking."
+   }
+  }
+ },
+ {
+  "id": "dolores",
+  "name": "Dolores",
+  "page": "Dolores",
+  "color": "#FB923C",
+  "role": "animal",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "feng-shui",
+   "day-release"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Cobra do milho que vive num terrário na casa de Jason. Pertence a Brian, mas quem cuida dela é Jason. Dar comida a ela uma vez por dia aumenta o Foco.",
+    "missions": "Aparece nestas missões da história:\n• Feng Shui\n• Curtindo a liberdade"
+   },
+   "en": {
+    "story": "Corn snake that lives in a terrarium at Jason's house. She belongs to Brian, but Jason looks after her. Feeding her once a day boosts Focus.",
+    "missions": "Appears in these story missions:\n• Feng Shui\n• Day Release"
+   }
+  }
+ },
+ {
+  "id": "donatello",
+  "name": "Donatello Lambrini",
+  "page": "Donatello Lambrini",
+  "color": "#6366F1",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Ator com uma multidão de seguidores nas redes sociais."
+   },
+   "en": {
+    "story": "Actor with a huge social media following."
+   }
+  }
+ },
+ {
+  "id": "donnie",
+  "name": "Donnie Carter",
+  "page": "Donnie Carter",
+  "color": "#8B5CF6",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "prologue",
+   "gone-fishing",
+   "gear-up",
+   "hey-arnold",
+   "coming-home",
+   "clean-up-after-donnie",
+   "clear-skies",
+   "swamped",
+   "don-gone",
+   "protective-custody"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Piloto de hidroavião que faz entregas para Brian nas Keys e compra mercadoria roubada. Vive se metendo em confusão.",
+    "missions": "Aparece nestas missões da história:\n• Prólogo\n• Tá nervoso? Vai pescar\n• Preparar, apontar...\n• Ei, Arnold!\n• De volta pra casa\n• Limpando a bagunça do Donnie\n• Tempo bom\n• Foi pro brejo\n• Don sumiu\n• Sob custódia"
+   },
+   "en": {
+    "story": "Seaplane pilot who makes deliveries for Brian in the Keys and buys stolen goods. Trouble tends to find him.",
+    "missions": "Appears in these story missions:\n• Prologue\n• Gone Fishing\n• Gear Up\n• Hey Arnold!\n• Coming Home\n• Clean Up After Donnie\n• Clear Skies\n• Swamped\n• Don Gone\n• Protective Custody"
+   }
+  }
+ },
+ {
+  "id": "drbill",
+  "name": "Dr. Bill",
+  "page": "Dr. Bill",
+  "color": "#2563EB",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Médico aposentado que fornecia remédios controlados para Dunk. O nome dele é William Howard."
+   },
+   "en": {
+    "story": "Retired doctor who used to supply Dunk with prescription drugs. His real name is William Howard."
+   }
+  }
+ },
+ {
+  "id": "merle",
+  "name": "Dr. Merle",
+  "page": "Merle O'Shaughnessy",
+  "color": "#0F766E",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Merle O'Shaughnessy, pesquisador que investiga uma grande conspiração em torno do nome \"Node\"."
+   },
+   "en": {
+    "story": "Merle O'Shaughnessy, a researcher chasing a grand conspiracy around the name \"Node\"."
+   }
+  }
+ },
+ {
+  "id": "drequan",
+  "name": "Dre'Quan Priest",
+  "page": "Dre'Quan Priest",
+  "color": "#8B5CF6",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "checking-out",
+   "welcome-to-vice-city",
+   "dealers-choice",
+   "top-billing",
+   "ride-or-die",
+   "cooties",
+   "photo-shoot",
+   "watch-it",
+   "fresh-evidence",
+   "headliners"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Amigo de Jason desde a escola. Sempre foi mais de música do que de crime. Comanda a Only Raw Records com Boobie e aposta tudo na dupla Real Dimez.",
+    "missions": "Aparece nestas missões da história:\n• Pagando a conta\n• Boas-vindas a Vice City\n• Farinha do mesmo saco\n• Hit na balada\n• Vai ou racha\n• Viralizando\n• Disparos fotográficos\n• Da hora\n• À prova de frescuras\n• Atrações principais"
+   },
+   "en": {
+    "story": "Jason's friend since school. Always more about music than crime. He runs Only Raw Records with Boobie and is betting it all on the duo Real Dimez.",
+    "missions": "Appears in these story missions:\n• Checking Out\n• Welcome to Vice City\n• Dealer's Choice\n• Top Billing\n• Ride or Die\n• Cooties\n• Photo/Shoot\n• Watch It\n• Fresh Evidence\n• Headliners"
+   }
+  }
+ },
+ {
+  "id": "dumpster",
+  "name": "Dumpster Lawyer",
+  "page": "Dumpster Lawyer",
+  "color": "#166534",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Advogado que mora nas caçambas de lixo de Vice City e pode oferecer um esconderijo dentro delas."
+   },
+   "en": {
+    "story": "Attorney who lives in Vice City's dumpsters and may offer you a hiding place in one."
+   }
+  }
+ },
+ {
+  "id": "dunk",
+  "name": "Dunk Porter",
+  "page": "Dunk Porter",
+  "color": "#D97706",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "girls-trip",
+   "slam-dunk",
+   "dubious-provenance"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Vendedor de remédios em Port Gellhorn que mora num trailer com a cadela Peaches. Conhece Lucia por meio de Vicki e depois passa a comprar mercadoria roubada.",
+    "missions": "Aparece nestas missões da história:\n• Viagem das garotas\n• É Dunk que se recebe\n• Procedência duvidosa"
+   },
+   "en": {
+    "story": "Port Gellhorn pill dealer who lives in a trailer with his dog, Peaches. He meets Lucia through Vicki and later buys stolen goods.",
+    "missions": "Appears in these story missions:\n• Girl's Trip\n• Slam Dunk\n• Dubious Provenance"
+   }
+  }
+ },
+ {
+  "id": "dwnply",
+  "name": "DWNPLY",
+  "page": "DWNPLY",
+  "color": "#EF4444",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "top-billing",
+   "ride-or-die",
+   "cooties",
+   "headliners"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Rapper famoso de Vice City. No passado, gravou com as Real Dimez o sucesso que lançou a dupla. O nome dele é Gilbert Quinton Allen.",
+    "missions": "Aparece nestas missões da história:\n• Hit na balada\n• Vai ou racha\n• Viralizando\n• Atrações principais"
+   },
+   "en": {
+    "story": "Famous Vice City rapper. Years ago he recorded the hit that launched Real Dimez. His real name is Gilbert Quinton Allen.",
+    "missions": "Appears in these story missions:\n• Top Billing\n• Ride or Die\n• Cooties\n• Headliners"
+   }
+  }
+ },
+ {
+  "id": "eddie",
+  "name": "Eddie Acosta",
+  "page": "Eddie Acosta",
+  "color": "#EAB308",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Entusiasta de criptomoedas que Jason conhece no Y Hotel, em Ocean Beach. Convida para a festa dele."
+   },
+   "en": {
+    "story": "Crypto enthusiast Jason meets at the Y Hotel in Ocean Beach. He invites you to his party."
+   }
+  }
+ },
+ {
+  "id": "elonzo",
+  "name": "Elonzo",
+  "page": "Characters in GTA VI",
+  "color": "#C026D3",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Amigo inseparável de Andrés de León."
+   },
+   "en": {
+    "story": "Andrés de León's inseparable friend."
+   }
+  }
+ },
+ {
+  "id": "emelda",
+  "name": "Emelda",
+  "page": "Characters in GTA VI",
+  "color": "#94A3B8",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Empregada da mansão de Andrés de León em Starfish Island."
+   },
+   "en": {
+    "story": "Maid at Andrés de León's Starfish Island mansion."
+   }
+  }
+ },
+ {
+  "id": "evelyn",
+  "name": "Evelyn Andrews",
+  "page": "Evelyn Andrews",
+  "color": "#0D9488",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "dubious-provenance"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Dona da loja de antiguidades Evelyn Andrews Antiques, em Capri.",
+    "missions": "Aparece nestas missões da história:\n• Procedência duvidosa"
+   },
+   "en": {
+    "story": "Owner of the Evelyn Andrews Antiques shop in Capri.",
+    "missions": "Appears in these story missions:\n• Dubious Provenance"
+   }
+  }
+ },
+ {
+  "id": "felipe",
+  "name": "Felipe",
+  "page": "Felipe (GTA VI)",
+  "color": "#F43F5E",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Motorista da equipe de Raul. Camiseta branca, bigode, cavanhaque e óculos escuros no alto da cabeça."
+   },
+   "en": {
+    "story": "Driver for Raul's crew. White T-shirt, mustache, goatee and sunglasses on top of his head."
+   }
+  }
+ },
+ {
+  "id": "felix",
+  "name": "Felix the Ten",
+  "page": "Characters in GTA VI",
+  "color": "#99F6E4",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Assistente pessoal de Cecilia Richardson e um dos \"Dez\" da Cellerica."
+   },
+   "en": {
+    "story": "Cecilia Richardson's personal servant and a \"Ten\" in Cellerica."
+   }
+  }
+ },
+ {
+  "id": "frankie",
+  "name": "Frankie Delight",
+  "page": "Frankie Delight",
+  "color": "#E11D48",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Dono da boate Delights, em Port Gellhorn, e chefe de Vicki."
+   },
+   "en": {
+    "story": "Owner of the Delights club in Port Gellhorn and Vicki's boss."
+   }
+  }
+ },
+ {
+  "id": "freddie",
+  "name": "Freddie",
+  "page": "Characters in GTA VI",
+  "color": "#4B5563",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Apresentador de podcast que se prepara para o fim do mundo num terreno fortificado no norte do condado de Leonard."
+   },
+   "en": {
+    "story": "Doomsday prepper and podcaster who lives in a fortified compound in North Leonard County."
+   }
+  }
+ },
+ {
+  "id": "gary",
+  "name": "Gary",
+  "page": "Gary (alligator)",
+  "color": "#16A34A",
+  "role": "animal",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Jacaré de estimação que usa chapéu de caubói. Aparece numa venda de garagem e dá para fazer carinho nele."
+   },
+   "en": {
+    "story": "Pet alligator who wears a cowboy hat. He shows up at a yard sale and you can pet him."
+   }
+  }
+ },
+ {
+  "id": "gil",
+  "name": "Gil Reynolds",
+  "page": "Characters in GTA VI",
+  "color": "#9F1239",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Magnata do cinema adulto, dono da produtora Booty Bang Entertainment."
+   },
+   "en": {
+    "story": "Adult film mogul and head of Booty Bang Entertainment."
+   }
+  }
+ },
+ {
+  "id": "gallo",
+  "name": "Giorgio Gallo",
+  "page": "Giorgio Gallo",
+  "color": "#F59E0B",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "starting-from-zero",
+   "bird-in-the-hand",
+   "taking-liberties",
+   "vc-baby",
+   "operation-savage-glory",
+   "protective-custody",
+   "the-end-of-the-road"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Magnata italiano dos navios, herdeiro e chefe da empresa Bilgeco. Vive no luxo, numa cobertura em Vice City.",
+    "missions": "Aparece nestas missões da história:\n• Estaca zero\n• Mais vale um na mão\n• O preço da liberdade\n• Vice City, baby\n• Operação glória brutal\n• Sob custódia\n• Fim da estrada"
+   },
+   "en": {
+    "story": "Italian shipping magnate, heir and head of the Bilgeco company. He lives in luxury in a Vice City penthouse.",
+    "missions": "Appears in these story missions:\n• Starting From Zero\n• Bird in the Hand\n• Taking Liberties\n• VC Baby\n• Operation Savage Glory\n• Protective Custody\n• The End of the Road"
+   }
+  }
+ },
+ {
+  "id": "gustavo",
+  "name": "Gustavo Herrera",
+  "page": "Gustavo Herrera",
+  "color": "#312E81",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "party-hard",
+   "adventures-in-babysitting",
+   "childs-play"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Chefe da segurança de César Navarro. Careca, de bigode escuro e sempre de terno preto.",
+    "missions": "Aparece nestas missões da história:\n• Duro de festejar\n• Babá de marmanjo\n• Brincadeira de criança"
+   },
+   "en": {
+    "story": "César Navarro's head of security. Bald, with a dark mustache and always in a black suit.",
+    "missions": "Appears in these story missions:\n• Party Hard\n• Adventures in Babysitting\n• Child's Play"
+   }
+  }
+ },
+ {
+  "id": "hammerlady",
+  "name": "Hammer Lady",
+  "page": "Unnamed GTA VI Hamlet woman",
+  "color": "#FBBF24",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Moradora de Hamlet que ficou famosa no primeiro trailer do jogo, com um martelo em cada mão."
+   },
+   "en": {
+    "story": "Hamlet local who became famous in the game's first trailer with a hammer in each hand."
+   }
+  }
+ },
+ {
+  "id": "jalen",
+  "name": "Jalen Wang",
+  "page": "Jalen Wang",
+  "color": "#10B981",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Gerente da academia Ajax. Fica na recepção."
+   },
+   "en": {
+    "story": "Manager at Ajax Gym. You will find him at the front desk."
+   }
+  }
+ },
+ {
+  "id": "jason",
+  "name": "Jason Duval",
+  "page": "Jason Duval",
+  "color": "#00A3FF",
+  "role": "protagonist",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Um dos dois protagonistas. Cresceu em Leonida cercado de golpistas, tentou mudar de vida no Exército e acabou nas Leonida Keys, trabalhando para o contrabandista Brian Heder. Mora numa casa de palafita em Key Lento e quer uma vida tranquila ao lado de Lucia."
+   },
+   "en": {
+    "story": "One of the two protagonists. He grew up in Leonida around grifters, tried to turn his life around in the Army and ended up in the Leonida Keys working for the smuggler Brian Heder. He lives in a stilt house in Key Lento and wants a quiet life with Lucia."
+   }
+  }
+ },
+ {
+  "id": "jimmy",
+  "name": "Jimmy De Santa",
+  "page": "Jimmy De Santa",
+  "color": "#C026D3",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "headliners"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Filho de Michael, de GTA V. Faz uma participação rápida, agora metido com criptomoedas.",
+    "missions": "Aparece nestas missões da história:\n• Atrações principais"
+   },
+   "en": {
+    "story": "Michael's son from GTA V. He makes a brief appearance, now into cryptocurrency.",
+    "missions": "Appears in these story missions:\n• Headliners"
+   }
+  }
+ },
+ {
+  "id": "joey",
+  "name": "Joey",
+  "page": "Characters in GTA VI",
+  "color": "#0284C7",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Mecânico da Coastal Auto Care, a oficina de Key Lento."
+   },
+   "en": {
+    "story": "Works at Coastal Auto Care, the garage in Key Lento."
+   }
+  }
+ },
+ {
+  "id": "kamal",
+  "name": "Kamal",
+  "page": "Kamal",
+  "color": "#7E22CE",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Homem que Lucia encontra na festa do show das Real Dimez, na missão \"Hit na balada\"."
+   },
+   "en": {
+    "story": "A man Lucia runs into at the Real Dimez party during the mission \"Top Billing\"."
+   }
+  }
+ },
+ {
+  "id": "karim",
+  "name": "Karim",
+  "page": "Karim",
+  "color": "#0891B2",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "crosstown-traffic",
+   "hidden-charges",
+   "close-surveillance"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Hacker da equipe de Raul. Trabalha da base em Stockyard e resolve a parte técnica dos golpes.",
+    "missions": "Aparece nestas missões da história:\n• Tráfego em Transversal\n• Cargas ocultas\n• Circuito fechado"
+   },
+   "en": {
+    "story": "The hacker on Raul's crew. He works from the Stockyard base and handles the technical side of the jobs.",
+    "missions": "Appears in these story missions:\n• Crosstown Traffic\n• Hidden Charges\n• Close Surveillance"
+   }
+  }
+ },
+ {
+  "id": "karkinos",
+  "name": "Karkinos",
+  "page": "Karkinos",
+  "color": "#DC2626",
+  "role": "animal",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Caranguejo gigante, fruto de uma experiência, escondido num posto de pesquisa abandonado em Pelican Valley."
+   },
+   "en": {
+    "story": "Giant crab created by an experiment, hiding in an abandoned research outpost in Pelican Valley."
+   }
+  }
+ },
+ {
+  "id": "kat",
+  "name": "Kat Rosselli",
+  "page": "Katerina Rosselli",
+  "color": "#FB7185",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "coming-home",
+   "day-release",
+   "tourist-trap",
+   "vc-baby"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Katerina dividiu cela com Lucia na prisão e hoje é namorada de Mattia Tauro. É ela quem reaproxima Lucia do mundo do luxo.",
+    "missions": "Aparece nestas missões da história:\n• De volta pra casa\n• Curtindo a liberdade\n• Armadilha de turista\n• Vice City, baby"
+   },
+   "en": {
+    "story": "Katerina was Lucia's cellmate in prison and is now Mattia Tauro's girlfriend. She brings Lucia into a world of luxury.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Day Release\n• Tourist Trap\n• VC Baby"
+   }
+  }
+ },
+ {
+  "id": "kd",
+  "name": "KD",
+  "page": "KD",
+  "color": "#4ADE80",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Promotor de festas que costuma aparecer quando a cena musical esquenta."
+   },
+   "en": {
+    "story": "Club promoter who tends to show up when the music scene heats up."
+   }
+  }
+ },
+ {
+  "id": "kentpaul",
+  "name": "Kent Paul",
+  "page": "Kent Paul",
+  "color": "#60A5FA",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Personagem clássico de GTA: Vice City e San Andreas, que faz uma ponta em GTA 6."
+   },
+   "en": {
+    "story": "Classic character from GTA: Vice City and San Andreas who makes a cameo in GTA 6."
+   }
+  }
+ },
+ {
+  "id": "kenton",
+  "name": "Kenton Rees",
+  "page": "Kenton Rees",
+  "color": "#FACC15",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "hey-arnold",
+   "island-dreams"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Ex-criminoso e velho amigo de Brian. Virou capitão de barco e mergulhador e toca a Island Dreams, em Key Lento, sempre atrás de tesouros.",
+    "missions": "Aparece nestas missões da história:\n• Ei, Arnold!\n• Island Dreams"
+   },
+   "en": {
+    "story": "Former criminal and old friend of Brian. Now a boat captain and diver, he runs Island Dreams in Key Lento and is always after treasure.",
+    "missions": "Appears in these story missions:\n• Hey Arnold!\n• Island Dreams"
+   }
+  }
+ },
+ {
+  "id": "kevin",
+  "name": "Kevin Kueh",
+  "page": "Kevin Kueh",
+  "color": "#EF4444",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Um dos três especialistas que trabalham para Giorgio Gallo, com Liz Jackson e Vinny Capsik."
+   },
+   "en": {
+    "story": "One of the three specialists who work for Giorgio Gallo, with Liz Jackson and Vinny Capsik."
+   }
+  }
+ },
+ {
+  "id": "kirk",
+  "name": "Kirk",
+  "page": "Kirk",
+  "color": "#3F6212",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Caçador excêntrico, obcecado em achar o Skunk Ape, criatura peluda dos pântanos de Leonida."
+   },
+   "en": {
+    "story": "Eccentric hunter obsessed with finding the Skunk Ape, a hairy creature of the Leonida swamps."
+   }
+  }
+ },
+ {
+  "id": "kordell",
+  "name": "Kordell Grant",
+  "page": "Kordell Grant",
+  "color": "#B91C1C",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "heavy-lifting",
+   "making-gainz",
+   "dirty-work",
+   "power-play",
+   "team-building",
+   "vcia-takedown"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Fisiculturista que comanda uma equipe fechada na academia Ajax, em Vice City. Treina com ela num espaço reservado, o Trauma Floor.",
+    "missions": "Aparece nestas missões da história:\n• Carga pesada\n• Ganhando massa\n• Tá de sacanagem\n• Cabo de guerra\n• Formação de quadril\n• Turbulência no Aeroporto de Vice City"
+   },
+   "en": {
+    "story": "Bodybuilder who leads a tight crew at Ajax Gym in Vice City. They train in a private area called the Trauma Floor.",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Dirty Work\n• Power Play\n• Team Building\n• VCIA Takedown"
+   }
+  }
+ },
+ {
+  "id": "kyle",
+  "name": "Kyle McKittrick",
+  "page": "Kyle McKittrick",
+  "color": "#EF4444",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Fazendeiro que tenta criar morangos gigantes perto do Starlet Motel. Procura um piloto para o avião de pulverizar a plantação."
+   },
+   "en": {
+    "story": "Farmer trying to grow giant strawberries near the Starlet Motel. He is looking for a pilot for his crop duster."
+   }
+  }
+ },
+ {
+  "id": "linda",
+  "name": "Linda Sykes",
+  "page": "Linda Sykes",
+  "color": "#A16207",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "whats-in-the-bag",
+   "just-moved-in",
+   "checking-out"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Gerente do Starlet Motel, perto de Port Gellhorn. Não perdoa conta atrasada.",
+    "missions": "Aparece nestas missões da história:\n• O que tem na bolsa?\n• Recém-chegados\n• Pagando a conta"
+   },
+   "en": {
+    "story": "Manager of the Starlet Motel near Port Gellhorn. She does not forgive a late bill.",
+    "missions": "Appears in these story missions:\n• What's in the Bag?\n• Just Moved In\n• Checking Out"
+   }
+  }
+ },
+ {
+  "id": "liz",
+  "name": "Liz Jackson",
+  "page": "Liz Jackson",
+  "color": "#F43F5E",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Ex-militar da Marinha e treinadora de MMA de Giorgio Gallo. É uma das três especialistas da equipe dele."
+   },
+   "en": {
+    "story": "Navy veteran and Giorgio Gallo's MMA trainer. She is one of his three specialists."
+   }
+  }
+ },
+ {
+  "id": "lorena",
+  "name": "Lorena Caminos",
+  "page": "Lorena Caminos",
+  "color": "#F472B6",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Tia de Lucia e irmã de Mia. Cuida da família enquanto Lucia está longe."
+   },
+   "en": {
+    "story": "Lucia's aunt and Mia's sister. She takes care of the family while Lucia is away."
+   }
+  }
+ },
+ {
+  "id": "lori",
+  "name": "Lori Heder",
+  "page": "Lori Heder",
+  "color": "#5EEAD4",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "swamped",
+   "meet-the-heders"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Terceira esposa de Brian e sócia dele no estaleiro das Keys. Tem fama de boa de mira, com um rifle rosa feito para ela.",
+    "missions": "Aparece nestas missões da história:\n• Foi pro brejo\n• Uma saída com os Heders"
+   },
+   "en": {
+    "story": "Brian's third wife and his partner at the boat yard in the Keys. She is a good shot, with a custom pink rifle.",
+    "missions": "Appears in these story missions:\n• Swamped\n• Meet the Heders"
+   }
+  }
+ },
+ {
+  "id": "lucia",
+  "name": "Lucia Caminos",
+  "page": "Lucia Caminos",
+  "color": "#FF2D95",
+  "role": "protagonist",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Uma das duas protagonistas. Nasceu em Liberty City, aprendeu a lutar com o pai e foi presa em Leonida por defender a família. Sai da prisão no começo do jogo, decidida a construir uma vida melhor com Jason."
+   },
+   "en": {
+    "story": "One of the two protagonists. Born in Liberty City, she learned to fight from her father and was locked up in Leonida for standing up for her family. She leaves prison at the start of the game, set on building a better life with Jason."
+   }
+  }
+ },
+ {
+  "id": "mandy",
+  "name": "Mandy",
+  "page": "Mandy (Grand Theft Auto VI)",
+  "color": "#F9A8D4",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "pipework"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Inquilina de Brian nas Keys, apaixonada por Jason. Vive entupindo a pia para ele ter que voltar.",
+    "missions": "Aparece nestas missões da história:\n• Vê se desencana"
+   },
+   "en": {
+    "story": "One of Brian's tenants in the Keys, with a crush on Jason. She keeps blocking her sink so he has to come back.",
+    "missions": "Appears in these story missions:\n• Pipework"
+   }
+  }
+ },
+ {
+  "id": "marissa",
+  "name": "Marissa Tercio",
+  "page": "Marissa Tercio",
+  "color": "#3B82F6",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Repórter do Weazel News que cobre as notícias de Leonida."
+   },
+   "en": {
+    "story": "Weazel News reporter covering stories across Leonida."
+   }
+  }
+ },
+ {
+  "id": "mattia",
+  "name": "Mattia Tauro",
+  "page": "Mattia Tauro",
+  "color": "#F59E0B",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "coming-home",
+   "day-release",
+   "tourist-trap",
+   "starting-from-zero",
+   "bird-in-the-hand",
+   "taking-liberties",
+   "vc-baby",
+   "the-end-of-the-road"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Italiano rico, namorado de Kat. Convida Jason e Lucia para um dia de luxo e depois aparece com uma proposta de trabalho.",
+    "missions": "Aparece nestas missões da história:\n• De volta pra casa\n• Curtindo a liberdade\n• Armadilha de turista\n• Estaca zero\n• Mais vale um na mão\n• O preço da liberdade\n• Vice City, baby\n• Fim da estrada"
+   },
+   "en": {
+    "story": "Wealthy Italian and Kat's boyfriend. He invites Jason and Lucia out for a day of luxury and then comes up with a job offer.",
+    "missions": "Appears in these story missions:\n• Coming Home\n• Day Release\n• Tourist Trap\n• Starting From Zero\n• Bird in the Hand\n• Taking Liberties\n• VC Baby\n• The End of the Road"
+   }
+  }
+ },
+ {
+  "id": "mia",
+  "name": "Mia Caminos",
+  "page": "Mia Caminos",
+  "color": "#EC4899",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "mami-knows-best",
+   "south-leonida-real-estate"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Mãe de Lucia. Acabou de abrir a própria imobiliária em Vice City, a Caminos Associates.",
+    "missions": "Aparece nestas missões da história:\n• Mami sempre tem razão\n• Imóveis do sul de Leonida"
+   },
+   "en": {
+    "story": "Lucia's mother. She has just opened her own real estate business in Vice City, Caminos Associates.",
+    "missions": "Appears in these story missions:\n• Mami Knows Best\n• South Leonida Real Estate"
+   }
+  }
+ },
+ {
+  "id": "mario",
+  "name": "Mitico Mario",
+  "page": "Mitico Mario",
+  "color": "#F97316",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Dançarino da boate Delights, em Port Gellhorn. É interpretado pelo cantor Bad Bunny."
+   },
+   "en": {
+    "story": "Dancer at the Delights club in Port Gellhorn. He is played by the singer Bad Bunny."
+   }
+  }
+ },
+ {
+  "id": "monterossa",
+  "name": "Monterossa",
+  "page": "Characters in GTA VI",
+  "color": "#44403C",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Conhecido como Monty, é um homem de alto escalão do cartel La Polilla Negra."
+   },
+   "en": {
+    "story": "Better known as Monty, he is a high-ranking man in the La Polilla Negra cartel."
+   }
+  }
+ },
+ {
+  "id": "moses",
+  "name": "Moses Watkins",
+  "page": "Moses Watkins",
+  "color": "#0EA5E9",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "moses",
+   "daily-driver",
+   "breakfast-run"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Mecânico de Port Gellhorn, dono da Watkins Auto Parts. Ensina a abrir carros com a slim jim e registra e compra veículos sem rastreador.",
+    "missions": "Aparece nestas missões da história:\n• Moses\n• Motorista da rodada\n• Café da manhã pra viagem"
+   },
+   "en": {
+    "story": "Port Gellhorn mechanic and owner of Watkins Auto Parts. He teaches you to open cars with a slim jim and registers and buys vehicles without trackers.",
+    "missions": "Appears in these story missions:\n• Moses\n• Daily Driver\n• Breakfast Run"
+   }
+  }
+ },
+ {
+  "id": "yvonne",
+  "name": "Mother Dodo Yvonne",
+  "page": "Mother Dodo Yvonne",
+  "color": "#22C55E",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Líder do Dodos Rising, grupo radical de defesa dos animais."
+   },
+   "en": {
+    "story": "Leader of Dodos Rising, a radical animal rights group."
+   }
+  }
+ },
+ {
+  "id": "mangrove",
+  "name": "Mr. Mangrove",
+  "page": "Mr. Mangrove",
+  "color": "#4D7C0F",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Nome que o caçador Kirk dá ao Skunk Ape, a criatura peluda que assombra os pântanos de Leonida."
+   },
+   "en": {
+    "story": "The name hunter Kirk gives to the Skunk Ape, the hairy creature that haunts the Leonida swamps."
+   }
+  }
+ },
+ {
+  "id": "nate",
+  "name": "Nate Bozer",
+  "page": "Nate Bozer",
+  "color": "#38BDF8",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "heavy-lifting",
+   "making-gainz",
+   "cash-injections",
+   "dirty-work",
+   "power-play",
+   "close-surveillance",
+   "vcia-takedown"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Fisiculturista da academia Ajax e integrante da turma de Kordell. Faz amizade com Lucia. Tem tatuada a frase em latim \"memento mori\".",
+    "missions": "Aparece nestas missões da história:\n• Carga pesada\n• Ganhando massa\n• Injeção de grana\n• Tá de sacanagem\n• Cabo de guerra\n• Circuito fechado\n• Turbulência no Aeroporto de Vice City"
+   },
+   "en": {
+    "story": "Bodybuilder at Ajax Gym and member of Kordell's crew. He befriends Lucia. One of his tattoos reads \"memento mori\".",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Cash Injections\n• Dirty Work\n• Power Play\n• Close Surveillance\n• VCIA Takedown"
+   }
+  }
+ },
+ {
+  "id": "nicole",
+  "name": "Nicole Park",
+  "page": "Nicole Park",
+  "color": "#14B8A6",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "security-expert",
+   "safe-word"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Especialista em segurança que projetou os cofres do Sinfrontera National Bank.",
+    "missions": "Aparece nestas missões da história:\n• Especialista em segurança\n• Palavra de segurança"
+   },
+   "en": {
+    "story": "Security specialist who designed the vault systems at Sinfrontera National Bank.",
+    "missions": "Appears in these story missions:\n• Security Expert\n• Safe Word"
+   }
+  }
+ },
+ {
+  "id": "omar",
+  "name": "Omar Dawoud",
+  "page": "Omar Dawoud",
+  "color": "#F97316",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Responsável por contratar os carregadores de malas do Aeroporto Internacional de Vice City."
+   },
+   "en": {
+    "story": "In charge of hiring baggage handlers at Vice City International Airport."
+   }
+  }
+ },
+ {
+  "id": "paleobro",
+  "name": "Paleo Bro",
+  "page": "Paleo Bro",
+  "color": "#A16207",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Sujeito que tenta viver como homem das cavernas. Provoca uma pantera e desafia você para uma corrida a pé."
+   },
+   "en": {
+    "story": "A guy trying to live like a caveman. He taunts a panther and challenges you to a foot race."
+   }
+  }
+ },
+ {
+  "id": "papaaudacity",
+  "name": "Papa Audacity",
+  "page": "Papa Audacity",
+  "color": "#E11D48",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Dublê e showman por trás da marca AudaCity, com moeda digital própria e tudo. Tem uma série de missões cheias de acrobacias."
+   },
+   "en": {
+    "story": "Stuntman and showman behind the AudaCity brand, complete with its own digital coin. He has a chain of stunt-filled missions."
+   }
+  }
+ },
+ {
+  "id": "pete",
+  "name": "Pete Galeki",
+  "page": "Pete Galeki",
+  "color": "#1E40AF",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Sargento da polícia de Vice City que interroga Jason e Lucia no capítulo 1."
+   },
+   "en": {
+    "story": "Vice City police sergeant who questions Jason and Lucia in Chapter 1."
+   }
+  }
+ },
+ {
+  "id": "petra",
+  "name": "Petra Navarro",
+  "page": "Petra Navarro",
+  "color": "#C084FC",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Diretora de operações da Megamundo, filha de César, esposa de Andrés e mãe de Rafa."
+   },
+   "en": {
+    "story": "Chief operating officer of Megamundo, César's daughter, Andrés's wife and Rafa's mother."
+   }
+  }
+ },
+ {
+  "id": "phil",
+  "name": "Phil",
+  "page": "Phil (GTA VI)",
+  "color": "#EA580C",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Dono da Ammu-Nation do Phil, uma das maiores lojas de armas de Leonida. Tem mullet, bigodão e comercial na TV."
+   },
+   "en": {
+    "story": "Owner of Phil's Ammu-Nation, one of the biggest gun stores in Leonida. He has a mullet, a big mustache and his own TV ad."
+   }
+  }
+ },
+ {
+  "id": "pilotpete",
+  "name": "Pilot Pete",
+  "page": "Pilot Pete",
+  "color": "#0369A1",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Piloto contrabandista de barba branca que mora na Colômbia. Oferece a Jason entregas aéreas em Leonida."
+   },
+   "en": {
+    "story": "White-bearded smuggler pilot who lives in Colombia. He offers Jason airdrop deliveries around Leonida."
+   }
+  }
+ },
+ {
+  "id": "rafa",
+  "name": "Rafa de León Navarro",
+  "page": "Rafa de León Navarro",
+  "color": "#38BDF8",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "childs-play"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Filho pequeno de Andrés e Petra e neto de César Navarro.",
+    "missions": "Aparece nestas missões da história:\n• Brincadeira de criança"
+   },
+   "en": {
+    "story": "Young son of Andrés and Petra, and César Navarro's grandson.",
+    "missions": "Appears in these story missions:\n• Child's Play"
+   }
+  }
+ },
+ {
+  "id": "raina",
+  "name": "Raina Koleva",
+  "page": "Raina Koleva",
+  "color": "#A3E635",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "heavy-lifting",
+   "making-gainz",
+   "amateur-hour",
+   "dirty-work",
+   "vcia-takedown"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Fisiculturista russa da academia Ajax e integrante da turma de Kordell. Não confia fácil em ninguém.",
+    "missions": "Aparece nestas missões da história:\n• Carga pesada\n• Ganhando massa\n• Coisa de amador\n• Tá de sacanagem\n• Turbulência no Aeroporto de Vice City"
+   },
+   "en": {
+    "story": "Russian bodybuilder at Ajax Gym and member of Kordell's crew. She does not trust people easily.",
+    "missions": "Appears in these story missions:\n• Heavy Lifting\n• Making Gainz\n• Amateur Hour\n• Dirty Work\n• VCIA Takedown"
+   }
+  }
+ },
+ {
+  "id": "randy",
+  "name": "Randy Kozlov",
+  "page": "Randy Kozlov",
+  "color": "#EAB308",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "car-service",
+   "clonin-keys-makin-gs"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Vendedor de carros russo, dono da Leonida Auto World. Compra carros de luxo roubados e entrega uma lista do que está procurando.",
+    "missions": "Aparece nestas missões da história:\n• Serviço de carro\n• Clonando chaves e fazendo grana"
+   },
+   "en": {
+    "story": "Russian car dealer who runs Leonida Auto World. He buys stolen high-end cars and gives you a list of what he wants.",
+    "missions": "Appears in these story missions:\n• Car Service\n• Clonin' Keys, Makin' Gs"
+   }
+  }
+ },
+ {
+  "id": "raul",
+  "name": "Raul Bautista",
+  "page": "Raul Bautista",
+  "color": "#EF4444",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "car-service",
+   "first-impressions",
+   "crosstown-traffic",
+   "credit-check",
+   "sinfrontera-national-bank",
+   "the-missing-link",
+   "the-cartel-heist",
+   "heavy-lifting",
+   "making-gainz",
+   "fully-catered",
+   "vcia-takedown",
+   "sunset"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Assaltante de bancos experiente, charmoso e imprudente. Monta uma equipe em Vice City e vira uma espécie de mentor de Jason e Lucia. Já dividiu cela com Brian.",
+    "missions": "Aparece nestas missões da história:\n• Serviço de carro\n• Primeiras impressões\n• Tráfego em Transversal\n• Análise de crédito\n• Banco Nacional Sinfrontera\n• Elo perdido\n• Golpe do cartel\n• Carga pesada\n• Ganhando massa\n• Catering completo\n• Turbulência no Aeroporto de Vice City\n• Tarde"
+   },
+   "en": {
+    "story": "Seasoned bank robber, charming and reckless. He puts together a crew in Vice City and becomes a kind of mentor to Jason and Lucia. He once shared a cell with Brian.",
+    "missions": "Appears in these story missions:\n• Car Service\n• First Impressions\n• Crosstown Traffic\n• Credit Check\n• Sinfrontera National Bank\n• The Missing Link\n• The Cartel Heist\n• Heavy Lifting\n• Making Gainz\n• Fully Catered\n• VCIA Takedown\n• Sunset"
+   }
+  }
+ },
+ {
+  "id": "raymond",
+  "name": "Raymond",
+  "page": "Raymond (GTA VI)",
+  "color": "#F59E0B",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Veterano da gangue San4San. Comanda um laboratório nos Venture Apartments e é fornecedor de Boobie."
+   },
+   "en": {
+    "story": "Senior member of the San4San gang. He runs a lab at the Venture Apartments and supplies Boobie."
+   }
+  }
+ },
+ {
+  "id": "reagan",
+  "name": "Reagan Carter",
+  "page": "Reagan Carter",
+  "color": "#8B5CF6",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Apresentadora do podcast de crimes Final Act. Já foi figurante e hoje se diz uma caçadora da verdade."
+   },
+   "en": {
+    "story": "Host of the true crime podcast Final Act. A former extra who now calls herself a truth seeker."
+   }
+  }
+ },
+ {
+  "id": "realdimez",
+  "name": "Real Dimez",
+  "page": "Real Dimez",
+  "color": "#F97316",
+  "role": "duo",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "top-billing",
+   "ride-or-die",
+   "cooties",
+   "photo-shoot",
+   "headliners"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Bae-Luxe e Roxy, amigas desde a escola. Viraram dupla de rap com músicas virais e um sucesso ao lado de DWNPLY. Cinco anos depois, assinaram com a Only Raw Records em busca de outro hit.",
+    "missions": "Aparece nestas missões da história:\n• Hit na balada\n• Vai ou racha\n• Viralizando\n• Disparos fotográficos\n• Atrações principais"
+   },
+   "en": {
+    "story": "Bae-Luxe and Roxy, friends since school. They became a rap duo thanks to viral songs and a hit with DWNPLY. Five years later, they signed with Only Raw Records looking for another one.",
+    "missions": "Appears in these story missions:\n• Top Billing\n• Ride or Die\n• Cooties\n• Photo/Shoot\n• Headliners"
+   }
+  }
+ },
+ {
+  "id": "rita",
+  "name": "Rita",
+  "page": "Rita",
+  "color": "#A855F7",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Vidente que atende numa casa chamativa em Grayson, depois das nove da noite. Lê a mão de Jason e de Lucia."
+   },
+   "en": {
+    "story": "Psychic who works from a striking house in Grayson after 9 PM. She reads Jason's and Lucia's palms."
+   }
+  }
+ },
+ {
+  "id": "rocky",
+  "name": "Rocky Chavez",
+  "page": "Rocky Chavez",
+  "color": "#78716C",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Traficante ligado à operação Kitty Litter, que surge nas missões de Tyrone."
+   },
+   "en": {
+    "story": "Dealer tied to the Kitty Litter operation that comes up in Tyrone's missions."
+   }
+  }
+ },
+ {
+  "id": "rolo",
+  "name": "Rolo Cristóbal",
+  "page": "Rolo Cristóbal",
+  "color": "#D946EF",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Apresentador de TV da Megamundo, presente na inauguração do prédio da rede."
+   },
+   "en": {
+    "story": "Megamundo game show host who attends the opening of the network's building."
+   }
+  }
+ },
+ {
+  "id": "roxy",
+  "name": "Roxy Rashad",
+  "page": "Roxy Rashad",
+  "color": "#A855F7",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Metade da dupla de rap Real Dimez, com a amiga Bae-Luxe. Não passa despercebida, com roupas chamativas e muito ouro."
+   },
+   "en": {
+    "story": "One half of the rap duo Real Dimez, with her friend Bae-Luxe. Hard to miss, with flashy clothes and plenty of gold."
+   }
+  }
+ },
+ {
+  "id": "royce",
+  "name": "Royce Jones",
+  "page": "Characters in GTA VI",
+  "color": "#6D28D9",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Comanda a boate VYB, em Vice City. Dre'Quan quer impressioná-lo para as Real Dimez tocarem lá."
+   },
+   "en": {
+    "story": "Runs the VYB nightclub in Vice City. Dre'Quan wants to impress him so Real Dimez can play there."
+   }
+  }
+ },
+ {
+  "id": "santino",
+  "name": "Santino",
+  "page": "Characters in GTA VI",
+  "color": "#0891B2",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Recepcionista do Y Hotel, em Ocean Beach."
+   },
+   "en": {
+    "story": "Concierge at the Y Hotel in Ocean Beach."
+   }
+  }
+ },
+ {
+  "id": "fitzroy",
+  "name": "Sarah Fitzroy",
+  "page": "Sarah Fitzroy",
+  "color": "#60A5FA",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "unwanted-attention",
+   "protective-custody"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Policial de Hamlet que leva a farda a sério. Aparece no capítulo 5.",
+    "missions": "Aparece nestas missões da história:\n• Atenção indesejada\n• Sob custódia"
+   },
+   "en": {
+    "story": "Hamlet police deputy who takes the badge seriously. She appears in Chapter 5.",
+    "missions": "Appears in these story missions:\n• Unwanted Attention\n• Protective Custody"
+   }
+  }
+ },
+ {
+  "id": "scarlet",
+  "name": "Scarlet Sun",
+  "page": "Scarlet Sun",
+  "color": "#FDE047",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Vidente que lê auras numa barraca na beira da estrada."
+   },
+   "en": {
+    "story": "Self-proclaimed psychic who reads auras at a roadside stand."
+   }
+  }
+ },
+ {
+  "id": "shayna",
+  "name": "Shayna",
+  "page": "Characters in GTA VI",
+  "color": "#FB7185",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Amiga de Lucia dos tempos de prisão."
+   },
+   "en": {
+    "story": "Lucia's old friend from her time in prison."
+   }
+  }
+ },
+ {
+  "id": "shirley",
+  "name": "Shirley Baker",
+  "page": "Shirley Baker",
+  "color": "#F472B6",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Vizinha de Jason em Key Lento. Mora numa casa rosa, tem um cachorrinho chamado Arugula e adora pedir favores."
+   },
+   "en": {
+    "story": "Jason's neighbor in Key Lento. She lives in a pink house, has a little dog named Arugula and loves asking for favors."
+   }
+  }
+ },
+ {
+  "id": "spirit",
+  "name": "Spirit",
+  "page": "Spirit",
+  "color": "#3B82F6",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Integrante dos Furverts, com Chase e Apex. Prefere andar de óculos de proteção e bandana azul, sem a fantasia."
+   },
+   "en": {
+    "story": "Member of The Furverts, with Chase and Apex. He prefers goggles and a blue bandana to a full suit."
+   }
+  }
+ },
+ {
+  "id": "stefanie",
+  "name": "Stefanie Gates",
+  "page": "Stefanie Gates",
+  "color": "#84CC16",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Assistente social da prisão de Leonida. É a conselheira que conversa com Lucia no prólogo."
+   },
+   "en": {
+    "story": "Social worker in the Leonida prison system. She is the counselor who talks to Lucia in the prologue."
+   }
+  }
+ },
+ {
+  "id": "terro",
+  "name": "Terro",
+  "page": "Characters in GTA VI",
+  "color": "#7F1D1D",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Chefe da gangue M7 em Hamlet."
+   },
+   "en": {
+    "story": "Boss of the M7 gang in Hamlet."
+   }
+  }
+ },
+ {
+  "id": "hitman",
+  "name": "The Hitman",
+  "page": "Characters in GTA VI",
+  "color": "#71717A",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "taking-liberties",
+   "operation-savage-glory"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Homem misterioso, de poucas palavras. Descobrir quem ele é faz parte da graça.",
+    "missions": "Spoiler: o matador é Niko Bellic, protagonista de GTA IV.\n\nAparece nestas missões da história:\n• O preço da liberdade\n• Operação glória brutal"
+   },
+   "en": {
+    "story": "A mysterious man of few words. Finding out who he is is part of the fun.",
+    "missions": "Spoiler: the hitman is Niko Bellic, the protagonist of GTA IV.\n\nAppears in these story missions:\n• Taking Liberties\n• Operation Savage Glory"
+   }
+  }
+ },
+ {
+  "id": "todd",
+  "name": "Todd Bancroft",
+  "page": "Todd Bancroft",
+  "color": "#B45309",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Inglês rico que se apresenta como grande explorador dos mares. É rival de Kenton Rees na caça aos tesouros."
+   },
+   "en": {
+    "story": "Wealthy Englishman who calls himself a master ocean explorer. He is Kenton Rees's rival in treasure hunting."
+   }
+  }
+ },
+ {
+  "id": "tomas",
+  "name": "Tomás Caminos",
+  "page": "Tomás Caminos",
+  "color": "#4ADE80",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "another-life"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Filho pequeno de Lucia, também chamado de Tommy. Mora com parentes enquanto ela tenta recomeçar.",
+    "missions": "Spoiler: Tomás é filho de Lucia com Jason.\n\nAparece nestas missões da história:\n• Em outra vida"
+   },
+   "en": {
+    "story": "Lucia's young son, also known as Tommy. He lives with relatives while she tries to start over.",
+    "missions": "Spoiler: Tomás is the son of Lucia and Jason.\n\nAppears in these story missions:\n• Another Life"
+   }
+  }
+ },
+ {
+  "id": "tyrone",
+  "name": "Tyrone Russo",
+  "page": "Tyrone Russo",
+  "color": "#2563EB",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "tyrone",
+   "here-kitty-kitty"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Líder de um grupo de traficantes em La Perle e fornecedor de Boobie. Desconfia de Jason logo de cara.",
+    "missions": "Aparece nestas missões da história:\n• Tyrone\n• Se ficar o gato pega, se correr o gato come"
+   },
+   "en": {
+    "story": "Leader of a drug crew in La Perle and Boobie's supplier. He is suspicious of Jason from the start.",
+    "missions": "Appears in these story missions:\n• Tyrone\n• Here, Kitty Kitty"
+   }
+  }
+ },
+ {
+  "id": "valentina",
+  "name": "Valentina",
+  "page": "Valentina",
+  "color": "#F0ABFC",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "prologue",
+   "credit-check",
+   "ocean-beach",
+   "lawyer-up",
+   "party-hard",
+   "sunset"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Banqueira da equipe de Raul. Bem relacionada, cuida do dinheiro e arranja trabalhos para Jason e Lucia. Já tinha aparecido no GTA Online.",
+    "missions": "Aparece nestas missões da história:\n• Prólogo\n• Análise de crédito\n• Ocean Beach\n• Assistência jurídica\n• Duro de festejar\n• Tarde"
+   },
+   "en": {
+    "story": "Banker for Raul's crew. Well connected, she handles the money and finds work for Jason and Lucia. She first appeared in GTA Online.",
+    "missions": "Appears in these story missions:\n• Prologue\n• Credit Check\n• Ocean Beach\n• Lawyer Up\n• Party Hard\n• Sunset"
+   }
+  }
+ },
+ {
+  "id": "vicki",
+  "name": "Vicki",
+  "page": "Vicki (GTA VI)",
+  "color": "#E11D48",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "girls-trip",
+   "afternoon-delight"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Moradora do quarto 10 do Starlet Motel, trabalha na boate Delights. Ajuda Lucia no capítulo 2 e tem contas a acertar com o chefe.",
+    "missions": "Aparece nestas missões da história:\n• Viagem das garotas\n• Delírios no Delights"
+   },
+   "en": {
+    "story": "Lives in Room 10 at the Starlet Motel and works at the Delights club. She helps Lucia in Chapter 2 and has a score to settle with her boss.",
+    "missions": "Appears in these story missions:\n• Girl's Trip\n• Afternoon Delight"
+   }
+  }
+ },
+ {
+  "id": "vinny",
+  "name": "Vinny Capsik",
+  "page": "Vinny Capsik",
+  "color": "#65A30D",
+  "role": "supporting",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [
+   "doggie-bag"
+  ],
+  "texts": {
+   "pt": {
+    "story": "Ex-militar da Marinha e um dos três especialistas de Giorgio Gallo, com Kevin e Liz.",
+    "missions": "Aparece nestas missões da história:\n• Dogado"
+   },
+   "en": {
+    "story": "Navy veteran and one of Giorgio Gallo's three specialists, with Kevin and Liz.",
+    "missions": "Appears in these story missions:\n• Doggie Bag"
+   }
+  }
+ },
+ {
+  "id": "viper",
+  "name": "Viper",
+  "page": "Characters in GTA VI",
+  "color": "#16A34A",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Uma das lideranças da gangue M7 em Hamlet, abaixo de Terro."
+   },
+   "en": {
+    "story": "One of the leaders of the M7 gang in Hamlet, under Terro."
+   }
+  }
+ },
+ {
+  "id": "wyman",
+  "name": "Wyman",
+  "page": "Wyman",
+  "color": "#B45309",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Mecânico e restaurador de carros clássicos perto de Port Gellhorn, dono do Wyman's World Auto Salvage. Tem uma teoria da conspiração para tudo."
+   },
+   "en": {
+    "story": "Mechanic and classic car restorer near Port Gellhorn who runs Wyman's World Auto Salvage. He has a conspiracy theory for everything."
+   }
+  }
+ },
+ {
+  "id": "yago",
+  "name": "Yago Jiménez",
+  "page": "Yago Jiménez",
+  "color": "#F97316",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Jovem piloto de rachas da turma Hit 'n' Run VC. Trabalha num restaurante de Little Cuba e desafia Jason nas ruas."
+   },
+   "en": {
+    "story": "Young street racer with the Hit 'n' Run VC crew. He works at a restaurant in Little Cuba and challenges Jason on the streets."
+   }
+  }
+ },
+ {
+  "id": "yasmani",
+  "name": "Yasmani Cabrera",
+  "page": "Yasmani Cabrera",
+  "color": "#CA8A04",
+  "role": "stranger",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Dono de uma tabacaria em Little Cuba. Compra mercadoria roubada e passa trabalhos em joalherias."
+   },
+   "en": {
+    "story": "Owner of a smoke shop in Little Cuba. He buys stolen goods and hands out jewelry store jobs."
+   }
+  }
+ },
+ {
+  "id": "zach",
+  "name": "Zach",
+  "page": "Characters in GTA VI",
+  "color": "#64748B",
+  "role": "minor",
+  "spoilers": [
+   "missions"
+  ],
+  "missions": [],
+  "texts": {
+   "pt": {
+    "story": "Um dos moradores do Starlet Motel, em Port Gellhorn."
+   },
+   "en": {
+    "story": "One of the residents of the Starlet Motel in Port Gellhorn."
+   }
+  }
+ }
+]
