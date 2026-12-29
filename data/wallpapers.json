@@ -1,6 +1,12 @@
 {
- "updatedAt": "2026-11-16T03:26:49.013Z",
+ "updatedAt": "2026-12-29T05:37:48Z",
  "wallpapers": [
+  {
+   "id": "w15",
+   "file": "wallpapers/w15.jpg",
+   "thumb": "wallpapers/thumbs/w15.jpg",
+   "free": true
+  },
   {
    "id": "w07",
    "file": "wallpapers/w07.jpg",
@@ -8,9 +14,21 @@
    "free": true
   },
   {
+   "id": "w13",
+   "file": "wallpapers/w13.jpg",
+   "thumb": "wallpapers/thumbs/w13.jpg",
+   "free": false
+  },
+  {
    "id": "w05",
    "file": "wallpapers/w05.jpg",
    "thumb": "wallpapers/thumbs/w05.jpg",
+   "free": false
+  },
+  {
+   "id": "w19",
+   "file": "wallpapers/w19.jpg",
+   "thumb": "wallpapers/thumbs/w19.jpg",
    "free": false
   },
   {
@@ -20,9 +38,21 @@
    "free": true
   },
   {
+   "id": "w14",
+   "file": "wallpapers/w14.jpg",
+   "thumb": "wallpapers/thumbs/w14.jpg",
+   "free": false
+  },
+  {
    "id": "w09",
    "file": "wallpapers/w09.jpg",
    "thumb": "wallpapers/thumbs/w09.jpg",
+   "free": false
+  },
+  {
+   "id": "w18",
+   "file": "wallpapers/w18.jpg",
+   "thumb": "wallpapers/thumbs/w18.jpg",
    "free": false
   },
   {
@@ -32,15 +62,33 @@
    "free": false
   },
   {
+   "id": "w17",
+   "file": "wallpapers/w17.jpg",
+   "thumb": "wallpapers/thumbs/w17.jpg",
+   "free": false
+  },
+  {
    "id": "w03",
    "file": "wallpapers/w03.jpg",
    "thumb": "wallpapers/thumbs/w03.jpg",
    "free": false
   },
   {
+   "id": "w16",
+   "file": "wallpapers/w16.jpg",
+   "thumb": "wallpapers/thumbs/w16.jpg",
+   "free": false
+  },
+  {
    "id": "w12",
    "file": "wallpapers/w12.jpg",
    "thumb": "wallpapers/thumbs/w12.jpg",
+   "free": false
+  },
+  {
+   "id": "w20",
+   "file": "wallpapers/w20.jpg",
+   "thumb": "wallpapers/thumbs/w20.jpg",
    "free": false
   },
   {
